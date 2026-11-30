@@ -37,7 +37,7 @@ Features:
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/public-docs/.github/actions/generate-docs@ae92040858c538b6734dac4c37ca2d5f2dde486a # 0.5.0
+- uses: hoverkraft-tech/public-docs/.github/actions/generate-docs@d626fd35d8ee0b8edc15def6ece6aa010993d722 # 0.5.1
   with:
     # GitHub token used to authenticate repository queries.
     # This input is required.
