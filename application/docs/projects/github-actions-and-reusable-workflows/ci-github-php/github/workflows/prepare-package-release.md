@@ -2,8 +2,8 @@
 source_repo: hoverkraft-tech/ci-github-php
 source_path: .github/workflows/prepare-package-release.md
 source_branch: main
-source_run_id: 45346597248
-last_synced: 2026-11-24T07:18:41.616Z
+source_run_id: 47523877926
+last_synced: 2026-12-05T13:16:45.391Z
 ---
 
 <!-- header:start -->
@@ -44,7 +44,7 @@ on:
 permissions: {}
 jobs:
   prepare-package-release:
-    uses: hoverkraft-tech/ci-github-php/.github/workflows/prepare-package-release.yml@63aed766521b3b3bff31c4d36f59b2916e90a361 # 2.0.3
+    uses: hoverkraft-tech/ci-github-php/.github/workflows/prepare-package-release.yml@9fc3d4e8925f8c6d87f1d46bd6b695ef75cb0f0a # 2.0.4
     permissions:
       contents: read
       pull-requests: read
