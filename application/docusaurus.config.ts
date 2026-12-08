@@ -117,6 +117,34 @@ const config: Config = {
 
   themes: ["@hoverkraft/docusaurus-theme"],
 
+  plugins: [
+    [
+      "docusaurus-plugin-llms",
+      {
+        // Core artifacts (llmstxt.org standard)
+        generateLLMsTxt: true,
+        generateLLMsFullTxt: true,
+        generateMarkdownFiles: true,
+
+        // Docs live in application/docs (siteDir-relative)
+        docsDir: "docs",
+
+        // Cleaning for MDX-heavy and synced content
+        excludeImports: true,
+        removeDuplicateHeadings: true,
+        rewriteImageUrls: true,
+
+        // llms.txt links point at the .md variants (llmstxt.org spec)
+        addMdExtension: true,
+
+        // Generation-first (ADR 0001): title/description are intentionally
+        // omitted so they derive from the site title/tagline. Do not add
+        // includeOrder, customLLMFiles, or rootContent here — those introduce
+        // hand-maintained content; rely on automatic traversal instead.
+      },
+    ],
+  ],
+
   markdown: {
     preprocessor: ({ fileContent }) => preprocessMarkdownForMdx(fileContent),
     hooks: {
