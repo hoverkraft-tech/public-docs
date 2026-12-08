@@ -114,7 +114,7 @@ land as a follow-up once the decision and plan are reviewed.
 ### Why keep the ADR internal (root `docs/adr/`)
 
 - This is an implementation decision about the portal, not public-facing content; the
-  repository's README and `AGENTS.md` keep internal notes out of `application/docs/`.
+  repository's readme and `AGENTS.md` keep internal notes out of `application/docs/`.
 
 ## Consequences
 
@@ -141,7 +141,7 @@ land as a follow-up once the decision and plan are reviewed.
   `llms*.txt` artifacts must be excluded from the sitemap so the HTML page remains the
   canonical, indexed version.
 - The build must keep passing with the site's strict settings (`onBrokenLinks: "throw"`
-  and the `onBrokenMarkdownLinks` / markdown hooks) after the new files are added.
+  and the `onBrokenMarkdownLinks` / Markdown hooks) after the new files are added.
 - `.mdx` pages are not emitted as Markdown by the plugin (it scans `.md` only). In
   practice the only `.mdx` page is the dynamic Projects card-grid landing page, whose
   content is generated cards rather than prose, so the gap is acceptable; every real
