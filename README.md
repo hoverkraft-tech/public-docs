@@ -64,6 +64,10 @@ This portal uses an artifact-based push system with repository_dispatch to aggre
 
 **To configure a project to sync its documentation to this portal, see the [workflow sync documentation](./.github/workflows/sync-docs-dispatcher.md).**
 
+## Architecture Decision Records
+
+Significant decisions about the portal itself (build, deployment, tooling, AI-agent integration) are recorded as internal ADRs under [`docs/adr/`](docs/adr/README.md). These are implementation records kept out of the public `application/docs/`. See [ADR 0001: Make the public docs AI-agent friendly](docs/adr/0001-ai-agent-friendly-public-docs.md).
+
 ## Development Workflow
 
 Use Node.js `22.22.2` or newer on supported release lines when running the local toolchain.

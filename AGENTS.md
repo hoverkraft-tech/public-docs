@@ -37,3 +37,4 @@ make ci        # CI entrypoint: prepare + lint-fix + build
 - For UI changes, ensure corresponding CSS lives under `application/src/` (`components/` or `css/`) and passes project linting.
 - Run `make lint` (or `make lint-fix`) before submitting changes to keep Markdown, CSS, JSON, and TypeScript formatting consistent.
 - Treat `application/docs/` as public-facing material only. Keep internal or sensitive implementation details concise within the root `README.md` instead of publishing them under `application/docs/`.
+- Significant decisions about the portal itself are recorded as internal ADRs under [`docs/adr/`](docs/adr/README.md); consult them before changing build, deployment, or AI-agent integration behavior, and add a new ADR for new significant decisions.
