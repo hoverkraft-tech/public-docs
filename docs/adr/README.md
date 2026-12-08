@@ -16,7 +16,7 @@ published site.
 
 ## Conventions
 
-- **File name:** `NNNN-kebab-case-title.md`, where `NNNN` is a zero-padded, strictly
+- **Filename:** `NNNN-kebab-case-title.md`, where `NNNN` is a zero-padded, strictly
   increasing number (e.g. `0001-...`, `0002-...`).
 - **One decision per file.** Keep each ADR focused on a single decision.
 - **Immutable once Accepted.** Do not rewrite history. To change a past decision, add a
