@@ -2,11 +2,14 @@
 source_repo: hoverkraft-tech/ci-github-container
 source_path: CONTRIBUTING.md
 source_branch: main
-source_run_id: 37821907456
-last_synced: 2026-10-08T18:17:07.862Z
+source_run_id: 49841509451
+last_synced: 2026-12-16T16:21:51.702Z
 ---
 
 # Contributing
+
+Use the [common commit process](https://github.com/hoverkraft-tech/ci-github-common/blob/ab5ca248ec48a35ec4dff02cb46bfab11b04acf1/docs/usage/commits.md)
+for commit messages, PR titles and dependency updates.
 
 When contributing to this repository, please first discuss the change you wish to make via issue,
 email, or any other method with the owners of this repository before making a change.
