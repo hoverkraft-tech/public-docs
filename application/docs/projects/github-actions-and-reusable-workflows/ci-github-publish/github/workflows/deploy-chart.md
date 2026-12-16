@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-publish
 source_path: .github/workflows/deploy-chart.md
-source_branch: main
-source_run_id: 38146944006
-last_synced: 2026-10-11T14:28:36.231Z
+source_branch: 3.1.6
+source_run_id: 49761852080
+last_synced: 2026-12-16T09:22:17.363Z
 ---
 
 <!-- header:start -->
@@ -18,6 +18,8 @@ last_synced: 2026-10-11T14:28:36.231Z
 
 <!-- header:end -->
 
+<!-- jscpd:ignore-start -->
+
 <!-- badges:start -->
 
 [![Release](https://img.shields.io/github/v/release/hoverkraft-tech/ci-github-publish)](https://github.com/hoverkraft-tech/ci-github-publish/releases)
@@ -25,12 +27,13 @@ last_synced: 2026-10-11T14:28:36.231Z
 [![Stars](https://img.shields.io/github/stars/hoverkraft-tech/ci-github-publish?style=social)](https://img.shields.io/github/stars/hoverkraft-tech/ci-github-publish?style=social)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/hoverkraft-tech/ci-github-publish/blob/main/CONTRIBUTING.md)
 ![GitHub Verified Creator](https://img.shields.io/badge/GitHub-Verified%20Creator-4493F8?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiBmaWxsPSJyZ2IoNjgsIDE0NywgMjQ4KSI+CiAgPHBhdGggZD0ibTkuNTg1LjUyLjkyOS42OGMuMTUzLjExMi4zMzEuMTg2LjUxOC4yMTVsMS4xMzguMTc1YTIuNjc4IDIuNjc4IDAgMCAxIDIuMjQgMi4yNGwuMTc0IDEuMTM5Yy4wMjkuMTg3LjEwMy4zNjUuMjE1LjUxOGwuNjguOTI4YTIuNjc3IDIuNjc3IDAgMCAxIDAgMy4xN2wtLjY4LjkyOGExLjE3NCAxLjE3NCAwIDAgMC0uMjE1LjUxOGwtLjE3NSAxLjEzOGEyLjY3OCAyLjY3OCAwIDAgMS0yLjI0MSAyLjI0MWwtMS4xMzguMTc1YTEuMTcgMS4xNyAwIDAgMC0uNTE4LjIxNWwtLjkyOC42OGEyLjY3NyAyLjY3NyAwIDAgMS0zLjE3IDBsLS45MjgtLjY4YTEuMTc0IDEuMTc0IDAgMCAwLS41MTgtLjIxNUwzLjgzIDE0LjQxYTIuNjc4IDIuNjc4IDAgMCAxLTIuMjQtMi4yNGwtLjE3NS0xLjEzOGExLjE3IDEuMTcgMCAwIDAtLjIxNS0uNTE4bC0uNjgtLjkyOGEyLjY3NyAyLjY3NyAwIDAgMSAwLTMuMTdsLjY4LS45MjhjLjExMi0uMTUzLjE4Ni0uMzMxLjIxNS0uNTE4bC4xNzUtMS4xNGEyLjY3OCAyLjY3OCAwIDAgMSAyLjI0LTIuMjRsMS4xMzktLjE3NWMuMTg3LS4wMjkuMzY1LS4xMDMuNTE4LS4yMTVsLjkyOC0uNjhhMi42NzcgMi42NzcgMCAwIDEgMy4xNyAwWk03LjMwMyAxLjcyOGwtLjkyNy42OGEyLjY3IDIuNjcgMCAwIDEtMS4xOC40ODlsLTEuMTM3LjE3NGExLjE3OSAxLjE3OSAwIDAgMC0uOTg3Ljk4N2wtLjE3NCAxLjEzNmEyLjY3NyAyLjY3NyAwIDAgMS0uNDg5IDEuMThsLS42OC45MjhhMS4xOCAxLjE4IDAgMCAwIDAgMS4zOTRsLjY4LjkyN2MuMjU2LjM0OC40MjQuNzUzLjQ4OSAxLjE4bC4xNzQgMS4xMzdjLjA3OC41MDkuNDc4LjkwOS45ODcuOTg3bDEuMTM2LjE3NGEyLjY3IDIuNjcgMCAwIDEgMS4xOC40ODlsLjkyOC42OGMuNDE0LjMwNS45NzkuMzA1IDEuMzk0IDBsLjkyNy0uNjhhMi42NyAyLjY3IDAgMCAxIDEuMTgtLjQ4OWwxLjEzNy0uMTc0YTEuMTggMS4xOCAwIDAgMCAuOTg3LS45ODdsLjE3NC0xLjEzNmEyLjY3IDIuNjcgMCAwIDEgLjQ4OS0xLjE4bC42OC0uOTI4YTEuMTc2IDEuMTc2IDAgMCAwIDAtMS4zOTRsLS42OC0uOTI3YTIuNjg2IDIuNjg2IDAgMCAxLS40ODktMS4xOGwtLjE3NC0xLjEzN2ExLjE3OSAxLjE3OSAwIDAgMC0uOTg3LS45ODdsLTEuMTM2LS4xNzRhMi42NzcgMi42NzcgMCAwIDEtMS4xOC0uNDg5bC0uOTI4LS42OGExLjE3NiAxLjE3NiAwIDAgMC0xLjM5NCAwWk0xMS4yOCA2Ljc4bC0zLjc1IDMuNzVhLjc1Ljc1IDAgMCAxLTEuMDYgMEw0LjcyIDguNzhhLjc1MS43NTEgMCAwIDEgLjAxOC0xLjA0Mi43NTEuNzUxIDAgMCAxIDEuMDQyLS4wMThMNyA4Ljk0bDMuMjItMy4yMmEuNzUxLjc1MSAwIDAgMSAxLjA0Mi4wMTguNzUxLjc1MSAwIDAgMSAuMDE4IDEuMDQyWiI+PC9wYXRoPgo8L3N2Zz4K)
+[![Continuous Integration](https://github.com/hoverkraft-tech/ci-github-publish/actions/workflows/__main-ci.yml/badge.svg)](https://github.com/hoverkraft-tech/ci-github-publish/actions/workflows/__main-ci.yml)
 
 <!-- badges:end -->
 
-<!--
-// jscpd:ignore-start
--->
+<!-- jscpd:ignore-end -->
+
+<!-- jscpd:ignore-start -->
 
 <!-- overview:start -->
 
@@ -46,7 +49,8 @@ called via `workflow_call` from other workflows or repositories.
 Key features:
 
 - Builds OCI images using a separate reusable workflow.
-- Releases a Helm chart and injects image and placeholder values.
+- Prepares and validates the Helm chart in a dedicated CI job.
+- Publishes the unchanged validated artifact in a separate job.
 - Supports configurable deployment actions (via `deploy-type` and
   `deploy-parameters`).
 - Posts status and uses local actions via a self-checkout when needed.
@@ -96,7 +100,7 @@ on:
 permissions: {}
 jobs:
   deploy-chart:
-    uses: hoverkraft-tech/ci-github-publish/.github/workflows/deploy-chart.yml@d034b96d52f6f32c58a93bcd87a06932f50d8b26 # 3.1.0
+    uses: hoverkraft-tech/ci-github-publish/.github/workflows/deploy-chart.yml@9bdc7cb1abaa42bed6ecd66f48a742a22169a06a # 3.1.6
     permissions:
       actions: read
       attestations: write
@@ -107,6 +111,11 @@ jobs:
       packages: write
       pull-requests: write
     secrets:
+      # Read-only registry password for installing the prepared chart with private images.
+      # Defaults to the validation job's read-only GITHUB_TOKEN for GHCR.
+      # Publication credentials are not forwarded to chart validation.
+      oci-registry-pull-password: ""
+
       # OCI registry password.
       # This input is required.
       oci-registry-password: ""
@@ -209,14 +218,14 @@ jobs:
       # Default: `{}`
       build-parameters: "{}"
 
-      # Chart name to release.
-      # See https://github.com/hoverkraft-tech/ci-github-container/blob/main/actions/helm/release-chart/README.md.
+      # Chart component in the publication namespace: {owner}/{repository}/charts/{chart-name}.
+      # The published root chart keeps the calling repository name.
       #
       # Default: `application`
       chart-name: application
 
-      # Path to the chart to release.
-      # See https://github.com/hoverkraft-tech/ci-github-container/blob/main/actions/helm/release-chart/README.md.
+      # Path to the chart to validate and release.
+      # See https://github.com/hoverkraft-tech/ci-github-container/blob/main/.github/workflows/helm-chart-ci.md.
       #
       # Default: `charts/application`
       chart-path: charts/application
@@ -228,8 +237,8 @@ jobs:
       # Default: `true`
       chart-sign: true
 
-      # Define chart values to be filled.
-      # See https://github.com/hoverkraft-tech/ci-github-container/blob/main/actions/helm/release-chart/README.md.
+      # Define chart values to be filled before validation and publication.
+      # See https://github.com/hoverkraft-tech/ci-github-container/blob/main/actions/helm/prepare-chart/README.md.
       # Accept placeholders:
       # - `{{ tag }}`: will be replaced by the tag.
       # - `{{ url }}`: will be replaced by the URL.
@@ -301,15 +310,15 @@ jobs:
 |                             | - `attest`                                                                                                                                                                                                                                                              |              |             |                            |
 |                             | Example:                                                                                                                                                                                                                                                                |              |             |                            |
 |                             | <!-- textlint-disable --><pre lang="json">{&#13; "cache-type": "registry",&#13; "sign": false,&#13; "buildkitd-config-inline": "[registry.\"my-registry.local:5000\"]\nhttp = true\ninsecure = true"&#13;}</pre><!-- textlint-enable -->                                |              |             |                            |
-| **`chart-name`**            | Chart name to release.                                                                                                                                                                                                                                                  | **false**    | **string**  | `application`              |
-|                             | See [https://github.com/hoverkraft-tech/ci-github-container/blob/main/actions/helm/release-chart/README.md](https://github.com/hoverkraft-tech/ci-github-container/blob/main/actions/helm/release-chart/README.md).                                                     |              |             |                            |
-| **`chart-path`**            | Path to the chart to release.                                                                                                                                                                                                                                           | **false**    | **string**  | `charts/application`       |
-|                             | See [https://github.com/hoverkraft-tech/ci-github-container/blob/main/actions/helm/release-chart/README.md](https://github.com/hoverkraft-tech/ci-github-container/blob/main/actions/helm/release-chart/README.md).                                                     |              |             |                            |
+| **`chart-name`**            | Chart component in the publication namespace: {owner}/{repository}/charts/{chart-name}.                                                                                                                                                                                 | **false**    | **string**  | `application`              |
+|                             | The published root chart keeps the calling repository name.                                                                                                                                                                                                             |              |             |                            |
+| **`chart-path`**            | Path to the chart to validate and release.                                                                                                                                                                                                                              | **false**    | **string**  | `charts/application`       |
+|                             | See [https://github.com/hoverkraft-tech/ci-github-container/blob/main/.github/workflows/helm-chart-ci.md](https://github.com/hoverkraft-tech/ci-github-container/blob/main/.github/workflows/helm-chart-ci.md).                                                         |              |             |                            |
 | **`chart-sign`**            | Sign the published Helm chart.                                                                                                                                                                                                                                          | **false**    | **boolean** | `true`                     |
 |                             | See [https://github.com/hoverkraft-tech/ci-github-container/blob/main/actions/helm/release-chart/README.md](https://github.com/hoverkraft-tech/ci-github-container/blob/main/actions/helm/release-chart/README.md).                                                     |              |             |                            |
 |                             | Requires `id-token: write` on the chart release job when enabled.                                                                                                                                                                                                       |              |             |                            |
-| **`chart-values`**          | Define chart values to be filled.                                                                                                                                                                                                                                       | **false**    | **string**  | `[]`                       |
-|                             | See [https://github.com/hoverkraft-tech/ci-github-container/blob/main/actions/helm/release-chart/README.md](https://github.com/hoverkraft-tech/ci-github-container/blob/main/actions/helm/release-chart/README.md).                                                     |              |             |                            |
+| **`chart-values`**          | Define chart values to be filled before validation and publication.                                                                                                                                                                                                     | **false**    | **string**  | `[]`                       |
+|                             | See [https://github.com/hoverkraft-tech/ci-github-container/blob/main/actions/helm/prepare-chart/README.md](https://github.com/hoverkraft-tech/ci-github-container/blob/main/actions/helm/prepare-chart/README.md).                                                     |              |             |                            |
 |                             | Accept placeholders:                                                                                                                                                                                                                                                    |              |             |                            |
 |                             | - `{{ tag }}`: will be replaced by the tag.                                                                                                                                                                                                                             |              |             |                            |
 |                             | - `{{ url }}`: will be replaced by the URL.                                                                                                                                                                                                                             |              |             |                            |
@@ -327,6 +336,9 @@ jobs:
 
 | **Secret**                        | **Description**                                                                                                           | **Required** |
 | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | ------------ |
+| **`oci-registry-pull-password`**  | Read-only registry password for installing the prepared chart with private images.                                        | **false**    |
+|                                   | Defaults to the validation job's read-only GITHUB_TOKEN for GHCR.                                                         |              |
+|                                   | Publication credentials are not forwarded to chart validation.                                                            |              |
 | **`oci-registry-password`**       | OCI registry password.                                                                                                    | **true**     |
 | **`build-secrets`**               | List of secrets to expose to the build.                                                                                   | **false**    |
 |                                   | See [https://docs.docker.com/build/ci/github-actions/secrets/](https://docs.docker.com/build/ci/github-actions/secrets/). |              |
@@ -381,7 +393,7 @@ permissions:
 jobs:
   deploy:
     name: Deploy
-    uses: hoverkraft-tech/ci-github-publish/.github/workflows/deploy-chart.yml@d034b96d52f6f32c58a93bcd87a06932f50d8b26 # 3.1.0
+    uses: hoverkraft-tech/ci-github-publish/.github/workflows/deploy-chart.yml@9bdc7cb1abaa42bed6ecd66f48a742a22169a06a # 3.1.6
     secrets:
       oci-registry-password: ${{ secrets.GITHUB_TOKEN }}
       github-app-key: ${{ secrets.CI_BOT_APP_PRIVATE_KEY }}
@@ -446,6 +458,4 @@ This documentation was automatically generated by [CI Dokumentor](https://github
 
 <!-- generated:end -->
 
-<!--
-// jscpd:ignore-end
--->
+<!-- jscpd:ignore-end -->
