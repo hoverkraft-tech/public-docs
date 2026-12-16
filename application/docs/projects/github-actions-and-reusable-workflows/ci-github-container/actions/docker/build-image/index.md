@@ -3,8 +3,8 @@ title: Build Image
 source_repo: hoverkraft-tech/ci-github-container
 source_path: actions/docker/build-image/README.md
 source_branch: main
-source_run_id: 37821907456
-last_synced: 2026-10-08T18:17:07.862Z
+source_run_id: 49841509451
+last_synced: 2026-12-16T16:21:51.702Z
 ---
 
 <!-- header:start -->
@@ -27,6 +27,7 @@ last_synced: 2026-10-08T18:17:07.862Z
 [![Stars](https://img.shields.io/github/stars/hoverkraft-tech/ci-github-container?style=social)](https://img.shields.io/github/stars/hoverkraft-tech/ci-github-container?style=social)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/hoverkraft-tech/ci-github-container/blob/main/CONTRIBUTING.md)
 ![GitHub Verified Creator](https://img.shields.io/badge/GitHub-Verified%20Creator-4493F8?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiBmaWxsPSJyZ2IoNjgsIDE0NywgMjQ4KSI+CiAgPHBhdGggZD0ibTkuNTg1LjUyLjkyOS42OGMuMTUzLjExMi4zMzEuMTg2LjUxOC4yMTVsMS4xMzguMTc1YTIuNjc4IDIuNjc4IDAgMCAxIDIuMjQgMi4yNGwuMTc0IDEuMTM5Yy4wMjkuMTg3LjEwMy4zNjUuMjE1LjUxOGwuNjguOTI4YTIuNjc3IDIuNjc3IDAgMCAxIDAgMy4xN2wtLjY4LjkyOGExLjE3NCAxLjE3NCAwIDAgMC0uMjE1LjUxOGwtLjE3NSAxLjEzOGEyLjY3OCAyLjY3OCAwIDAgMS0yLjI0MSAyLjI0MWwtMS4xMzguMTc1YTEuMTcgMS4xNyAwIDAgMC0uNTE4LjIxNWwtLjkyOC42OGEyLjY3NyAyLjY3NyAwIDAgMS0zLjE3IDBsLS45MjgtLjY4YTEuMTc0IDEuMTc0IDAgMCAwLS41MTgtLjIxNUwzLjgzIDE0LjQxYTIuNjc4IDIuNjc4IDAgMCAxLTIuMjQtMi4yNGwtLjE3NS0xLjEzOGExLjE3IDEuMTcgMCAwIDAtLjIxNS0uNTE4bC0uNjgtLjkyOGEyLjY3NyAyLjY3NyAwIDAgMSAwLTMuMTdsLjY4LS45MjhjLjExMi0uMTUzLjE4Ni0uMzMxLjIxNS0uNTE4bC4xNzUtMS4xNGEyLjY3OCAyLjY3OCAwIDAgMSAyLjI0LTIuMjRsMS4xMzktLjE3NWMuMTg3LS4wMjkuMzY1LS4xMDMuNTE4LS4yMTVsLjkyOC0uNjhhMi42NzcgMi42NzcgMCAwIDEgMy4xNyAwWk03LjMwMyAxLjcyOGwtLjkyNy42OGEyLjY3IDIuNjcgMCAwIDEtMS4xOC40ODlsLTEuMTM3LjE3NGExLjE3OSAxLjE3OSAwIDAgMC0uOTg3Ljk4N2wtLjE3NCAxLjEzNmEyLjY3NyAyLjY3NyAwIDAgMS0uNDg5IDEuMThsLS42OC45MjhhMS4xOCAxLjE4IDAgMCAwIDAgMS4zOTRsLjY4LjkyN2MuMjU2LjM0OC40MjQuNzUzLjQ4OSAxLjE4bC4xNzQgMS4xMzdjLjA3OC41MDkuNDc4LjkwOS45ODcuOTg3bDEuMTM2LjE3NGEyLjY3IDIuNjcgMCAwIDEgMS4xOC40ODlsLjkyOC42OGMuNDE0LjMwNS45NzkuMzA1IDEuMzk0IDBsLjkyNy0uNjhhMi42NyAyLjY3IDAgMCAxIDEuMTgtLjQ4OWwxLjEzNy0uMTc0YTEuMTggMS4xOCAwIDAgMCAuOTg3LS45ODdsLjE3NC0xLjEzNmEyLjY3IDIuNjcgMCAwIDEgLjQ4OS0xLjE4bC42OC0uOTI4YTEuMTc2IDEuMTc2IDAgMCAwIDAtMS4zOTRsLS42OC0uOTI3YTIuNjg2IDIuNjg2IDAgMCAxLS40ODktMS4xOGwtLjE3NC0xLjEzN2ExLjE3OSAxLjE3OSAwIDAgMC0uOTg3LS45ODdsLTEuMTM2LS4xNzRhMi42NzcgMi42NzcgMCAwIDEtMS4xOC0uNDg5bC0uOTI4LS42OGExLjE3NiAxLjE3NiAwIDAgMC0xLjM5NCAwWk0xMS4yOCA2Ljc4bC0zLjc1IDMuNzVhLjc1Ljc1IDAgMCAxLTEuMDYgMEw0LjcyIDguNzhhLjc1MS43NTEgMCAwIDEgLjAxOC0xLjA0Mi43NTEuNzUxIDAgMCAxIDEuMDQyLS4wMThMNyA4Ljk0bDMuMjItMy4yMmEuNzUxLjc1MSAwIDAgMSAxLjA0Mi4wMTguNzUxLjc1MSAwIDAgMSAuMDE4IDEuMDQyWiI+PC9wYXRoPgo8L3N2Zz4K)
+[![Continuous Integration](https://github.com/hoverkraft-tech/ci-github-container/actions/workflows/__main-ci.yml/badge.svg)](https://github.com/hoverkraft-tech/ci-github-container/actions/workflows/__main-ci.yml)
 
 <!-- badges:end -->
 
@@ -34,10 +35,46 @@ last_synced: 2026-10-08T18:17:07.862Z
 
 ## Overview
 
-Action to build and push a "raw" image with Docker for a specific platform.
-This action uses the Docker Buildx plugin to build the image.
-It supports caching.
-It returns the image digest URI, tags, and annotations, but does not handle it itself.
+Build a single-platform image with Docker Buildx. The `built-image` output
+contains the registry digest, tags and annotations for a published image.
+
+Set `push: false` to load the image into the local Docker daemon and skip registry
+authentication. For a build step with `id: build`, pass
+`fromJSON(steps.build.outputs.built-image).image-id` to the
+[image test action](../test-image/index.md) in the same job.
+A local image ID cannot be used for registry promotion.
+Authenticate private base-image pulls before calling this action when needed.
+
+## Build caches
+
+Caches are configured from the existing image and build inputs. No additional
+cache configuration is required. Layer imports and exports follow the image,
+branch and platform; exports include intermediate stages using `max` mode.
+
+With `cache-type: gha`, Dockerfile cache mounts persist downloaded packages between
+runners. Snapshots match the image, context, target, platform, Dockerfile contents
+and build arguments exactly. Different identities use separate snapshot keys and
+local directories. Pin toolchains in Dockerfiles or build arguments to include
+them in that identity. Missing snapshots start with empty mounts.
+
+Read-only GHA triggers restore snapshots without extracting or saving them. Exact
+hits skip redundant extraction and saving. New snapshots are extracted before
+builder teardown and saved after a successful job. Dependency-file changes alone
+do not refresh an existing snapshot; installers may download additional packages
+again when their layer is invalidated. A restored mount never replaces validation
+or authorizes skipping an installer.
+
+### Recovery
+
+Set the existing `cache-type` input to `false` or an empty string to bypass layer
+imports, exports and mount persistence and force a cold build. This does not delete
+shared caches. For a damaged snapshot, find its exact key in the build logs and
+delete only that entry through GitHub's cache management UI or CLI, then rerun.
+Keep credentials outside cache mounts. Changes to secret values and elapsed time
+alone do not invalidate install layers.
+
+The [decision record](https://github.com/hoverkraft-tech/ci-github-container/blob/main/docs/adr/0004-scope-build-cache-imports-and-mount-snapshots.md)
+contains the design, deferred optimizations and dated validation evidence.
 
 <!-- overview:end -->
 
@@ -56,8 +93,14 @@ permissions:
 ## Usage
 
 ````yaml
-- uses: hoverkraft-tech/ci-github-container/actions/docker/build-image@5ffc3c81daacc57700a14bb91d67edbc67eedc1d # 0.39.0
+- uses: hoverkraft-tech/ci-github-container/actions/docker/build-image@0335e2fb19adfc0d098125bcd263cb922a828277 # 5.0.1
   with:
+    # Publish to the registry. When false, load the image locally for testing without publication.
+    # Incompatible with candidate, multi-platform and registry cache modes.
+    #
+    # Default: `true`
+    push: "true"
+
     # OCI registry configuration used to pull, push and cache images.
     # Accepts either a registry hostname string (default format) or a JSON object.
     # JSON example: `{"pull":"docker.io","pull:private":"ghcr.io","push":"ghcr.io"}`
@@ -104,8 +147,17 @@ permissions:
     # See [Docker get-image-metadata action](../get-image-metadata/index.md).
     image: ""
 
-    # Force image tag to publish
+    # Force the intended image tag and OCI version. Candidate mode records this destination without publishing it.
     tag: ""
+
+    # Publish under a unique temporary tag, preserving normal OCI metadata.
+    # Normal tags are returned as `candidate.destinations` in `built-image` without
+    # publishing them. The additional `candidate.source` and `candidate.run` fields
+    # describe the build identity, not successful validation. No promotion or
+    # automatic cleanup is performed. Consume the returned digest reference.
+    #
+    # Default: `false`
+    candidate: "false"
 
     # Platform to build for. Example: `linux/amd64`.
     # See https://github.com/docker/build-push-action#inputs.
@@ -173,6 +225,8 @@ permissions:
 
 | **Input**                     | **Description**                                                                                                                                  | **Required** | **Default**                      |
 | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------ | -------------------------------- |
+| **`push`**                    | Publish to the registry. When false, load the image locally for testing without publication.                                                     | **false**    | `true`                           |
+|                               | Incompatible with candidate, multi-platform and registry cache modes.                                                                            |              |                                  |
 | **`oci-registry`**            | OCI registry configuration used to pull, push and cache images.                                                                                  | **true**     | `ghcr.io`                        |
 |                               | Accepts either a registry hostname string (default format) or a JSON object.                                                                     |              |                                  |
 |                               | JSON example: `{"pull":"docker.io","pull:private":"ghcr.io","push":"ghcr.io"}`                                                                   |              |                                  |
@@ -198,7 +252,12 @@ permissions:
 | **`image`**                   | Additional image name.                                                                                                                           | **false**    | -                                |
 |                               | Example: `application`.                                                                                                                          |              |                                  |
 |                               | See [Docker get-image-metadata action](../get-image-metadata/index.md).                                                                          |              |                                  |
-| **`tag`**                     | Force image tag to publish                                                                                                                       | **false**    | -                                |
+| **`tag`**                     | Force the intended image tag and OCI version. Candidate mode records this destination without publishing it.                                     | **false**    | -                                |
+| **`candidate`**               | Publish under a unique temporary tag, preserving normal OCI metadata.                                                                            | **false**    | `false`                          |
+|                               | Normal tags are returned as `candidate.destinations` in `built-image` without                                                                    |              |                                  |
+|                               | publishing them. The additional `candidate.source` and `candidate.run` fields                                                                    |              |                                  |
+|                               | describe the build identity, not successful validation. No promotion or                                                                          |              |                                  |
+|                               | automatic cleanup is performed. Consume the returned digest reference.                                                                           |              |                                  |
 | **`platform`**                | Platform to build for. Example: `linux/amd64`.                                                                                                   | **true**     | -                                |
 |                               | See [https://github.com/docker/build-push-action#inputs](https://github.com/docker/build-push-action#inputs).                                    |              |                                  |
 | **`context`**                 | Build's context is the set of files located in the specified PATH or URL.                                                                        | **false**    | `.`                              |
@@ -238,8 +297,9 @@ permissions:
 
 | **Output**        | **Description**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **`built-image`** | Built image data.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-|                   | Example:                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| **`built-image`** | With `push: false`, the JSON contains the image name, requested platform and exact local Docker image ID.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+|                   | <!-- textlint-disable --><pre lang="json">{&#13; "name": "application",&#13; "platform": "linux/amd64",&#13; "image-id": "sha256:d448c14d606eb2d8d45dc65fdaa15d452c6b9057dfa749c0cff2c774f16f450b"&#13;}</pre><!-- textlint-enable -->                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+|                   | With `push: true`, the JSON contains the registry reference, digest and publication metadata.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 |                   | <!-- textlint-disable --><pre lang="json">{&#13; "name": "application",&#13; "registry": "ghcr.io",&#13; "repository": "my-org/my-repo/application",&#13; "digest": "sha256:d31aa93410434ac9dcfc9179cac2cb1fd4d7c27f11527addc40299c7c675f49d",&#13; "image": "ghcr.io/my-org/my-repo/application@sha256:d31aa93410434ac9dcfc9179cac2cb1fd4d7c27f11527addc40299c7c675f49d",&#13; "tags": [&#13; "pr-63-5222075",&#13; "pr-63"&#13; ],&#13; "annotations": {&#13; "org.opencontainers.image.created": "2021-09-30T14:00:00Z",&#13; "org.opencontainers.image.description": "Application image"&#13; },&#13; "platform": "linux/amd64",&#13; "multi-platform": false&#13;}</pre><!-- textlint-enable --> |
 
 <!-- outputs:end -->
