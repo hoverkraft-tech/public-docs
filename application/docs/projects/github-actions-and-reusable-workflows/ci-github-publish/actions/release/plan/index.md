@@ -2,9 +2,9 @@
 title: Plan
 source_repo: hoverkraft-tech/ci-github-publish
 source_path: actions/release/plan/README.md
-source_branch: main
-source_run_id: 38146944006
-last_synced: 2026-10-11T14:28:36.231Z
+source_branch: 3.1.6
+source_run_id: 49761852080
+last_synced: 2026-12-16T09:22:17.363Z
 ---
 
 <!-- header:start -->
@@ -19,9 +19,7 @@ last_synced: 2026-10-11T14:28:36.231Z
 
 <!-- header:end -->
 
-<!--
-// jscpd:ignore-start
--->
+<!-- jscpd:ignore-start -->
 
 <!-- badges:start -->
 
@@ -31,12 +29,11 @@ last_synced: 2026-10-11T14:28:36.231Z
 [![Stars](https://img.shields.io/github/stars/hoverkraft-tech/ci-github-publish?style=social)](https://img.shields.io/github/stars/hoverkraft-tech/ci-github-publish?style=social)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/hoverkraft-tech/ci-github-publish/blob/main/CONTRIBUTING.md)
 ![GitHub Verified Creator](https://img.shields.io/badge/GitHub-Verified%20Creator-4493F8?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiBmaWxsPSJyZ2IoNjgsIDE0NywgMjQ4KSI+CiAgPHBhdGggZD0ibTkuNTg1LjUyLjkyOS42OGMuMTUzLjExMi4zMzEuMTg2LjUxOC4yMTVsMS4xMzguMTc1YTIuNjc4IDIuNjc4IDAgMCAxIDIuMjQgMi4yNGwuMTc0IDEuMTM5Yy4wMjkuMTg3LjEwMy4zNjUuMjE1LjUxOGwuNjguOTI4YTIuNjc3IDIuNjc3IDAgMCAxIDAgMy4xN2wtLjY4LjkyOGExLjE3NCAxLjE3NCAwIDAgMC0uMjE1LjUxOGwtLjE3NSAxLjEzOGEyLjY3OCAyLjY3OCAwIDAgMS0yLjI0MSAyLjI0MWwtMS4xMzguMTc1YTEuMTcgMS4xNyAwIDAgMC0uNTE4LjIxNWwtLjkyOC42OGEyLjY3NyAyLjY3NyAwIDAgMS0zLjE3IDBsLS45MjgtLjY4YTEuMTc0IDEuMTc0IDAgMCAwLS41MTgtLjIxNUwzLjgzIDE0LjQxYTIuNjc4IDIuNjc4IDAgMCAxLTIuMjQtMi4yNGwtLjE3NS0xLjEzOGExLjE3IDEuMTcgMCAwIDAtLjIxNS0uNTE4bC0uNjgtLjkyOGEyLjY3NyAyLjY3NyAwIDAgMSAwLTMuMTdsLjY4LS45MjhjLjExMi0uMTUzLjE4Ni0uMzMxLjIxNS0uNTE4bC4xNzUtMS4xNGEyLjY3OCAyLjY3OCAwIDAgMSAyLjI0LTIuMjRsMS4xMzktLjE3NWMuMTg3LS4wMjkuMzY1LS4xMDMuNTE4LS4yMTVsLjkyOC0uNjhhMi42NzcgMi42NzcgMCAwIDEgMy4xNyAwWk03LjMwMyAxLjcyOGwtLjkyNy42OGEyLjY3IDIuNjcgMCAwIDEtMS4xOC40ODlsLTEuMTM3LjE3NGExLjE3OSAxLjE3OSAwIDAgMC0uOTg3Ljk4N2wtLjE3NCAxLjEzNmEyLjY3NyAyLjY3NyAwIDAgMS0uNDg5IDEuMThsLS42OC45MjhhMS4xOCAxLjE4IDAgMCAwIDAgMS4zOTRsLjY4LjkyN2MuMjU2LjM0OC40MjQuNzUzLjQ4OSAxLjE4bC4xNzQgMS4xMzdjLjA3OC41MDkuNDc4LjkwOS45ODcuOTg3bDEuMTM2LjE3NGEyLjY3IDIuNjcgMCAwIDEgMS4xOC40ODlsLjkyOC42OGMuNDE0LjMwNS45NzkuMzA1IDEuMzk0IDBsLjkyNy0uNjhhMi42NyAyLjY3IDAgMCAxIDEuMTgtLjQ4OWwxLjEzNy0uMTc0YTEuMTggMS4xOCAwIDAgMCAuOTg3LS45ODdsLjE3NC0xLjEzNmEyLjY3IDIuNjcgMCAwIDEgLjQ4OS0xLjE4bC42OC0uOTI4YTEuMTc2IDEuMTc2IDAgMCAwIDAtMS4zOTRsLS42OC0uOTI3YTIuNjg2IDIuNjg2IDAgMCAxLS40ODktMS4xOGwtLjE3NC0xLjEzN2ExLjE3OSAxLjE3OSAwIDAgMC0uOTg3LS45ODdsLTEuMTM2LS4xNzRhMi42NzcgMi42NzcgMCAwIDEtMS4xOC0uNDg5bC0uOTI4LS42OGExLjE3NiAxLjE3NiAwIDAgMC0xLjM5NCAwWk0xMS4yOCA2Ljc4bC0zLjc1IDMuNzVhLjc1Ljc1IDAgMCAxLTEuMDYgMEw0LjcyIDguNzhhLjc1MS43NTEgMCAwIDEgLjAxOC0xLjA0Mi43NTEuNzUxIDAgMCAxIDEuMDQyLS4wMThMNyA4Ljk0bDMuMjItMy4yMmEuNzUxLjc1MSAwIDAgMSAxLjA0Mi4wMTguNzUxLjc1MSAwIDAgMSAuMDE4IDEuMDQyWiI+PC9wYXRoPgo8L3N2Zz4K)
+[![Continuous Integration](https://github.com/hoverkraft-tech/ci-github-publish/actions/workflows/__main-ci.yml/badge.svg)](https://github.com/hoverkraft-tech/ci-github-publish/actions/workflows/__main-ci.yml)
 
 <!-- badges:end -->
 
-<!--
-// jscpd:ignore-end
--->
+<!-- jscpd:ignore-end -->
 
 <!-- overview:start -->
 
@@ -46,38 +43,53 @@ Detect release changes and plan a release identity without creating a Git tag or
 
 <!-- overview:end -->
 
-<!--
-// jscpd:ignore-start
--->
+<!-- jscpd:ignore-start -->
 
 <!-- usage:start -->
 
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/ci-github-publish/actions/release/plan@d034b96d52f6f32c58a93bcd87a06932f50d8b26 # 3.1.0
+- uses: hoverkraft-tech/ci-github-publish/actions/release/plan@9bdc7cb1abaa42bed6ecd66f48a742a22169a06a # 3.1.6
   with:
+    # Optional partial Release Drafter configuration as a YAML or JSON mapping.
+    # Precedence: generated defaults, repository configuration, then these overrides.
+    # Supplied mappings and lists replace inherited values. Categories preserve inherited pre-include filters unless they contain an explicit pre-include category; an empty categories list clears changelog and version rules but keeps the scope.
+    # Repository files with their own _extends chain use native Release Drafter inheritance instead of generated defaults and scope preservation.
+    # The _extends key is reserved in this input. Pass identical overrides to release/plan and release/create.
+    # See [release configuration](../../../docs/usage/release.md#override-release-configuration) for scope examples.
+    config-overrides: ""
+
+    # Plan a release even without relevant changes, using the version, tag and name calculated by Release Drafter.
+    # Configured version rules and identity templates remain authoritative. Existing tag collisions still fail; tags are never created or moved.
+    # Callers decide when forcing is allowed, for example only on manual default-branch runs.
+    #
+    # Default: `false`
+    force: "false"
+
     # Whether to plan the release as a prerelease
     # Default: `false`
     prerelease: "false"
 
     # Working directory used to scope release automation in a monorepo.
     # If specified, the action looks for `.github/release-configs/{slug}.yml`, where `slug` is derived from the working directory basename.
-    # If that file does not exist, a temporary release configuration is generated with `include-paths` for the working directory and current workflow file.
+    # Repository configuration files override generated defaults unless they explicitly declare their own _extends chain. Generated defaults scope changes to the working directory with a `pre-include` category.
     # The generated defaults follow Conventional Commits and Semantic Versioning: breaking changes increment major, `feat` increments minor, and all other changes increment patch.
     # They also define Conventional Commit labels.
     # They credit co-authors and highlight new contributors, with an explicit empty state when there are none.
     working-directory: ""
 
-    # Additional paths to include in the release notes filtering (JSON array).
-    # These paths are added to the `include-paths` configuration of release-drafter.
+    # Additional paths to include in generated release notes and version calculation (JSON array).
+    # These paths are added to the working-directory scope when one is specified.
+    # Add the calling workflow path explicitly to include workflow-only changes.
+    # To replace this scope, supply categories in the repository configuration or config-overrides input with a `type: pre-include` entry using `when.paths`, plus the desired changelog and version rules.
     #
     # Default: `[]`
-    include-paths: "[]"
+    additional-paths: "[]"
 
     # Optional branch, commit SHA, fully qualified tag ref, or pull request ref to plan from.
-    # Forwarded to Release Drafter as `commitish`; tag and pull request refs are resolved to commit SHAs.
-    target-sha: ""
+    # Tag and pull request refs are resolved to commit SHAs.
+    target-ref: ""
 
     # GitHub Token for planning the release.
     # Permissions:
@@ -94,39 +106,48 @@ Detect release changes and plan a release identity without creating a Git tag or
 
 ## Inputs
 
-| **Input**               | **Description**                                                                                                                                                               | **Required** | **Default**           |
-| ----------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------------- |
-| **`prerelease`**        | Whether to plan the release as a prerelease                                                                                                                                   | **false**    | `false`               |
-| **`working-directory`** | Working directory used to scope release automation in a monorepo.                                                                                                             | **false**    | -                     |
-|                         | If specified, the action looks for `.github/release-configs/{slug}.yml`, where `slug` is derived from the working directory basename.                                         |              |                       |
-|                         | If that file does not exist, a temporary release configuration is generated with `include-paths` for the working directory and current workflow file.                         |              |                       |
-|                         | The generated defaults follow Conventional Commits and Semantic Versioning: breaking changes increment major, `feat` increments minor, and all other changes increment patch. |              |                       |
-|                         | They also define Conventional Commit labels.                                                                                                                                  |              |                       |
-|                         | They credit co-authors and highlight new contributors, with an explicit empty state when there are none.                                                                      |              |                       |
-| **`include-paths`**     | Additional paths to include in the release notes filtering (JSON array).                                                                                                      | **false**    | `[]`                  |
-|                         | These paths are added to the `include-paths` configuration of release-drafter.                                                                                                |              |                       |
-| **`target-sha`**        | Optional branch, commit SHA, fully qualified tag ref, or pull request ref to plan from.                                                                                       | **false**    | -                     |
-|                         | Forwarded to Release Drafter as `commitish`; tag and pull request refs are resolved to commit SHAs.                                                                           |              |                       |
-| **`github-token`**      | GitHub Token for planning the release.                                                                                                                                        | **false**    | `${{ github.token }}` |
-|                         | Permissions:                                                                                                                                                                  |              |                       |
-|                         | - contents: read                                                                                                                                                              |              |                       |
-|                         | - pull-requests: read                                                                                                                                                         |              |                       |
+| **Input**               | **Description**                                                                                                                                                                                                                                | **Required** | **Default**           |
+| ----------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------------- |
+| **`config-overrides`**  | Optional partial Release Drafter configuration as a YAML or JSON mapping.                                                                                                                                                                      | **false**    | -                     |
+|                         | Precedence: generated defaults, repository configuration, then these overrides.                                                                                                                                                                |              |                       |
+|                         | Supplied mappings and lists replace inherited values. Categories preserve inherited pre-include filters unless they contain an explicit pre-include category; an empty categories list clears changelog and version rules but keeps the scope. |              |                       |
+|                         | Repository files with their own _extends chain use native Release Drafter inheritance instead of generated defaults and scope preservation.                                                                                                    |              |                       |
+|                         | The _extends key is reserved in this input. Pass identical overrides to release/plan and release/create.                                                                                                                                       |              |                       |
+|                         | See [release configuration](../../../docs/usage/release.md#override-release-configuration) for scope examples.                                                                                                                                 |              |                       |
+| **`force`**             | Plan a release even without relevant changes, using the version, tag and name calculated by Release Drafter.                                                                                                                                   | **false**    | `false`               |
+|                         | Configured version rules and identity templates remain authoritative. Existing tag collisions still fail; tags are never created or moved.                                                                                                     |              |                       |
+|                         | Callers decide when forcing is allowed, for example only on manual default-branch runs.                                                                                                                                                        |              |                       |
+| **`prerelease`**        | Whether to plan the release as a prerelease                                                                                                                                                                                                    | **false**    | `false`               |
+| **`working-directory`** | Working directory used to scope release automation in a monorepo.                                                                                                                                                                              | **false**    | -                     |
+|                         | If specified, the action looks for `.github/release-configs/{slug}.yml`, where `slug` is derived from the working directory basename.                                                                                                          |              |                       |
+|                         | Repository configuration files override generated defaults unless they explicitly declare their own _extends chain. Generated defaults scope changes to the working directory with a `pre-include` category.                                   |              |                       |
+|                         | The generated defaults follow Conventional Commits and Semantic Versioning: breaking changes increment major, `feat` increments minor, and all other changes increment patch.                                                                  |              |                       |
+|                         | They also define Conventional Commit labels.                                                                                                                                                                                                   |              |                       |
+|                         | They credit co-authors and highlight new contributors, with an explicit empty state when there are none.                                                                                                                                       |              |                       |
+| **`additional-paths`**  | Additional paths to include in generated release notes and version calculation (JSON array).                                                                                                                                                   | **false**    | `[]`                  |
+|                         | These paths are added to the working-directory scope when one is specified.                                                                                                                                                                    |              |                       |
+|                         | Add the calling workflow path explicitly to include workflow-only changes.                                                                                                                                                                     |              |                       |
+|                         | To replace this scope, supply categories in the repository configuration or config-overrides input with a `type: pre-include` entry using `when.paths`, plus the desired changelog and version rules.                                          |              |                       |
+| **`target-ref`**        | Optional branch, commit SHA, fully qualified tag ref, or pull request ref to plan from.                                                                                                                                                        | **false**    | -                     |
+|                         | Tag and pull request refs are resolved to commit SHAs.                                                                                                                                                                                         |              |                       |
+| **`github-token`**      | GitHub Token for planning the release.                                                                                                                                                                                                         | **false**    | `${{ github.token }}` |
+|                         | Permissions:                                                                                                                                                                                                                                   |              |                       |
+|                         | - contents: read                                                                                                                                                                                                                               |              |                       |
+|                         | - pull-requests: read                                                                                                                                                                                                                          |              |                       |
 
 <!-- inputs:end -->
 
-<!--
-// jscpd:ignore-end
--->
+<!-- jscpd:ignore-end -->
 
 <!-- outputs:start -->
 
 ## Outputs
 
-| **Output**        | **Description**                                                                                  |
-| ----------------- | ------------------------------------------------------------------------------------------------ |
-| **`has-changes`** | Whether the release has relevant changes, or no previous matching release exists (true or false) |
-| **`tag`**         | The planned release tag, including when there are no relevant changes                            |
-| **`name`**        | The planned release name, including when there are no relevant changes                           |
+| **Output**           | **Description**                                                                                                |
+| -------------------- | -------------------------------------------------------------------------------------------------------------- |
+| **`should-release`** | Whether there are relevant changes, no previous matching release, or an explicit force request (true or false) |
+| **`tag`**            | The planned release tag, including when there are no relevant changes                                          |
+| **`name`**           | The planned release name, including when there are no relevant changes                                         |
 
 <!-- outputs:end -->
 
@@ -137,71 +158,11 @@ Detect release changes and plan a release identity without creating a Git tag or
 
 ## Examples
 
-## Scheduled and manual releases
-
-```yaml
-name: Release
-
-on:
-  schedule:
-    - cron: "25 8 * * 1"
-  workflow_dispatch:
-    inputs:
-      force:
-        description: Release even when no relevant changes are detected
-        type: boolean
-        required: false
-        default: false
-
-permissions: {}
-
-concurrency:
-  group: release-${{ github.repository }}
-  cancel-in-progress: false
-
-jobs:
-  plan:
-    if: github.ref_name == github.event.repository.default_branch
-    runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      pull-requests: read
-    outputs:
-      should-release: ${{ steps.plan.outputs.has-changes == 'true' || (github.event_name == 'workflow_dispatch' && inputs.force) }}
-      tag: ${{ steps.plan.outputs.tag }}
-    steps:
-      - id: plan
-        uses: hoverkraft-tech/ci-github-publish/actions/release/plan@d034b96d52f6f32c58a93bcd87a06932f50d8b26 # 3.1.0
-
-  release:
-    needs: plan
-    if: needs.plan.outputs.should-release == 'true'
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-      pull-requests: read
-    steps:
-      - uses: hoverkraft-tech/ci-github-publish/actions/release/create@d034b96d52f6f32c58a93bcd87a06932f50d8b26 # 3.1.0
-        with:
-          tag: ${{ needs.plan.outputs.tag }}
-          target-sha: ${{ github.sha }}
-```
-
-Scheduled runs happen on Mondays at 08:25 UTC and skip unchanged releases.
-
-Manual runs skip unchanged releases by default; select `force` to request the planned version anyway.
-
-The `force` input and `should-release` job output belong to this caller workflow.
-
-Apply the same `should-release` guard to validation, packaging, and registry publishing jobs that depend on planning.
-
-A `skip-if-no-changes` check during release creation happens too late to prevent packages from being published by earlier steps.
+See the [release workflow examples](../../../docs/usage/release.md#workflow-examples) for planning, forcing, and publishing releases.
 
 <!-- examples:end -->
 
-<!--
-// jscpd:ignore-start
--->
+<!-- jscpd:ignore-start -->
 
 <!-- contributing:start -->
 
@@ -236,6 +197,4 @@ This documentation was automatically generated by [CI Dokumentor](https://github
 
 <!-- generated:end -->
 
-<!--
-// jscpd:ignore-end
--->
+<!-- jscpd:ignore-end -->
