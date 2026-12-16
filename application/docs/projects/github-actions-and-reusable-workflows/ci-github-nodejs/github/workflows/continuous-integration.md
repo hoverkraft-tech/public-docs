@@ -2,8 +2,8 @@
 source_repo: hoverkraft-tech/ci-github-nodejs
 source_path: .github/workflows/continuous-integration.md
 source_branch: main
-source_run_id: 41855375389
-last_synced: 2026-11-04T15:22:12.806Z
+source_run_id: 49844465679
+last_synced: 2026-12-16T16:27:54.788Z
 ---
 
 <!-- header:start -->
@@ -11,7 +11,7 @@ last_synced: 2026-11-04T15:22:12.806Z
 # GitHub Reusable Workflow: Node.js Continuous Integration
 
 <div align="center">
-  <img src="https://opengraph.githubassets.com/3fb447d0403952a43eebe2b03f436945955c160699ea2bb62cb2abc5229c52cb/hoverkraft-tech/ci-github-nodejs" width="60px" align="center" alt="Node.js Continuous Integration" />
+  <img src="/ci-github-nodejs/assets/github/logo.svg" width="60px" align="center" alt="Node.js Continuous Integration" />
 </div>
 
 ---
@@ -25,6 +25,7 @@ last_synced: 2026-11-04T15:22:12.806Z
 [![Stars](https://img.shields.io/github/stars/hoverkraft-tech/ci-github-nodejs?style=social)](https://img.shields.io/github/stars/hoverkraft-tech/ci-github-nodejs?style=social)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/hoverkraft-tech/ci-github-nodejs/blob/main/CONTRIBUTING.md)
 ![GitHub Verified Creator](https://img.shields.io/badge/GitHub-Verified%20Creator-4493F8?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiBmaWxsPSJyZ2IoNjgsIDE0NywgMjQ4KSI+CiAgPHBhdGggZD0ibTkuNTg1LjUyLjkyOS42OGMuMTUzLjExMi4zMzEuMTg2LjUxOC4yMTVsMS4xMzguMTc1YTIuNjc4IDIuNjc4IDAgMCAxIDIuMjQgMi4yNGwuMTc0IDEuMTM5Yy4wMjkuMTg3LjEwMy4zNjUuMjE1LjUxOGwuNjguOTI4YTIuNjc3IDIuNjc3IDAgMCAxIDAgMy4xN2wtLjY4LjkyOGExLjE3NCAxLjE3NCAwIDAgMC0uMjE1LjUxOGwtLjE3NSAxLjEzOGEyLjY3OCAyLjY3OCAwIDAgMS0yLjI0MSAyLjI0MWwtMS4xMzguMTc1YTEuMTcgMS4xNyAwIDAgMC0uNTE4LjIxNWwtLjkyOC42OGEyLjY3NyAyLjY3NyAwIDAgMS0zLjE3IDBsLS45MjgtLjY4YTEuMTc0IDEuMTc0IDAgMCAwLS41MTgtLjIxNUwzLjgzIDE0LjQxYTIuNjc4IDIuNjc4IDAgMCAxLTIuMjQtMi4yNGwtLjE3NS0xLjEzOGExLjE3IDEuMTcgMCAwIDAtLjIxNS0uNTE4bC0uNjgtLjkyOGEyLjY3NyAyLjY3NyAwIDAgMSAwLTMuMTdsLjY4LS45MjhjLjExMi0uMTUzLjE4Ni0uMzMxLjIxNS0uNTE4bC4xNzUtMS4xNGEyLjY3OCAyLjY3OCAwIDAgMSAyLjI0LTIuMjRsMS4xMzktLjE3NWMuMTg3LS4wMjkuMzY1LS4xMDMuNTE4LS4yMTVsLjkyOC0uNjhhMi42NzcgMi42NzcgMCAwIDEgMy4xNyAwWk03LjMwMyAxLjcyOGwtLjkyNy42OGEyLjY3IDIuNjcgMCAwIDEtMS4xOC40ODlsLTEuMTM3LjE3NGExLjE3OSAxLjE3OSAwIDAgMC0uOTg3Ljk4N2wtLjE3NCAxLjEzNmEyLjY3NyAyLjY3NyAwIDAgMS0uNDg5IDEuMThsLS42OC45MjhhMS4xOCAxLjE4IDAgMCAwIDAgMS4zOTRsLjY4LjkyN2MuMjU2LjM0OC40MjQuNzUzLjQ4OSAxLjE4bC4xNzQgMS4xMzdjLjA3OC41MDkuNDc4LjkwOS45ODcuOTg3bDEuMTM2LjE3NGEyLjY3IDIuNjcgMCAwIDEgMS4xOC40ODlsLjkyOC42OGMuNDE0LjMwNS45NzkuMzA1IDEuMzk0IDBsLjkyNy0uNjhhMi42NyAyLjY3IDAgMCAxIDEuMTgtLjQ4OWwxLjEzNy0uMTc0YTEuMTggMS4xOCAwIDAgMCAuOTg3LS45ODdsLjE3NC0xLjEzNmEyLjY3IDIuNjcgMCAwIDEgLjQ4OS0xLjE4bC42OC0uOTI4YTEuMTc2IDEuMTc2IDAgMCAwIDAtMS4zOTRsLS42OC0uOTI3YTIuNjg2IDIuNjg2IDAgMCAxLS40ODktMS4xOGwtLjE3NC0xLjEzN2ExLjE3OSAxLjE3OSAwIDAgMC0uOTg3LS45ODdsLTEuMTM2LS4xNzRhMi42NzcgMi42NzcgMCAwIDEtMS4xOC0uNDg5bC0uOTI4LS42OGExLjE3NiAxLjE3NiAwIDAgMC0xLjM5NCAwWk0xMS4yOCA2Ljc4bC0zLjc1IDMuNzVhLjc1Ljc1IDAgMCAxLTEuMDYgMEw0LjcyIDguNzhhLjc1MS43NTEgMCAwIDEgLjAxOC0xLjA0Mi43NTEuNzUxIDAgMCAxIDEuMDQyLS4wMThMNyA4Ljk0bDMuMjItMy4yMmEuNzUxLjc1MSAwIDAgMSAxLjA0Mi4wMTguNzUxLjc1MSAwIDAgMSAuMDE4IDEuMDQyWiI+PC9wYXRoPgo8L3N2Zz4K)
+[![Continuous Integration](https://github.com/hoverkraft-tech/ci-github-nodejs/actions/workflows/__main-ci.yml/badge.svg)](https://github.com/hoverkraft-tech/ci-github-nodejs/actions/workflows/__main-ci.yml)
 
 <!-- badges:end -->
 
@@ -36,19 +37,22 @@ last_synced: 2026-11-04T15:22:12.806Z
 
 ## Overview
 
-Workflow to performs continuous integration steps against a Node.js project:
+Workflow to run Node.js checks, builds and package validation.
 
-- CodeQL analysis
-- Linting
-- Build
-- Test
+### Report publication
+
+Producer calls require `actions: read` and `contents: read`. Lint and test actions
+upload validated artifacts; the caller publishes them once with Common's
+`publish-ci-reports.yml` after all checks. Configure publication destinations,
+write permissions and provider credentials only on that outer call.
+Follow the [common reporting guide](https://github.com/hoverkraft-tech/ci-github-common/blob/6.0.0/.github/workflows/publish-ci-reports.md#consumer-workflow)
+for the caller workflow, permissions and separate completion gate.
 
 ### Permissions
 
+- **`actions`**: `read`
 - **`contents`**: `read`
-- **`id-token`**: `write`
 - **`packages`**: `read`
-- **`pull-requests`**: `write`
 - **`security-events`**: `write`
 
 <!-- overview:end -->
@@ -66,12 +70,11 @@ on:
 permissions: {}
 jobs:
   continuous-integration:
-    uses: hoverkraft-tech/ci-github-nodejs/.github/workflows/continuous-integration.yml@97f64bc080b78daca8fb3ece49de448aaac83429 # 1.1.0
+    uses: hoverkraft-tech/ci-github-nodejs/.github/workflows/continuous-integration.yml@8f4aec59f27feb40a346096045a35165589ac67f # 5.0.1
     permissions:
+      actions: read
       contents: read
-      id-token: write
       packages: read
-      pull-requests: write
       security-events: write
     secrets:
       # Secrets to be used during the build step.
@@ -104,7 +107,9 @@ jobs:
       # Default: `["ubuntu-latest"]`
       runs-on: '["ubuntu-latest"]'
 
-      # Build parameters. Must be a string or a JSON object.
+      # Defaults to auto: run the build script when declared. Explicit commands remain required.
+      # Build parameters. Accepts newline-separated commands, a JSON array, or a JSON object.
+      # An empty or whitespace-only string skips the build job; tests and optional packaging can run without it.
       # For string, provide a list of commands to run during the build step, one per line.
       # For JSON object, provide the following properties:
       #
@@ -129,28 +134,47 @@ jobs:
       # }
       # ```
       #
-      # Default: `build`
-      build: build
+      # Default: `auto`
+      build: auto
+
+      # Create and validate public npm packages from the checked-out source and build output.
+      # Pass "false" (the default) to disable, "true" for automatic package discovery and default checks,
+      # or a JSON object to enable packaging with specific options. Quote booleans because this input has type string.
+      #
+      # - `directories`: Optional array of public package directories relative to working-directory. Omit to discover workspaces or the standalone root package. Private packages are excluded.
+      # - `tests`: Optional shell commands after default manifest and entry-point checks. Runs in an isolated npm consumer with lifecycle scripts disabled and installed binaries on PATH.
+      # - `test-project`: Optional consumer fixture directory relative to working-directory. Its dependencies and scripts are copied without node_modules or Git metadata. Requires `tests`.
+      #
+      # PACKAGE_INSTALL_PATH, PACKAGE_TARBALL_PATH, PACKAGE_NAME and PACKAGE_VERSION identify the tested package.
+      # All workspace tarballs are created before consumer tests. Declared workspace dependencies are installed
+      # from these local tarballs, so unpublished versions can be validated together.
+      # The consumer is cleaned up on success or failure. Commands must not modify tarballs.
+      # Requires non-container CI with the default Ubuntu artifact layout.
+      # Unknown options and invalid field types are rejected before build or packaging.
+      #
+      # Example: `{"tests":"my-cli --help"}`
+      #
+      # Default: `false`
+      package: "false"
 
       # Optional flag to enable check steps.
       # Default: `true`
       checks: true
 
-      # Whether to enable linting.
-      # Set to `null` or empty to disable.
-      # Accepts a JSON object for lint options. See [lint action](../../actions/lint/index.md).
-      # It should generate lint reports in standard formats.
+      # Lint options as JSON: engines (`biome`, `eslint`, `astro`), command and arguments.
+      # Auto skips packages without lint scripts or tools. True requires lint; empty disables it.
+      # Auto prefers lint:ci, then a recognized lint script, otherwise one unambiguous
+      # declared engine. Explicit presets can accompany a custom command.
+      # Arguments require exactly one check.
       #
-      # Example:
+      # Example: `{"engines":["biome","astro"],"command":"humanize:check"}`.
+      # Presets configure native reports. Custom scripts write supported diagnostics into their
+      # CI_REPORTS_DIR; missing or malformed reports fail the producer. Available reports are
+      # retained after failures, without configuring report filenames or artifact lists.
+      # See the [lint action inputs](../../actions/lint/index.md#inputs) for engine behavior.
       #
-      # ```json:package.json
-      # {
-      # "lint:ci": "eslint . --output-file eslint-report.json --format json"
-      # }
-      # ```
-      #
-      # Default: `true`
-      lint: "true"
+      # Default: `auto`
+      lint: auto
 
       # CodeQL analysis language, or a JSON object with `languages` and optional `config-file`.
       # Set to an empty string to disable CodeQL.
@@ -178,23 +202,27 @@ jobs:
       # Default: `true`
       dependency-review: true
 
-      # Whether to enable testing.
-      # Set to `null` or empty to disable.
-      # Accepts a JSON object for test options. See [test action](../../actions/test/index.md).
-      # If coverage is enabled, it should generate test and coverage reports in standard formats.
+      # Test options as JSON: engine (`auto`, `vitest`, `jest`, `node:test`), command, arguments,
+      # coverage (default true), shards and merge-command.
+      # Auto skips packages without tests or tools. True requires tests; empty disables them.
+      # Auto prefers test:ci, otherwise preserves supported test-script arguments and file selection.
+      # Presets use installed tools and project configuration and add native reporters.
       #
-      # Example:
+      # Examples: `{"engine":"vitest"}` or `{"command":"test:integration"}` for custom orchestration.
+      # Custom scripts write supported native outputs into CI_REPORTS_DIR and honor CI_TEST_COVERAGE.
+      # Reports are discovered and validated automatically, including after failures. Callers do
+      # not configure report filenames or artifact lists. Containers also require source-sha and
+      # source-prefix identifying the tested source.
+      # See the [test action inputs](../../actions/test/index.md#inputs) for presets, custom
+      # reporter configuration and Vitest shards.
       #
-      # ```json:package.json
-      # {
-      # "test:ci": "vitest run --reporter=default --reporter=junit --outputFile=junit.xml --coverage.enabled --coverage.reporter=lcov --coverage.reporter=text"
-      # }
-      # ```
-      #
-      # Default: `true`
-      test: "true"
+      # Default: `auto`
+      test: auto
 
-      # Working directory where the dependencies are installed.
+      # Directory containing the project's package.json. Defaults to the repository root.
+      # Use a caller matrix to run independent packages through this same workflow.
+      # Build, lint and test default to auto; explicit commands remain required.
+      #
       # Default: `.`
       working-directory: .
 
@@ -240,7 +268,9 @@ jobs:
       # See https://docs.github.com/en/actions/how-tos/write-workflows/choose-where-workflows-run/run-jobs-in-a-container.
       #
       # When specified, steps will execute inside this container instead of checking out code.
-      # The container should have the project code and dependencies pre-installed.
+      # The container should have the project code, dependencies and Git pre-installed.
+      # CI checks out source separately to verify reports. Set test.source-sha and
+      # test.source-prefix to identify the tested revision and repository directory.
       container: ""
 ````
 
@@ -261,7 +291,9 @@ jobs:
 |                         | Explicit commands are unaffected. Does not apply in container mode, which skips installation.                                                                                                                                                                                                                                                                                                       |              |             |                     |
 | **`runs-on`**           | JSON array of runner(s) to use.                                                                                                                                                                                                                                                                                                                                                                     | **false**    | **string**  | `["ubuntu-latest"]` |
 |                         | See [https://docs.github.com/en/actions/using-jobs/choosing-the-runner-for-a-job](https://docs.github.com/en/actions/using-jobs/choosing-the-runner-for-a-job).                                                                                                                                                                                                                                     |              |             |                     |
-| **`build`**             | Build parameters. Must be a string or a JSON object.                                                                                                                                                                                                                                                                                                                                                | **false**    | **string**  | `build`             |
+| **`build`**             | Defaults to auto: run the build script when declared. Explicit commands remain required.                                                                                                                                                                                                                                                                                                            | **false**    | **string**  | `auto`              |
+|                         | Build parameters. Accepts newline-separated commands, a JSON array, or a JSON object.                                                                                                                                                                                                                                                                                                               |              |             |                     |
+|                         | An empty or whitespace-only string skips the build job; tests and optional packaging can run without it.                                                                                                                                                                                                                                                                                            |              |             |                     |
 |                         | For string, provide a list of commands to run during the build step, one per line.                                                                                                                                                                                                                                                                                                                  |              |             |                     |
 |                         | For JSON object, provide the following properties:                                                                                                                                                                                                                                                                                                                                                  |              |             |                     |
 |                         |                                                                                                                                                                                                                                                                                                                                                                                                     |              |             |                     |
@@ -271,15 +303,34 @@ jobs:
 |                         |                                                                                                                                                                                                                                                                                                                                                                                                     |              |             |                     |
 |                         | Example:                                                                                                                                                                                                                                                                                                                                                                                            |              |             |                     |
 |                         | <!-- textlint-disable --><pre lang="json">{&#13; "commands": [&#13; "build",&#13; "generate-artifacts"&#13; ],&#13; "env": {&#13; "CUSTOM_ENV_VAR": "value"&#13; },&#13; "artifact": [&#13; "dist/",&#13; "packages/package-a/build/"&#13; ]&#13;}</pre><!-- textlint-enable -->                                                                                                                    |              |             |                     |
+| **`package`**           | Create and validate public npm packages from the checked-out source and build output.                                                                                                                                                                                                                                                                                                               | **false**    | **string**  | `false`             |
+|                         | Pass "false" (the default) to disable, "true" for automatic package discovery and default checks,                                                                                                                                                                                                                                                                                                   |              |             |                     |
+|                         | or a JSON object to enable packaging with specific options. Quote booleans because this input has type string.                                                                                                                                                                                                                                                                                      |              |             |                     |
+|                         |                                                                                                                                                                                                                                                                                                                                                                                                     |              |             |                     |
+|                         | - `directories`: Optional array of public package directories relative to working-directory. Omit to discover workspaces or the standalone root package. Private packages are excluded.                                                                                                                                                                                                             |              |             |                     |
+|                         | - `tests`: Optional shell commands after default manifest and entry-point checks. Runs in an isolated npm consumer with lifecycle scripts disabled and installed binaries on PATH.                                                                                                                                                                                                                  |              |             |                     |
+|                         | - `test-project`: Optional consumer fixture directory relative to working-directory. Its dependencies and scripts are copied without node_modules or Git metadata. Requires `tests`.                                                                                                                                                                                                                |              |             |                     |
+|                         |                                                                                                                                                                                                                                                                                                                                                                                                     |              |             |                     |
+|                         | PACKAGE_INSTALL_PATH, PACKAGE_TARBALL_PATH, PACKAGE_NAME and PACKAGE_VERSION identify the tested package.                                                                                                                                                                                                                                                                                           |              |             |                     |
+|                         | All workspace tarballs are created before consumer tests. Declared workspace dependencies are installed                                                                                                                                                                                                                                                                                             |              |             |                     |
+|                         | from these local tarballs, so unpublished versions can be validated together.                                                                                                                                                                                                                                                                                                                       |              |             |                     |
+|                         | The consumer is cleaned up on success or failure. Commands must not modify tarballs.                                                                                                                                                                                                                                                                                                                |              |             |                     |
+|                         | Requires non-container CI with the default Ubuntu artifact layout.                                                                                                                                                                                                                                                                                                                                  |              |             |                     |
+|                         | Unknown options and invalid field types are rejected before build or packaging.                                                                                                                                                                                                                                                                                                                     |              |             |                     |
+|                         |                                                                                                                                                                                                                                                                                                                                                                                                     |              |             |                     |
+|                         | Example: `{"tests":"my-cli --help"}`                                                                                                                                                                                                                                                                                                                                                                |              |             |                     |
 | **`checks`**            | Optional flag to enable check steps.                                                                                                                                                                                                                                                                                                                                                                | **false**    | **boolean** | `true`              |
-| **`lint`**              | Whether to enable linting.                                                                                                                                                                                                                                                                                                                                                                          | **false**    | **string**  | `true`              |
-|                         | Set to `null` or empty to disable.                                                                                                                                                                                                                                                                                                                                                                  |              |             |                     |
-|                         | Accepts a JSON object for lint options. See [lint action](../../actions/lint/index.md).                                                                                                                                                                                                                                                                                                             |              |             |                     |
-|                         | It should generate lint reports in standard formats.                                                                                                                                                                                                                                                                                                                                                |              |             |                     |
+| **`lint`**              | Lint options as JSON: engines (`biome`, `eslint`, `astro`), command and arguments.                                                                                                                                                                                                                                                                                                                  | **false**    | **string**  | `auto`              |
+|                         | Auto skips packages without lint scripts or tools. True requires lint; empty disables it.                                                                                                                                                                                                                                                                                                           |              |             |                     |
+|                         | Auto prefers lint:ci, then a recognized lint script, otherwise one unambiguous                                                                                                                                                                                                                                                                                                                      |              |             |                     |
+|                         | declared engine. Explicit presets can accompany a custom command.                                                                                                                                                                                                                                                                                                                                   |              |             |                     |
+|                         | Arguments require exactly one check.                                                                                                                                                                                                                                                                                                                                                                |              |             |                     |
 |                         |                                                                                                                                                                                                                                                                                                                                                                                                     |              |             |                     |
-|                         | Example:                                                                                                                                                                                                                                                                                                                                                                                            |              |             |                     |
-|                         |                                                                                                                                                                                                                                                                                                                                                                                                     |              |             |                     |
-|                         | <!-- textlint-disable --><pre lang="json:package.json">{&#13; "lint:ci": "eslint . --output-file eslint-report.json --format json"&#13;}</pre><!-- textlint-enable -->                                                                                                                                                                                                                              |              |             |                     |
+|                         | Example: `{"engines":["biome","astro"],"command":"humanize:check"}`.                                                                                                                                                                                                                                                                                                                                |              |             |                     |
+|                         | Presets configure native reports. Custom scripts write supported diagnostics into their                                                                                                                                                                                                                                                                                                             |              |             |                     |
+|                         | CI_REPORTS_DIR; missing or malformed reports fail the producer. Available reports are                                                                                                                                                                                                                                                                                                               |              |             |                     |
+|                         | retained after failures, without configuring report filenames or artifact lists.                                                                                                                                                                                                                                                                                                                    |              |             |                     |
+|                         | See the [lint action inputs](../../actions/lint/index.md#inputs) for engine behavior.                                                                                                                                                                                                                                                                                                               |              |             |                     |
 | **`code-ql`**           | CodeQL analysis language, or a JSON object with `languages` and optional `config-file`.                                                                                                                                                                                                                                                                                                             | **false**    | **string**  | `typescript`        |
 |                         | Set to an empty string to disable CodeQL.                                                                                                                                                                                                                                                                                                                                                           |              |             |                     |
 |                         | In JSON form, `languages` must be a nonempty string and `config-file` must be a string.                                                                                                                                                                                                                                                                                                             |              |             |                     |
@@ -293,15 +344,22 @@ jobs:
 | **`dependency-review`** | Enable dependency review scan.                                                                                                                                                                                                                                                                                                                                                                      | **false**    | **boolean** | `true`              |
 |                         | Works with public repositories and private repositories with a GitHub Advanced Security license.                                                                                                                                                                                                                                                                                                    |              |             |                     |
 |                         | See [https://github.com/actions/dependency-review-action](https://github.com/actions/dependency-review-action).                                                                                                                                                                                                                                                                                     |              |             |                     |
-| **`test`**              | Whether to enable testing.                                                                                                                                                                                                                                                                                                                                                                          | **false**    | **string**  | `true`              |
-|                         | Set to `null` or empty to disable.                                                                                                                                                                                                                                                                                                                                                                  |              |             |                     |
-|                         | Accepts a JSON object for test options. See [test action](../../actions/test/index.md).                                                                                                                                                                                                                                                                                                             |              |             |                     |
-|                         | If coverage is enabled, it should generate test and coverage reports in standard formats.                                                                                                                                                                                                                                                                                                           |              |             |                     |
+| **`test`**              | Test options as JSON: engine (`auto`, `vitest`, `jest`, `node:test`), command, arguments,                                                                                                                                                                                                                                                                                                           | **false**    | **string**  | `auto`              |
+|                         | coverage (default true), shards and merge-command.                                                                                                                                                                                                                                                                                                                                                  |              |             |                     |
+|                         | Auto skips packages without tests or tools. True requires tests; empty disables them.                                                                                                                                                                                                                                                                                                               |              |             |                     |
+|                         | Auto prefers test:ci, otherwise preserves supported test-script arguments and file selection.                                                                                                                                                                                                                                                                                                       |              |             |                     |
+|                         | Presets use installed tools and project configuration and add native reporters.                                                                                                                                                                                                                                                                                                                     |              |             |                     |
 |                         |                                                                                                                                                                                                                                                                                                                                                                                                     |              |             |                     |
-|                         | Example:                                                                                                                                                                                                                                                                                                                                                                                            |              |             |                     |
-|                         |                                                                                                                                                                                                                                                                                                                                                                                                     |              |             |                     |
-|                         | <!-- textlint-disable --><pre lang="json:package.json">{&#13; "test:ci": "vitest run --reporter=default --reporter=junit --outputFile=junit.xml --coverage.enabled --coverage.reporter=lcov --coverage.reporter=text"&#13;}</pre><!-- textlint-enable -->                                                                                                                                           |              |             |                     |
-| **`working-directory`** | Working directory where the dependencies are installed.                                                                                                                                                                                                                                                                                                                                             | **false**    | **string**  | `.`                 |
+|                         | Examples: `{"engine":"vitest"}` or `{"command":"test:integration"}` for custom orchestration.                                                                                                                                                                                                                                                                                                       |              |             |                     |
+|                         | Custom scripts write supported native outputs into CI_REPORTS_DIR and honor CI_TEST_COVERAGE.                                                                                                                                                                                                                                                                                                       |              |             |                     |
+|                         | Reports are discovered and validated automatically, including after failures. Callers do                                                                                                                                                                                                                                                                                                            |              |             |                     |
+|                         | not configure report filenames or artifact lists. Containers also require source-sha and                                                                                                                                                                                                                                                                                                            |              |             |                     |
+|                         | source-prefix identifying the tested source.                                                                                                                                                                                                                                                                                                                                                        |              |             |                     |
+|                         | See the [test action inputs](../../actions/test/index.md#inputs) for presets, custom                                                                                                                                                                                                                                                                                                                |              |             |                     |
+|                         | reporter configuration and Vitest shards.                                                                                                                                                                                                                                                                                                                                                           |              |             |                     |
+| **`working-directory`** | Directory containing the project's package.json. Defaults to the repository root.                                                                                                                                                                                                                                                                                                                   | **false**    | **string**  | `.`                 |
+|                         | Use a caller matrix to run independent packages through this same workflow.                                                                                                                                                                                                                                                                                                                         |              |             |                     |
+|                         | Build, lint and test default to auto; explicit commands remain required.                                                                                                                                                                                                                                                                                                                            |              |             |                     |
 | **`container`**         | Container configuration to run CI steps in.                                                                                                                                                                                                                                                                                                                                                         | **false**    | **string**  | -                   |
 |                         | Accepts either a string (container image name) or a JSON object with container options.                                                                                                                                                                                                                                                                                                             |              |             |                     |
 |                         |                                                                                                                                                                                                                                                                                                                                                                                                     |              |             |                     |
@@ -324,7 +382,9 @@ jobs:
 |                         | See [https://docs.github.com/en/actions/how-tos/write-workflows/choose-where-workflows-run/run-jobs-in-a-container](https://docs.github.com/en/actions/how-tos/write-workflows/choose-where-workflows-run/run-jobs-in-a-container).                                                                                                                                                                 |              |             |                     |
 |                         |                                                                                                                                                                                                                                                                                                                                                                                                     |              |             |                     |
 |                         | When specified, steps will execute inside this container instead of checking out code.                                                                                                                                                                                                                                                                                                              |              |             |                     |
-|                         | The container should have the project code and dependencies pre-installed.                                                                                                                                                                                                                                                                                                                          |              |             |                     |
+|                         | The container should have the project code, dependencies and Git pre-installed.                                                                                                                                                                                                                                                                                                                     |              |             |                     |
+|                         | CI checks out source separately to verify reports. Set test.source-sha and                                                                                                                                                                                                                                                                                                                          |              |             |                     |
+|                         | test.source-prefix to identify the tested revision and repository directory.                                                                                                                                                                                                                                                                                                                        |              |             |                     |
 
 <!-- inputs:end -->
 
@@ -413,9 +473,11 @@ When specified, steps will execute inside this container instead of checking out
 
 ## Outputs
 
-| **Output**              | **Description**                                           |
-| ----------------------- | --------------------------------------------------------- |
-| **`build-artifact-id`** | ID of the build artifact) uploaded during the build step. |
+| **Output**                        | **Description**                                                                                                                                |
+| --------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| **`package-tarball-artifact-id`** | Artifact ID of the package validated by the packaging job. Available when package is enabled and validation succeeds.                          |
+| **`package-tarball-artifacts`**   | JSON object mapping package directories to validated tarball artifact IDs when packaging is enabled. Require successful CI before publication. |
+| **`build-artifact-id`**           | ID of the build artifact) uploaded during the build step.                                                                                      |
 
 <!-- outputs:end -->
 
@@ -436,7 +498,7 @@ on:
 
 jobs:
   continuous-integration:
-    uses: hoverkraft-tech/ci-github-nodejs/.github/workflows/continuous-integration.yml@97f64bc080b78daca8fb3ece49de448aaac83429 # 1.1.0
+    uses: hoverkraft-tech/ci-github-nodejs/.github/workflows/continuous-integration.yml@8f4aec59f27feb40a346096045a35165589ac67f # 5.0.1
     permissions:
       id-token: write
       security-events: write
@@ -502,7 +564,7 @@ jobs:
   # Run CI checks inside the Docker container
   continuous-integration:
     needs: build-image
-    uses: hoverkraft-tech/ci-github-nodejs/.github/workflows/continuous-integration.yml@97f64bc080b78daca8fb3ece49de448aaac83429 # 1.1.0
+    uses: hoverkraft-tech/ci-github-nodejs/.github/workflows/continuous-integration.yml@8f4aec59f27feb40a346096045a35165589ac67f # 5.0.1
     permissions:
       id-token: write
       security-events: write
@@ -526,7 +588,7 @@ on:
     branches: [main]
 jobs:
   continuous-integration:
-    uses: hoverkraft-tech/ci-github-nodejs/.github/workflows/continuous-integration.yml@97f64bc080b78daca8fb3ece49de448aaac83429 # 1.1.0
+    uses: hoverkraft-tech/ci-github-nodejs/.github/workflows/continuous-integration.yml@8f4aec59f27feb40a346096045a35165589ac67f # 5.0.1
     permissions:
       id-token: write
       security-events: write
@@ -554,7 +616,7 @@ on:
 
 jobs:
   continuous-integration:
-    uses: hoverkraft-tech/ci-github-nodejs/.github/workflows/continuous-integration.yml@97f64bc080b78daca8fb3ece49de448aaac83429 # 1.1.0
+    uses: hoverkraft-tech/ci-github-nodejs/.github/workflows/continuous-integration.yml@8f4aec59f27feb40a346096045a35165589ac67f # 5.0.1
     permissions:
       id-token: write
       security-events: write
