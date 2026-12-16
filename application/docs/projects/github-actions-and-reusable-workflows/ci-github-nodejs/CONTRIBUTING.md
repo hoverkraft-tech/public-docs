@@ -2,11 +2,14 @@
 source_repo: hoverkraft-tech/ci-github-nodejs
 source_path: CONTRIBUTING.md
 source_branch: main
-source_run_id: 41855375389
-last_synced: 2026-11-04T15:22:12.806Z
+source_run_id: 49844465679
+last_synced: 2026-12-16T16:27:54.788Z
 ---
 
 # Contributing
+
+Use the [common commit process](https://github.com/hoverkraft-tech/ci-github-common/blob/9e235e87e1da898e33689b346590dfc69b45b0a6/docs/usage/commits.md)
+for commit messages, PR titles and dependency updates.
 
 When contributing to this repository, please first discuss the change you wish to make via issue,
 email, or any other method with the owners of this repository before making a change.

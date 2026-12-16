@@ -3,132 +3,106 @@ title: Ci GitHub Nodejs
 source_repo: hoverkraft-tech/ci-github-nodejs
 source_path: README.md
 source_branch: main
-source_run_id: 41855375389
-last_synced: 2026-11-04T15:22:12.806Z
+source_run_id: 49844465679
+last_synced: 2026-12-16T16:27:54.788Z
 ---
+
+<!-- header:start -->
 
 # Continuous Integration - GitHub - Node.js
 
-![GitHub Verified Creator](https://img.shields.io/badge/GitHub-Verified%20Creator-4493F8?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiBmaWxsPSJyZ2IoNjgsIDE0NywgMjQ4KSI+CiAgPHBhdGggZD0ibTkuNTg1LjUyLjkyOS42OGMuMTUzLjExMi4zMzEuMTg2LjUxOC4yMTVsMS4xMzguMTc1YTIuNjc4IDIuNjc4IDAgMCAxIDIuMjQgMi4yNGwuMTc0IDEuMTM5Yy4wMjkuMTg3LjEwMy4zNjUuMjE1LjUxOGwuNjguOTI4YTIuNjc3IDIuNjc3IDAgMCAxIDAgMy4xN2wtLjY4LjkyOGExLjE3NCAxLjE3NCAwIDAgMC0uMjE1LjUxOGwtLjE3NSAxLjEzOGEyLjY3OCAyLjY3OCAwIDAgMS0yLjI0MSAyLjI0MWwtMS4xMzguMTc1YTEuMTcgMS4xNyAwIDAgMC0uNTE4LjIxNWwtLjkyOC42OGEyLjY3NyAyLjY3NyAwIDAgMS0zLjE3IDBsLS45MjgtLjY4YTEuMTc0IDEuMTc0IDAgMCAwLS41MTgtLjIxNUwzLjgzIDE0LjQxYTIuNjc4IDIuNjc4IDAgMCAxLTIuMjQtMi4yNGwtLjE3NS0xLjEzOGExLjE3IDEuMTcgMCAwIDAtLjIxNS0uNTE4bC0uNjgtLjkyOGEyLjY3NyAyLjY3NyAwIDAgMSAwLTMuMTdsLjY4LS45MjhjLjExMi0uMTUzLjE4Ni0uMzMxLjIxNS0uNTE4bC4xNzUtMS4xNGEyLjY3OCAyLjY3OCAwIDAgMSAyLjI0LTIuMjRsMS4xMzktLjE3NWMuMTg3LS4wMjkuMzY1LS4xMDMuNTE4LS4yMTVsLjkyOC0uNjhhMi42NzcgMi42NzcgMCAwIDEgMy4xNyAwWk03LjMwMyAxLjcyOGwtLjkyNy42OGEyLjY3IDIuNjcgMCAwIDEtMS4xOC40ODlsLTEuMTM3LjE3NGExLjE3OSAxLjE3OSAwIDAgMC0uOTg3Ljk4N2wtLjE3NCAxLjEzNmEyLjY3NyAyLjY3NyAwIDAgMS0uNDg5IDEuMThsLS42OC45MjhhMS4xOCAxLjE4IDAgMCAwIDAgMS4zOTRsLjY4LjkyN2MuMjU2LjM0OC40MjQuNzUzLjQ4OSAxLjE4bC4xNzQgMS4xMzdjLjA3OC41MDkuNDc4LjkwOS45ODcuOTg3bDEuMTM2LjE3NGEyLjY3IDIuNjcgMCAwIDEgMS4xOC40ODlsLjkyOC42OGMuNDE0LjMwNS45NzkuMzA1IDEuMzk0IDBsLjkyNy0uNjhhMi42NyAyLjY3IDAgMCAxIDEuMTgtLjQ4OWwxLjEzNy0uMTc0YTEuMTggMS4xOCAwIDAgMCAuOTg3LS45ODdsLjE3NC0xLjEzNmEyLjY3IDIuNjcgMCAwIDEgLjQ4OS0xLjE4bC42OC0uOTI4YTEuMTc2IDEuMTc2IDAgMCAwIDAtMS4zOTRsLS42OC0uOTI3YTIuNjg2IDIuNjg2IDAgMCAxLS40ODktMS4xOGwtLjE3NC0xLjEzN2ExLjE3OSAxLjE3OSAwIDAgMC0uOTg3LS45ODdsLTEuMTM2LS4xNzRhMi42NzcgMi42NzcgMCAwIDEtMS4xOC0uNDg5bC0uOTI4LS42OGExLjE3NiAxLjE3NiAwIDAgMC0xLjM5NCAwWk0xMS4yOCA2Ljc4bC0zLjc1IDMuNzVhLjc1Ljc1IDAgMCAxLTEuMDYgMEw0LjcyIDguNzhhLjc1MS43NTEgMCAwIDEgLjAxOC0xLjA0Mi43NTEuNzUxIDAgMCAxIDEuMDQyLS4wMThMNyA4Ljk0bDMuMjItMy4yMmEuNzUxLjc1MSAwIDAgMSAxLjA0Mi4wMTguNzUxLjc1MSAwIDAgMSAuMDE4IDEuMDQyWiI+PC9wYXRoPgo8L3N2Zz4K)
-[![Continuous Integration](https://github.com/hoverkraft-tech/ci-github-nodejs/actions/workflows/__main-ci.yml/badge.svg)](https://github.com/hoverkraft-tech/ci-github-nodejs/actions/workflows/__main-ci.yml)
-[![GitHub tag](https://img.shields.io/github/tag/hoverkraft-tech/ci-github-nodejs?include_prereleases=&sort=semver&color=blue)](https://github.com/hoverkraft-tech/ci-github-nodejs/releases/)
-[![License](https://img.shields.io/badge/License-MIT-blue)](#license)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-
-Opinionated GitHub Actions and reusable workflows for Node.js continuous integration pipelines.
+<div align="center">
+  <img src="/ci-github-nodejs/assets/github/logo.svg" width="60px" align="center" alt="Logo for Continuous Integration - GitHub - Node.js" />
+</div>
 
 ---
 
+<!-- header:end -->
+
+<!-- badges:start -->
+
+[![Release](https://img.shields.io/github/v/release/hoverkraft-tech/ci-github-nodejs)](https://github.com/hoverkraft-tech/ci-github-nodejs/releases)
+[![License](https://img.shields.io/github/license/hoverkraft-tech/ci-github-nodejs)](http://choosealicense.com/licenses/mit/)
+[![Stars](https://img.shields.io/github/stars/hoverkraft-tech/ci-github-nodejs?style=social)](https://img.shields.io/github/stars/hoverkraft-tech/ci-github-nodejs?style=social)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/hoverkraft-tech/ci-github-nodejs/blob/main/CONTRIBUTING.md)
+![GitHub Verified Creator](https://img.shields.io/badge/GitHub-Verified%20Creator-4493F8?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiBmaWxsPSJyZ2IoNjgsIDE0NywgMjQ4KSI+CiAgPHBhdGggZD0ibTkuNTg1LjUyLjkyOS42OGMuMTUzLjExMi4zMzEuMTg2LjUxOC4yMTVsMS4xMzguMTc1YTIuNjc4IDIuNjc4IDAgMCAxIDIuMjQgMi4yNGwuMTc0IDEuMTM5Yy4wMjkuMTg3LjEwMy4zNjUuMjE1LjUxOGwuNjguOTI4YTIuNjc3IDIuNjc3IDAgMCAxIDAgMy4xN2wtLjY4LjkyOGExLjE3NCAxLjE3NCAwIDAgMC0uMjE1LjUxOGwtLjE3NSAxLjEzOGEyLjY3OCAyLjY3OCAwIDAgMS0yLjI0MSAyLjI0MWwtMS4xMzguMTc1YTEuMTcgMS4xNyAwIDAgMC0uNTE4LjIxNWwtLjkyOC42OGEyLjY3NyAyLjY3NyAwIDAgMS0zLjE3IDBsLS45MjgtLjY4YTEuMTc0IDEuMTc0IDAgMCAwLS41MTgtLjIxNUwzLjgzIDE0LjQxYTIuNjc4IDIuNjc4IDAgMCAxLTIuMjQtMi4yNGwtLjE3NS0xLjEzOGExLjE3IDEuMTcgMCAwIDAtLjIxNS0uNTE4bC0uNjgtLjkyOGEyLjY3NyAyLjY3NyAwIDAgMSAwLTMuMTdsLjY4LS45MjhjLjExMi0uMTUzLjE4Ni0uMzMxLjIxNS0uNTE4bC4xNzUtMS4xNGEyLjY3OCAyLjY3OCAwIDAgMSAyLjI0LTIuMjRsMS4xMzktLjE3NWMuMTg3LS4wMjkuMzY1LS4xMDMuNTE4LS4yMTVsLjkyOC0uNjhhMi42NzcgMi42NzcgMCAwIDEgMy4xNyAwWk03LjMwMyAxLjcyOGwtLjkyNy42OGEyLjY3IDIuNjcgMCAwIDEtMS4xOC40ODlsLTEuMTM3LjE3NGExLjE3OSAxLjE3OSAwIDAgMC0uOTg3Ljk4N2wtLjE3NCAxLjEzNmEyLjY3NyAyLjY3NyAwIDAgMS0uNDg5IDEuMThsLS42OC45MjhhMS4xOCAxLjE4IDAgMCAwIDAgMS4zOTRsLjY4LjkyN2MuMjU2LjM0OC40MjQuNzUzLjQ4OSAxLjE4bC4xNzQgMS4xMzdjLjA3OC41MDkuNDc4LjkwOS45ODcuOTg3bDEuMTM2LjE3NGEyLjY3IDIuNjcgMCAwIDEgMS4xOC40ODlsLjkyOC42OGMuNDE0LjMwNS45NzkuMzA1IDEuMzk0IDBsLjkyNy0uNjhhMi42NyAyLjY3IDAgMCAxIDEuMTgtLjQ4OWwxLjEzNy0uMTc0YTEuMTggMS4xOCAwIDAgMCAuOTg3LS45ODdsLjE3NC0xLjEzNmEyLjY3IDIuNjcgMCAwIDEgLjQ4OS0xLjE4bC42OC0uOTI4YTEuMTc2IDEuMTc2IDAgMCAwIDAtMS4zOTRsLS42OC0uOTI3YTIuNjg2IDIuNjg2IDAgMCAxLS40ODktMS4xOGwtLjE3NC0xLjEzN2ExLjE3OSAxLjE3OSAwIDAgMC0uOTg3LS45ODdsLTEuMTM2LS4xNzRhMi42NzcgMi42NzcgMCAwIDEtMS4xOC0uNDg5bC0uOTI4LS42OGExLjE3NiAxLjE3NiAwIDAgMC0xLjM5NCAwWk0xMS4yOCA2Ljc4bC0zLjc1IDMuNzVhLjc1Ljc1IDAgMCAxLTEuMDYgMEw0LjcyIDguNzhhLjc1MS43NTEgMCAwIDEgLjAxOC0xLjA0Mi43NTEuNzUxIDAgMCAxIDEuMDQyLS4wMThMNyA4Ljk0bDMuMjItMy4yMmEuNzUxLjc1MSAwIDAgMSAxLjA0Mi4wMTguNzUxLjc1MSAwIDAgMSAuMDE4IDEuMDQyWiI+PC9wYXRoPgo8L3N2Zz4K)
+[![Continuous Integration](https://github.com/hoverkraft-tech/ci-github-nodejs/actions/workflows/__main-ci.yml/badge.svg)](https://github.com/hoverkraft-tech/ci-github-nodejs/actions/workflows/__main-ci.yml)
+
+<!-- badges:end -->
+
 ## Overview
 
-This repository centralizes the Hoverkraft toolkit for building, testing, and shipping Node.js projects on GitHub. It bundles:
-
-- Composite actions that detect project tooling, manage dependencies, and bootstrap runtimes.
-- Reusable workflows that apply those actions to deliver consistent CI pipelines across repositories.
+This repository provides opinionated GitHub Actions and reusable workflows for
+continuous integration and package publishing in Node.js projects. It supports
+both standalone projects and workspaces with multiple packages.
 
 ## Prerequisites
 
-Use these actions and workflows on GitHub.com with GitHub-hosted runners or self-hosted runners version 2.336.0 or newer. Internal action composition uses GitHub's native `$/` references, which are unavailable on GitHub Enterprise Server.
+Use GitHub.com and a runner that supports same-repository `$/` references.
+Pin external actions and workflows to a reviewed commit SHA.
+
+Self-hosted runners require version 2.336.0 or newer.
+Commit the lockfile for your package manager and define the project scripts in `package.json`.
+
+<!-- workflows:start -->
+
+## Reusable workflows
+
+| Workflow                                                                       | Description                                                                        |
+| ------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------- |
+| [Node.js Continuous Integration](github/workflows/continuous-integration.md)   | Workflow to run Node.js checks, builds and package validation.                     |
+| [Prepare Node.js Package Release](github/workflows/prepare-package-release.md) | Prepare Node.js package versions and lockfiles before building the release.        |
+| [Node.js Release](github/workflows/release.md)                                 | Publish validated package tarballs without rebuilding, repacking or running tests. |
+
+<!-- workflows:end -->
+
+<!-- actions:start -->
 
 ## Actions
 
-### CI Actions
+| Action                                                                    | Description                                                                                                     |
+| ------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| [Build](actions/build/index.md)                                           | Action to build Node.js projects with support for custom commands, environment variables, and artifact handling |
+| [Dependencies cache](actions/dependencies-cache/index.md)                 | Action to setup dependencies cache management.                                                                  |
+| [Get package manager](actions/get-package-manager/index.md)               | Action to detect the package manager used.                                                                      |
+| [Has installed dependencies](actions/has-installed-dependencies/index.md) | Action to check if dependencies have been installed according to the package manager used.                      |
+| [Lint](actions/lint/index.md)                                             | Run native lint presets or a project command and validate each check's reports.                                 |
+| [Setup Node.js](actions/setup-node/index.md)                              | Action to setup Node.js and install dependencies according to the package manager used.                         |
+| [Test](actions/test/index.md)                                             | Run a native test preset or a project command and validate reports before publication.                          |
 
-_Actions for continuous integration steps: build, lint, and test._
+### Package
 
-#### - [Build](actions/build/index.md)
-
-#### - [Codecov](actions/codecov/index.md)
-
-#### - [Lint](actions/lint/index.md)
-
-#### - [Test](actions/test/index.md)
-
-### Package Actions
-
-- [Create a package tarball](actions/package/create/index.md)
-- [Publish a package tarball](actions/package/publish/index.md)
-
-### Dependencies
-
-_Actions dedicated to caching and validating Node.js dependencies._
-
-#### - [Dependencies cache](actions/dependencies-cache/index.md)
-
-#### - [Has installed dependencies](actions/has-installed-dependencies/index.md)
-
-### Environment setup
-
-_Actions focused on discovering and preparing the Node.js environment._
-
-#### - [Get package manager](actions/get-package-manager/index.md)
-
-#### - [Setup node](actions/setup-node/index.md)
-
-## Reusable Workflows and Guides
-
-### Continuous Integration
-
-- [Continuous Integration](github/workflows/continuous-integration.md): documentation for the reusable Node.js CI workflow.
+| Action                                                                | Description                                                                                                                                      |
+| --------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [Package](actions/package/create/index.md)                            | Create and upload a package tarball from prepared files, optionally restored from a build artifact.                                              |
+| [Discover packages](actions/package/discover/index.md)                | Select public packages from workspace configuration or an explicit directory list without installing dependencies.                               |
+| [Publish](actions/package/publish/index.md)                           | Publish an existing Node.js package tarball to an npm-compatible registry                                                                        |
+| [Restore published Node.js package](actions/package/restore/index.md) | Validate a release tarball, check an exact npm version and restore its original tarball with integrity verification when resuming publication.   |
+| [Test package](actions/package/test/index.md)                         | Validate packaged entry points and run optional tests in an isolated consumer with the tarball installed, preserving the original package bytes. |
 
 ### Release
 
-- [Release](github/workflows/release.md): publish prepared packages using the package actions and `ci-github-publish`.
+| Action                                                              | Description                                                                                                                                                  |
+| ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [Draft Node.js release](actions/release/draft/index.md)             | Create scoped release notes and an optional AI summary with HoverKraft, preserving independent package tag history.                                          |
+| [Finalize Node.js release](actions/release/finalize/index.md)       | Verify published npm tarballs against release assets, then stage only missing files and publish the draft with HoverKraft release/update using GITHUB_TOKEN. |
+| [Prepare Node.js package release](actions/release/prepare/index.md) | Prepare Conventional Commit versions with HoverKraft and npm or Lerna, then dispatch publication from the committed tag.                                     |
+| [Verify release inputs](actions/release/verify/index.md)            | Verify the prepared npm package and package tarball artifact source before creating release state.                                                           |
+
+<!-- actions:end -->
+
+<!-- contributing:start -->
 
 ## Contributing
 
-Contributions are welcome! Please review the [contributing guidelines](CONTRIBUTING.md) before opening a PR.
+Contributions are welcome! Please see the [contributing guidelines](https://github.com/hoverkraft-tech/ci-github-nodejs/blob/main/CONTRIBUTING.md) for more details.
 
-### Action Structure Pattern
+<!-- contributing:end -->
 
-All actions follow a consistent layout:
+<!-- security:start -->
+<!-- security:end -->
 
-```text
-actions/{category}/{action-name}/
-├── action.yml          # Action definition with inputs/outputs
-├── README.md           # Usage documentation and examples
-└── index.js / scripts  # Optional Node.js helpers (when required)
-```
-
-### Development Standards
-
-#### Action Definition Standards
-
-1. **Consistent branding**: Use `author: hoverkraft` with `color: blue` and a meaningful `icon`.
-1. **Pinned dependencies**: Reference third-party actions via exact SHAs to guarantee reproducibility.
-1. **Input validation**: Validate critical inputs early within composite steps or supporting scripts.
-1. **Idempotent steps**: Ensure actions can run multiple times without leaving residual state in the workspace.
-1. **Multi-platform support**: Test actions in both `ubuntu-latest` and `windows-latest` runners when applicable.
-1. **Cross-platform compatibility**: Uses `actions/github-script` steps for cross-platform compatibility. Avoid `run` steps.
-1. **Logging**: Use structured logs with clear prefixes (`[build-image]`, `[helm-test-chart]`, …) to simplify debugging.
-1. **Security**: Avoid shell interpolation with untrusted inputs; prefer parameterized commands or `set -euo pipefail` wrappers.
-
-#### File Conventions
-
-- **Tests**: Located in `tests/` with fixtures for container builds and chart-testing scenarios.
-- **Workflows**: Reusable definitions live in `.github/workflows/`; internal/private workflows are prefixed with `__`.
-
-#### JavaScript Development Patterns
-
-- Encapsulate reusable logic in modules under the action directory (for example, `actions/my-action/index.js`).
-- Prefer async/await with explicit error handling when interacting with the GitHub API or filesystem.
-- Centralize environment variable parsing and validation to keep composite YAML lean.
-
-### Development Workflow
-
-#### Linting & Testing
-
-```bash
-make lint                 # Run the dockerized Super Linter
-make lint-fix             # Attempt auto-fixes for lint findings
-```
-
-## Author
-
-🏢 **Hoverkraft [contact@hoverkraft.cloud](mailto:contact@hoverkraft.cloud)**
-
-- Site: [https://hoverkraft.cloud](https://hoverkraft.cloud)
-- GitHub: [@hoverkraft-tech](https://github.com/hoverkraft-tech)
+<!-- license:start -->
 
 ## License
 
@@ -136,6 +110,8 @@ This project is licensed under the MIT License.
 
 SPDX-License-Identifier: MIT
 
-Copyright © 2023 [Hoverkraft](https://hoverkraft.cloud).
+Copyright © 2026 hoverkraft-tech
 
 For more details, see the [license](http://choosealicense.com/licenses/mit/).
+
+<!-- license:end -->
