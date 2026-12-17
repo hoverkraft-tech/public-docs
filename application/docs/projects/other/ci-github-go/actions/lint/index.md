@@ -3,8 +3,8 @@ title: Lint
 source_repo: hoverkraft-tech/ci-github-go
 source_path: actions/lint/README.md
 source_branch: main
-source_run_id: 50148092005
-last_synced: 2026-12-17T20:21:59.464Z
+source_run_id: 50150976617
+last_synced: 2026-12-17T20:36:55.481Z
 ---
 
 <!-- header:start -->
