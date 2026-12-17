@@ -2,9 +2,9 @@
 title: Ci GitHub Go
 source_repo: hoverkraft-tech/ci-github-go
 source_path: README.md
-source_branch: main
-source_run_id: 50150976617
-last_synced: 2026-12-17T20:36:55.481Z
+source_branch: 1.0.0
+source_run_id: 50153246083
+last_synced: 2026-12-17T20:48:13.345Z
 ---
 
 <!-- header:start -->

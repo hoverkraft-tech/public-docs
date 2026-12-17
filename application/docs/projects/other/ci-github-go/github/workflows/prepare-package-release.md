@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-go
 source_path: .github/workflows/prepare-package-release.md
-source_branch: main
-source_run_id: 50150976617
-last_synced: 2026-12-17T20:36:55.481Z
+source_branch: 1.0.0
+source_run_id: 50153246083
+last_synced: 2026-12-17T20:48:13.345Z
 ---
 
 <!-- header:start -->
@@ -65,7 +65,7 @@ on:
 permissions: {}
 jobs:
   prepare-package-release:
-    uses: hoverkraft-tech/ci-github-go/.github/workflows/prepare-package-release.yml@dcc9e10f1938e4496a40edc4e90eb0a6294a8bb2 # 0.0.1
+    uses: hoverkraft-tech/ci-github-go/.github/workflows/prepare-package-release.yml@0e79154eb1bc6ec9462746d15c7a2de73b051e32 # 1.0.0
     permissions:
       contents: read
       pull-requests: read
