@@ -1,7 +1,11 @@
-# Reusable workflow that bundles project docs and triggers public portal sync
+# Sync an uploaded documentation artifact with the Hoverkraft portal.
 #
-# - Collects readme and docs Markdown, adds sync metadata, and uploads a short-lived artifact
-# - Dispatches a repository event so hoverkraft-tech/public-docs can ingest and publish updates
+# - Call this workflow from the run that uploaded the artifact in a public Hoverkraft project.
+# - See the [setup guide](../../docs/usage/sync-project-documentation.md) for credentials and troubleshooting.
+# - The GitHub App needs Actions write access to hoverkraft-tech/public-docs.
+# - The job summary links to the receiver run. Validation or merge failures fail the caller.
+# - If the 15-minute wait times out, check the receiver before retrying. It can still finish.
+# - Deployment runs separately after the merge.
 ---
 name: Push Documentation Helper
 
@@ -9,73 +13,57 @@ on:
   workflow_call:
     inputs:
       github-app-client-id:
-        description: |
-          GitHub App Client ID to generate GitHub token in place of github-token.
-          See https://github.com/actions/create-github-app-token.
-        required: false
+        description: Client ID of the GitHub App installed on hoverkraft-tech/public-docs.
+        required: true
         type: string
       artifact-id:
-        description: |
-          ID of the uploaded documentation artifact.
+        description: ID of the documentation artifact uploaded by the calling workflow run.
         required: true
         type: string
     secrets:
       github-app-key:
-        description: |
-          GitHub App private key to generate GitHub token in place of github-token.
-          See https://github.com/actions/create-github-app-token.
+        description: Private key of the GitHub App used to dispatch the receiver.
+        required: true
 
 permissions: {}
 
 jobs:
   prepare-and-dispatch:
     runs-on: ubuntu-latest
-    permissions:
-      contents: read
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-
       - uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
         id: generate-token
         with:
           client-id: ${{ inputs.github-app-client-id }}
           private-key: ${{ secrets.github-app-key }} # zizmor: ignore[secrets-outside-env]
-          owner: ${{ github.repository_owner }}
+          owner: hoverkraft-tech
           repositories: public-docs
-          permission-contents: write
+          permission-actions: write
 
-      - name: Dispatch to public-docs
-        uses: peter-evans/repository-dispatch@28959ce8df70de7be546dd1250a005dd32156697 # v4.0.1
-        with:
-          token: ${{ steps.generate-token.outputs.token }}
-          repository: hoverkraft-tech/public-docs
-          event-type: sync-documentation
-          client-payload: |
-            {
-              "repository": "${{ github.repository }}",
-              "run-id": "${{ github.run_id }}",
-              "artifact-id": "${{ inputs.artifact-id }}"
-            }
-
-      - name: Summary
-        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+      - name: Dispatch documentation and wait for the receiver
+        timeout-minutes: 15
         env:
+          GH_TOKEN: ${{ steps.generate-token.outputs.token }}
+          GH_REPO: hoverkraft-tech/public-docs
           ARTIFACT_ID: ${{ inputs.artifact-id }}
-          SOURCE_REPO: ${{ github.repository }}
-          RUN_ID: ${{ github.run_id }}
-        with:
-          script: |
-            await core.summary
-              .addHeading('Documentation Dispatch Summary', 2)
-              .addRaw('\n')
-              .addList([
-                `Repository: ${process.env.SOURCE_REPO}`,
-                `Run ID: ${process.env.RUN_ID}`,
-                `Artifact ID: ${process.env.ARTIFACT_ID}`,
-              ])
-              .addRaw('\n')
-              .addRaw('The public-docs repository will download the artifact and process the documentation within an isolated workflow.')
-              .write();
+        run: |
+          run_id=$(gh api --method POST "repos/$GH_REPO/actions/workflows/sync-docs-receiver.yml/dispatches" \
+            --header "X-GitHub-Api-Version: 2026-03-10" \
+            --raw-field ref=main \
+            --raw-field "inputs[repository]=$GITHUB_REPOSITORY" \
+            --raw-field "inputs[run-id]=$GITHUB_RUN_ID" \
+            --raw-field "inputs[artifact-id]=$ARTIFACT_ID" \
+            --jq '.workflow_run_id')
+
+          if [[ ! "$run_id" =~ ^[1-9][0-9]*$ ]]; then
+            echo "::error::GitHub did not return a documentation receiver run ID."
+            exit 1
+          fi
+
+          run_url="$GITHUB_SERVER_URL/$GH_REPO/actions/runs/$run_id"
+          echo "Waiting for $run_url"
+          echo "[View documentation sync for $GITHUB_REPOSITORY]($run_url)" >> "$GITHUB_STEP_SUMMARY"
+          if ! gh run watch "$run_id" --interval 15 --compact --exit-status; then
+            echo "::error::Could not confirm a successful documentation sync. Check $run_url"
+            exit 1
+          fi

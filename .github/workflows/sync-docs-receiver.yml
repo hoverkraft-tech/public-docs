@@ -1,6 +1,22 @@
 name: Sync Documentation Receiver
 
 on:
+  workflow_dispatch:
+    # checkov:skip=CKV_GHA_7: Inputs only identify an artifact in this organization. The portal checkout and build command are fixed.
+    inputs:
+      repository:
+        description: Source repository in owner/name format
+        required: true
+        type: string
+      run-id:
+        description: Source workflow run that uploaded the documentation
+        required: true
+        type: string
+      artifact-id:
+        description: Documentation artifact from the source run
+        required: true
+        type: string
+  # Projects pinned to earlier dispatcher releases still send repository events.
   repository_dispatch:
     types: [sync-documentation]
 
@@ -16,6 +32,7 @@ jobs:
     outputs:
       base-sha: ${{ steps.checkout.outputs.commit }}
       patch-id: ${{ steps.snapshot.outputs.artifact-id }}
+      repository: ${{ steps.validate.outputs.repository }}
     steps:
       - name: Checkout repository
         id: checkout
@@ -29,17 +46,18 @@ jobs:
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
           script: |
-            const payload = context.payload.client_payload || {};
+            const payload = context.payload.inputs ?? context.payload.client_payload ?? {};
 
-            const required = ['artifact-id', 'repository', 'run-id'];
-            const missing = required.filter(field => !payload[field]);
-
-            if (missing.length) {
-              return core.setFailed(`Missing required inputs: ${missing.join(', ')}`);
+            const source = typeof payload.repository === 'string'
+              && /^([\w-]+)\/[\w.-]+$/.exec(payload.repository);
+            if (!source || source[1].toLowerCase() !== context.repo.owner.toLowerCase()) {
+              return core.setFailed(`Expected a source repository in ${context.repo.owner}.`);
             }
 
-            if (typeof payload.repository !== 'string' || !payload.repository.includes('/')) {
-              return core.setFailed(`Invalid repository slug: ${payload.repository}`);
+            for (const field of ['run-id', 'artifact-id']) {
+              if (typeof payload[field] !== 'string' || !/^[1-9]\d*$/.test(payload[field])) {
+                return core.setFailed(`Invalid ${field}. Expected a positive integer.`);
+              }
             }
 
             core.debug(`Repository: ${payload.repository}`);
@@ -211,8 +229,8 @@ jobs:
         with:
           github-token: ${{ steps.generate_token.outputs.token }}
           bypass-branch-protection: "false"
-          branch: docs/sync-documentation-${{ github.event.client_payload.repository }}
-          title: "docs(${{ github.event.client_payload.repository }}): update documentation"
-          body: Update documentation for ${{ github.event.client_payload.repository }}
+          branch: docs/sync-documentation-${{ needs.validate.outputs.repository }}
+          title: "docs(${{ needs.validate.outputs.repository }}): update documentation"
+          body: Update documentation for ${{ needs.validate.outputs.repository }}
           commit-message: |
-            docs(${{ github.event.client_payload.repository }}): update documentation
+            docs(${{ needs.validate.outputs.repository }}): update documentation
