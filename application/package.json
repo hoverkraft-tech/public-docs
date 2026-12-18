@@ -4,7 +4,6 @@
   "private": true,
   "scripts": {
     "docusaurus": "docusaurus",
-    "postinstall": "node scripts/patch-transitive-deps.cjs",
     "start": "docusaurus start",
     "build": "docusaurus build",
     "swizzle": "docusaurus swizzle",
@@ -26,7 +25,7 @@
     "@docusaurus/core": "3.10.2",
     "@docusaurus/faster": "3.10.2",
     "@docusaurus/preset-classic": "3.10.2",
-    "@hoverkraft/docusaurus-theme": "^0.4.3",
+    "@hoverkraft/docusaurus-theme": "^0.4.6",
     "@mdx-js/react": "^3.1.1",
     "clsx": "^2.1.1",
     "prism-react-renderer": "^2.4.1",
@@ -34,23 +33,21 @@
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@babel/core": "^8.0.10",
-    "@babel/preset-env": "^8.0.7",
-    "@babel/preset-react": "^8.0.1",
-    "@babel/preset-typescript": "^8.0.7",
-    "@biomejs/biome": "2.6.4",
+    "@babel/core": "^8.1.8",
+    "@babel/preset-env": "^8.1.5",
+    "@babel/preset-react": "^8.1.5",
+    "@babel/preset-typescript": "^8.1.8",
+    "@biomejs/biome": "2.6.11",
     "@docusaurus/module-type-aliases": "3.10.2",
-    "@docusaurus/tsconfig": "3.10.2",
     "@docusaurus/types": "3.10.2",
-    "@testing-library/jest-dom": "^7.0.1",
+    "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
-    "@vitest/coverage-v8": "^5.0.5",
-    "@vitest/ui": "^5.0.5",
-    "docusaurus-plugin-llms": "0.6.2",
-    "identity-obj-proxy": "^3.0.0",
-    "jsdom": "^30.1.3",
-    "typescript": "~7.0.2",
-    "vitest": "^5.0.5"
+    "@vitest/coverage-v8": "^5.1.2",
+    "@vitest/ui": "^5.1.2",
+    "docusaurus-plugin-llms": "0.7.0",
+    "jsdom": "^31.3.0",
+    "typescript": "~7.1.2",
+    "vitest": "^5.1.2"
   },
   "browserslist": {
     "production": [
@@ -69,24 +66,19 @@
   },
   "overrides": {
     "css-what@^6.0.0": "8.1.0",
-    "serialize-javascript": "7.1.4",
-    "js-yaml": "4.3.2",
+    "serialize-javascript": "7.1.5",
     "webpack-dev-middleware": "7.4.6",
     "http-proxy-middleware": "2.0.12",
     "terser": "5.51.4",
     "websocket-driver": "0.8.3",
-    "docusaurus-plugin-llms": {
-      "minimatch": "11.0.11",
-      "yaml": "2.9.1"
-    },
     "webpack-bundle-analyzer": {
-      "ws": "7.5.14"
+      "ws": "7.5.15"
     },
     "webpack-dev-server": {
-      "ws": "8.23.1"
+      "ws": "8.23.3"
     },
     "sockjs": {
-      "uuid": "11.1.1"
+      "uuid": "14.0.3"
     },
     "@docusaurus/core": {
       "tinypool": "^2.2.0"
