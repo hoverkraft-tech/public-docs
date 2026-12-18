@@ -62,9 +62,9 @@ The documentation build pulls repository information through scheduled jobs and 
 
 Projects send documentation to the portal as GitHub Actions artifacts. Use `.md` for ordinary Markdown, including literal GitHub expressions and JSON, and `.mdx` for pages with React components.
 
-The portal builds the proposed update before opening a pull request. If the build fails, the published documentation stays in place. Check the [receiver run](https://github.com/hoverkraft-tech/public-docs/actions/workflows/sync-docs-receiver.yml) for the failing page, fix it in the source repository and sync again.
+The portal builds the proposed update before opening a pull request. If the build fails, the published documentation stays in place. Follow the receiver link in your project's sync job summary to find the failing page, fix it in the source repository and sync again.
 
-**To configure a project to sync its documentation to this portal, see the [workflow sync documentation](./.github/workflows/sync-docs-dispatcher.md).**
+See [Sync project documentation](./docs/usage/sync-project-documentation.md) for setup and troubleshooting.
 
 ## Architecture Decision Records
 
