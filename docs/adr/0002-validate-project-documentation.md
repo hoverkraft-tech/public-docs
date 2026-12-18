@@ -27,6 +27,12 @@ patch by artifact ID, checks the base revision and applies the patch before
 requesting the bot's write token. It requests a normal merge without bypassing
 branch protection.
 
+The [dispatcher](../../.github/workflows/sync-docs-dispatcher.yml) uses
+[`workflow_dispatch`](https://docs.github.com/en/rest/actions/workflows#create-a-workflow-dispatch-event)
+to obtain the receiver run ID. It waits for that exact run and reports its
+result to the source project. The receiver still accepts `repository_dispatch`
+from projects pinned to earlier releases. Those requests return no run ID.
+
 ## Rationale
 
 The [merge action](https://github.com/hoverkraft-tech/ci-github-common/blob/f165c0ca3e88604611481e1408ace1e0e3a5ee47/actions/create-and-merge-pull-request/action.yml)
@@ -37,8 +43,10 @@ checking individual Markdown files would miss.
 
 ## Consequences
 
-- Invalid updates leave the last published version available. The receiver log
-  identifies the failing build, even if dispatch succeeded in the source project.
+- Invalid updates leave the last published version available. The source job
+  links to the receiver logs and fails if validation or merging fails.
+- Waiting occupies a runner for up to 15 minutes. Timing out does not stop the
+  receiver. Deployment on the subsequent push to `main` remains independent.
 - Each sync costs an extra build. A failure elsewhere in the portal can block it.
 - If the default branch changes before the publishing job checks it out, rerun
   all jobs to validate against the new revision. The check cannot prevent another
