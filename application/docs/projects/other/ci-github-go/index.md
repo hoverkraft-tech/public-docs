@@ -2,9 +2,9 @@
 title: Ci GitHub Go
 source_repo: hoverkraft-tech/ci-github-go
 source_path: README.md
-source_branch: 1.0.0
-source_run_id: 50153246083
-last_synced: 2026-12-17T20:48:13.345Z
+source_branch: main
+source_run_id: 50256265237
+last_synced: 2026-12-18T08:27:36.280Z
 ---
 
 <!-- header:start -->
@@ -52,11 +52,11 @@ The default race detector requires CGO and a C compiler.
 
 ## Reusable workflows
 
-| Workflow                                                                  | Description                                                                                       |
-| ------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| [Go Continuous Integration](github/workflows/continuous-integration.md)   | Run opinionated checks with project-owned configuration.                                          |
-| [Prepare Go Package Release](github/workflows/prepare-package-release.md) | Plan a Go binary release before validation, without changing repository state.                    |
-| [Publish Go release](github/workflows/release.md)                         | Publish the exact Go archives retained by continuous-integration.yml after successful validation. |
+| Workflow                                                                  | Description                                                                                      |
+| ------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| [Go Continuous Integration](github/workflows/continuous-integration.md)   | Run opinionated checks with project-owned configuration.                                         |
+| [Prepare Go Package Release](github/workflows/prepare-package-release.md) | Plan a Go binary release before validation, without changing repository state.                   |
+| [Publish Go release](github/workflows/release.md)                         | Publish the Go release files retained by continuous-integration.yml after successful validation. |
 
 <!-- workflows:end -->
 
@@ -73,7 +73,7 @@ for publishing one report across all tested versions.
 | [Audit Go](actions/audit/index.md)       | Check reachable vulnerabilities with the official govulncheck tool.                     |
 | [Build Go](actions/build/index.md)       | Compile Go packages without rewriting module metadata.                                  |
 | [Lint Go](actions/lint/index.md)         | Check gofmt, module tidiness and golangci-lint v2 diagnostics.                          |
-| [Go - Package](actions/package/index.md) | Package GoReleaser archives and checksums without publishing.                           |
+| [Go - Package](actions/package/index.md) | Package Go commands as archives or standalone binaries without publishing.              |
 | [Setup Go](actions/setup-go/index.md)    | Install the project toolchain, cache modules and verify dependencies.                   |
 | [Test Go](actions/test/index.md)         | Run Go tests with detailed JUnit results on every runtime and optional native coverage. |
 
