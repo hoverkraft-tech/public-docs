@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-go
 source_path: .github/workflows/release.md
-source_branch: main
-source_run_id: 50256265237
-last_synced: 2026-12-18T08:27:36.280Z
+source_branch: 2.0.0
+source_run_id: 50259327243
+last_synced: 2026-12-18T08:48:23.140Z
 ---
 
 <!-- header:start -->
@@ -82,7 +82,7 @@ on:
 permissions: {}
 jobs:
   release:
-    uses: hoverkraft-tech/ci-github-go/.github/workflows/release.yml@0e79154eb1bc6ec9462746d15c7a2de73b051e32 # 1.0.0
+    uses: hoverkraft-tech/ci-github-go/.github/workflows/release.yml@2024e7c48188c313b8dda2c217467197f62df5f2 # 2.0.0
     permissions:
       actions: read
       contents: write
