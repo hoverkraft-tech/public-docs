@@ -64,7 +64,7 @@ Projects send documentation to the portal as GitHub Actions artifacts. Use `.md`
 
 The portal builds the proposed update before opening a pull request. If the build fails, the published documentation stays in place. Follow the receiver link in your project's sync job summary to find the failing page, fix it in the source repository and sync again.
 
-See [Sync project documentation](./docs/usage/sync-project-documentation.md) for setup and troubleshooting.
+See the [documentation sync workflow](./.github/workflows/sync-docs-dispatcher.md) for setup and required inputs.
 
 ## Architecture Decision Records
 

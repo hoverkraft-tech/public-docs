@@ -1,7 +1,6 @@
 # Sync an uploaded documentation artifact with the Hoverkraft portal.
 #
 # - Call this workflow from the run that uploaded the artifact in a public Hoverkraft project.
-# - See the [setup guide](../../docs/usage/sync-project-documentation.md) for credentials and troubleshooting.
 # - The GitHub App needs Actions write access to hoverkraft-tech/public-docs.
 # - The job summary links to the receiver run. Validation or merge failures fail the caller.
 # - If the 15-minute wait times out, check the receiver before retrying. It can still finish.
