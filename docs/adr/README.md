@@ -74,3 +74,4 @@ Each ADR should follow this structure:
 
 - [ADR 0001: Make the public docs AI-agent friendly](./0001-ai-agent-friendly-public-docs.md)
   - [ADR 0001 — Implementation Plan](./0001-implementation-plan.md)
+- [ADR 0002 - Validate project documentation before merging](./0002-validate-project-documentation.md)

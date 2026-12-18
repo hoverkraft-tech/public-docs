@@ -2,54 +2,6 @@ import type * as Preset from "@docusaurus/preset-classic";
 import type { Config } from "@docusaurus/types";
 import { themes as prismThemes } from "prism-react-renderer";
 
-const preprocessMarkdownForMdx = (markdown: string): string => {
-  const protectedBlocks: string[] = [];
-  const placeholderPrefix = "@@HOVERKRAFT_PROTECTED_BLOCK_";
-  const protectedBlockRegex = /```[\s\S]*?```|<pre\b[^>]*>[\s\S]*?<\/pre>/gi;
-
-  const protectedMarkdown = markdown.replace(protectedBlockRegex, (block) => {
-    if (!block.toLowerCase().startsWith("<pre")) {
-      const index = protectedBlocks.push(block) - 1;
-      return `${placeholderPrefix}${index}@@`;
-    }
-
-    const preBlock = block;
-    const startTagEnd = preBlock.indexOf(">") + 1;
-    const endTagStart = preBlock.lastIndexOf("</pre>");
-
-    if (startTagEnd === 0 || endTagStart === -1) {
-      const index = protectedBlocks.push(preBlock) - 1;
-      return `${placeholderPrefix}${index}@@`;
-    }
-
-    const content = preBlock.slice(startTagEnd, endTagStart);
-    const escapedContent = content
-      .replace(/\{+/g, (match) => match.replace(/\{/g, "&#123;"))
-      .replace(/\}+/g, (match) => match.replace(/\}/g, "&#125;"));
-    const escapedPreBlock =
-      preBlock.slice(0, startTagEnd) +
-      escapedContent +
-      preBlock.slice(endTagStart);
-    const index = protectedBlocks.push(escapedPreBlock) - 1;
-
-    return `${placeholderPrefix}${index}@@`;
-  });
-
-  const convertedMarkdown = protectedMarkdown.replace(
-    /<!--([\s\S]*?)-->/g,
-    (_match, commentContent: string) => {
-      return `{/*${commentContent}*/}`;
-    },
-  );
-
-  return convertedMarkdown.replace(
-    new RegExp(`${placeholderPrefix}(\\d+)@@`, "g"),
-    (_match, index: string) => {
-      return protectedBlocks[Number(index)];
-    },
-  );
-};
-
 const algoliaThemeConfig =
   process.env.ALGOLIA_APP_ID && process.env.ALGOLIA_API_KEY
     ? {
@@ -146,7 +98,8 @@ const config: Config = {
   ],
 
   markdown: {
-    preprocessor: ({ fileContent }) => preprocessMarkdownForMdx(fileContent),
+    // Project Markdown can contain literal GitHub expressions and JSON.
+    format: "detect",
     hooks: {
       onBrokenMarkdownLinks: "throw",
     },

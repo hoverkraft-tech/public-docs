@@ -60,7 +60,9 @@ The documentation build pulls repository information through scheduled jobs and 
 
 ## Documentation Aggregation System
 
-This portal uses an artifact-based push system with repository_dispatch to aggregate documentation from all Hoverkraft projects in real-time while keeping the source documentation atomic within each project repository.
+Projects send documentation to the portal as GitHub Actions artifacts. Use `.md` for ordinary Markdown, including literal GitHub expressions and JSON, and `.mdx` for pages with React components.
+
+The portal builds the proposed update before opening a pull request. If the build fails, the published documentation stays in place. Check the [receiver run](https://github.com/hoverkraft-tech/public-docs/actions/workflows/sync-docs-receiver.yml) for the failing page, fix it in the source repository and sync again.
 
 **To configure a project to sync its documentation to this portal, see the [workflow sync documentation](./.github/workflows/sync-docs-dispatcher.md).**
 
