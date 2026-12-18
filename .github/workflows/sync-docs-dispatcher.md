@@ -3,7 +3,7 @@
 # GitHub Reusable Workflow: Push Documentation Helper
 
 <div align="center">
-  <img src="https://opengraph.githubassets.com/2f9e3cee14fdcb187bae09a0f5e4f92804a6b60ac25fa898cfac627f9db28197/hoverkraft-tech/public-docs" width="60px" align="center" alt="Push Documentation Helper" />
+  <img src="https://opengraph.githubassets.com/092e38a9236711af01f9a5969a0a26974e4eab1e83df3706c69cf0843e0f8b91/hoverkraft-tech/public-docs" width="60px" align="center" alt="Push Documentation Helper" />
 </div>
 
 ---
@@ -43,7 +43,7 @@ on:
 permissions: {}
 jobs:
   sync-docs-dispatcher:
-    uses: hoverkraft-tech/public-docs/.github/workflows/sync-docs-dispatcher.yml@5895a87dc4d64849ff32d7f495cd82f79014b41c # fix/validate-project-docs-sync
+    uses: hoverkraft-tech/public-docs/.github/workflows/sync-docs-dispatcher.yml@d626fd35d8ee0b8edc15def6ece6aa010993d722 # 0.5.1
     secrets:
       # Private key of the GitHub App used to dispatch the receiver.
       # This input is required.
