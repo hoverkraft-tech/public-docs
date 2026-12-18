@@ -3,8 +3,8 @@ title: Generate Docs
 source_repo: hoverkraft-tech/ci-github-container
 source_path: actions/helm/generate-docs/README.md
 source_branch: main
-source_run_id: 49841509451
-last_synced: 2026-12-16T16:21:51.702Z
+source_run_id: 50282600226
+last_synced: 2026-12-18T11:34:32.297Z
 ---
 
 <!-- header:start -->
