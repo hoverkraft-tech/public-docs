@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-go
 source_path: .github/workflows/release.md
-source_branch: 1.0.0
-source_run_id: 50153246083
-last_synced: 2026-12-17T20:48:13.345Z
+source_branch: main
+source_run_id: 50256265237
+last_synced: 2026-12-18T08:27:36.280Z
 ---
 
 <!-- header:start -->
@@ -38,11 +38,12 @@ last_synced: 2026-12-17T20:48:13.345Z
 
 ## Overview
 
-Publish the exact Go archives retained by continuous-integration.yml after successful validation.
+Publish the Go release files retained by continuous-integration.yml after successful validation.
 
 Call prepare-package-release.yml first. Continue only when its status is ready.
-Enable packaging in continuous-integration.yml with the prepared tag, then pass
-package-artifact-id and that tag here. Use the same release-config throughout.
+Pass the prepared tag as `package` in [continuous integration](continuous-integration.md).
+Use the resulting `package-artifact-id` and the same tag here. Keep `release-config`
+consistent throughout.
 Preparation handles no-change runs and already-published releases. A manual tag
 retry verifies the existing tag before packaging. Source tags are never overwritten.
 
