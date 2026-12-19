@@ -3,8 +3,8 @@ title: Setup Python
 source_repo: hoverkraft-tech/ci-github-python
 source_path: actions/setup-python/README.md
 source_branch: main
-source_run_id: 50461377531
-last_synced: 2026-12-19T07:50:09.895Z
+source_run_id: 50462929152
+last_synced: 2026-12-19T08:06:41.276Z
 ---
 
 <!-- header:start -->
