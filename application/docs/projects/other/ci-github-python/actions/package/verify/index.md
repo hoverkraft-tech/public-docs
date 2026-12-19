@@ -2,9 +2,9 @@
 title: Verify
 source_repo: hoverkraft-tech/ci-github-python
 source_path: actions/package/verify/README.md
-source_branch: main
-source_run_id: 50462929152
-last_synced: 2026-12-19T08:06:41.276Z
+source_branch: 1.0.0
+source_run_id: 50463852296
+last_synced: 2026-12-19T08:16:49.253Z
 ---
 
 <!-- header:start -->
@@ -62,7 +62,7 @@ and skips the GitHub tag and publication lookup.
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/ci-github-python/actions/package/verify@9fe07ffb0ede25d9311ca9e3d8c82d1ce38e7d75 # 0.0.1
+- uses: hoverkraft-tech/ci-github-python/actions/package/verify@fa1a28c036573d98a3c61758b04f5b31402dd720 # 1.0.0
   with:
     # Prepared release tag, such as v1.2.3-rc.1.
     # This input is required.

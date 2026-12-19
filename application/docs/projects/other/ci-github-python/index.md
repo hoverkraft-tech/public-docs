@@ -2,9 +2,9 @@
 title: Ci GitHub Python
 source_repo: hoverkraft-tech/ci-github-python
 source_path: README.md
-source_branch: main
-source_run_id: 50462929152
-last_synced: 2026-12-19T08:06:41.276Z
+source_branch: 1.0.0
+source_run_id: 50463852296
+last_synced: 2026-12-19T08:16:49.253Z
 ---
 
 <!-- header:start -->
