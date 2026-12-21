@@ -2,9 +2,9 @@
 title: Prune Pull Requests Image Tags
 source_repo: hoverkraft-tech/ci-github-container
 source_path: actions/docker/prune-pull-requests-image-tags/README.md
-source_branch: main
-source_run_id: 50890914582
-last_synced: 2026-12-21T20:42:01.421Z
+source_branch: 5.0.2
+source_run_id: 50920145645
+last_synced: 2026-12-21T23:21:40.456Z
 ---
 
 <!-- header:start -->
@@ -35,7 +35,7 @@ last_synced: 2026-12-21T20:42:01.421Z
 
 Action to prune existing package versions related to closed pull requests.
 
-For development and tests, see the [action package guide](https://github.com/hoverkraft-tech/ci-github-container/blob/main/docs/development/action-distributions.md).
+For development and tests, see the [action package guide](https://github.com/hoverkraft-tech/ci-github-container/blob/5.0.2/docs/development/action-distributions.md).
 
 <!-- overview:end -->
 <!-- usage:start -->
@@ -43,7 +43,7 @@ For development and tests, see the [action package guide](https://github.com/hov
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/ci-github-container/actions/docker/prune-pull-requests-image-tags@0335e2fb19adfc0d098125bcd263cb922a828277 # 5.0.1
+- uses: hoverkraft-tech/ci-github-container/actions/docker/prune-pull-requests-image-tags@ff181abf3a77f2842ca486eace7fea4defb8f335 # 5.0.2
   with:
     # Image name
     image: ""

@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-container
 source_path: .github/workflows/helm-chart-release.md
-source_branch: main
-source_run_id: 50890914582
-last_synced: 2026-12-21T20:42:01.421Z
+source_branch: 5.0.2
+source_run_id: 50920145645
+last_synced: 2026-12-21T23:21:40.456Z
 ---
 
 <!-- header:start -->
@@ -53,7 +53,7 @@ the push result. A partial push/sign failure returns no successful outputs and
 may leave content in the registry. Rerun to complete signing; no content is deleted.
 Use non-cancelling concurrency for release callers. Cancellation cannot revoke
 an in-flight registry request. Do not republish different content under one version.
-See [ADR 0009](https://github.com/hoverkraft-tech/ci-github-container/blob/main/docs/adr/0009-compose-helm-validation-and-release-workflows.md).
+See [ADR 0009](https://github.com/hoverkraft-tech/ci-github-container/blob/5.0.2/docs/adr/0009-compose-helm-validation-and-release-workflows.md).
 
 ### Permissions
 
@@ -161,7 +161,7 @@ on:
 permissions: {}
 jobs:
   helm-chart-release:
-    uses: hoverkraft-tech/ci-github-container/.github/workflows/helm-chart-release.yml@0335e2fb19adfc0d098125bcd263cb922a828277 # 5.0.1
+    uses: hoverkraft-tech/ci-github-container/.github/workflows/helm-chart-release.yml@ff181abf3a77f2842ca486eace7fea4defb8f335 # 5.0.2
     permissions:
       contents: read
       id-token: write
