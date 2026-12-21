@@ -2,13 +2,13 @@
 source_repo: hoverkraft-tech/ci-github-php
 source_path: CONTRIBUTING.md
 source_branch: main
-source_run_id: 50282541848
-last_synced: 2026-12-18T11:12:20.459Z
+source_run_id: 50791121321
+last_synced: 2026-12-21T11:39:56.621Z
 ---
 
 # Contributing
 
-Use the [common commit process](https://github.com/hoverkraft-tech/ci-github-common/blob/9e235e87e1da898e33689b346590dfc69b45b0a6/docs/usage/commits.md)
+Use the [common commit process](https://github.com/hoverkraft-tech/ci-github-common/blob/d851f5469b2817379e43e1f56e4a771ef9f1114e/docs/usage/commits.md)
 for commit messages, PR titles and dependency updates.
 
 When contributing to this repository, please first discuss the change you wish to make via issue,
