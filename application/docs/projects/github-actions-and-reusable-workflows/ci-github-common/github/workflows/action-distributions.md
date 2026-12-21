@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-common
 source_path: .github/workflows/action-distributions.md
-source_branch: main
-source_run_id: 50817559169
-last_synced: 2026-12-21T14:09:57.714Z
+source_branch: 8.0.0
+source_run_id: 50821809200
+last_synced: 2026-12-21T14:31:56.926Z
 ---
 
 <!-- header:start -->
@@ -89,7 +89,7 @@ only inside the trusted allowlist. Changes above 20 MiB use Git blob uploads and
 guarded, non-forced branch update, which does not automatically sign commits.
 Check App installation and repository signature rules for publication failures.
 
-See [ADR 0007](https://github.com/hoverkraft-tech/ci-github-common/blob/main/docs/adr/0007-reuse-normal-build-artifacts.md).
+See [ADR 0007](https://github.com/hoverkraft-tech/ci-github-common/blob/8.0.0/docs/adr/0007-reuse-normal-build-artifacts.md).
 
 ### Permissions
 
@@ -111,7 +111,7 @@ on:
 permissions: {}
 jobs:
   action-distributions:
-    uses: hoverkraft-tech/ci-github-common/.github/workflows/action-distributions.yml@8a59f38999bcf4993b2edcaa43522d5d3d39078f # 7.0.2
+    uses: hoverkraft-tech/ci-github-common/.github/workflows/action-distributions.yml@73862de42705ab6c0002356ede16ab29aacde805 # 8.0.0
     permissions:
       actions: read
       contents: read

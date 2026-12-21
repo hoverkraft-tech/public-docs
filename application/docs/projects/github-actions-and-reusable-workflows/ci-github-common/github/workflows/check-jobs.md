@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-common
 source_path: .github/workflows/check-jobs.md
-source_branch: main
-source_run_id: 50817559169
-last_synced: 2026-12-21T14:09:57.714Z
+source_branch: 8.0.0
+source_run_id: 50821809200
+last_synced: 2026-12-21T14:31:56.926Z
 ---
 
 <!-- header:start -->
@@ -42,7 +42,7 @@ on:
 permissions: {}
 jobs:
   check-jobs:
-    uses: hoverkraft-tech/ci-github-common/.github/workflows/check-jobs.yml@8a59f38999bcf4993b2edcaa43522d5d3d39078f # 7.0.2
+    uses: hoverkraft-tech/ci-github-common/.github/workflows/check-jobs.yml@73862de42705ab6c0002356ede16ab29aacde805 # 8.0.0
     with:
       # JSON needs or jobs context. Reusable groups expose their complete jobs context as a job-results output, which is validated along with the group and publication outcomes.
       # This input is required.

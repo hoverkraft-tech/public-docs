@@ -2,9 +2,9 @@
 title: Publish Ci Reports
 source_repo: hoverkraft-tech/ci-github-common
 source_path: actions/quality/publish-ci-reports/README.md
-source_branch: main
-source_run_id: 50817559169
-last_synced: 2026-12-21T14:09:57.714Z
+source_branch: 8.0.0
+source_run_id: 50821809200
+last_synced: 2026-12-21T14:31:56.926Z
 ---
 
 <!-- header:start -->
@@ -49,7 +49,7 @@ Check out the tested source before calling this action; the reusable workflow do
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/ci-github-common/actions/quality/publish-ci-reports@8a59f38999bcf4993b2edcaa43522d5d3d39078f # 7.0.2
+- uses: hoverkraft-tech/ci-github-common/actions/quality/publish-ci-reports@73862de42705ab6c0002356ede16ab29aacde805 # 8.0.0
   with:
     # JSON needs context used to display producer job outcomes.
     # This input is required.
