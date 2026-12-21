@@ -2,9 +2,9 @@
 title: Lint
 source_repo: hoverkraft-tech/ci-github-go
 source_path: actions/lint/README.md
-source_branch: 2.0.0
-source_run_id: 50259327243
-last_synced: 2026-12-18T08:48:23.140Z
+source_branch: main
+source_run_id: 50786861197
+last_synced: 2026-12-21T11:11:52.129Z
 ---
 
 <!-- header:start -->
@@ -67,8 +67,8 @@ Producer jobs require actions: read and contents: read.
     working-directory: .
 
     # Pinned golangci-lint v2 release.
-    # Default: `v2.15.0`
-    golangci-lint-version: v2.15.0
+    # Default: `v2.16.0`
+    golangci-lint-version: v2.16.0
 
     # Trusted Bash replacement for the default checks. Write supported native reports under CI_REPORTS_DIR; test commands must honor CI_TEST_COVERAGE.
     command: ""
@@ -83,7 +83,7 @@ Producer jobs require actions: read and contents: read.
 | **Input**                   | **Description**                                                                                                                                  | **Required** | **Default** |
 | --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------ | ----------- |
 | **`working-directory`**     | Go module directory.                                                                                                                             | **false**    | `.`         |
-| **`golangci-lint-version`** | Pinned golangci-lint v2 release.                                                                                                                 | **false**    | `v2.15.0`   |
+| **`golangci-lint-version`** | Pinned golangci-lint v2 release.                                                                                                                 | **false**    | `v2.16.0`   |
 | **`command`**               | Trusted Bash replacement for the default checks. Write supported native reports under CI_REPORTS_DIR; test commands must honor CI_TEST_COVERAGE. | **false**    | -           |
 
 <!-- inputs:end -->
