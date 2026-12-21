@@ -43,7 +43,7 @@ on:
 permissions: {}
 jobs:
   sync-docs-dispatcher:
-    uses: hoverkraft-tech/public-docs/.github/workflows/sync-docs-dispatcher.yml@d626fd35d8ee0b8edc15def6ece6aa010993d722 # 0.5.1
+    uses: hoverkraft-tech/public-docs/.github/workflows/sync-docs-dispatcher.yml@763e7f52d85fc6833403b75413e9ea5814b181b1 # 0.6.0
     secrets:
       # Private key of the GitHub App used to dispatch the receiver.
       # This input is required.
