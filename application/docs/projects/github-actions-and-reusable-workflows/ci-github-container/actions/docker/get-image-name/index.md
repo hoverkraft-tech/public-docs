@@ -2,9 +2,9 @@
 title: Get Image Name
 source_repo: hoverkraft-tech/ci-github-container
 source_path: actions/docker/get-image-name/README.md
-source_branch: main
-source_run_id: 50890914582
-last_synced: 2026-12-21T20:42:01.421Z
+source_branch: 5.0.2
+source_run_id: 50920145645
+last_synced: 2026-12-21T23:21:40.456Z
 ---
 
 <!-- header:start -->
@@ -44,7 +44,7 @@ Action to forge the name of a given image including registry, repository and giv
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/ci-github-container/actions/docker/get-image-name@0335e2fb19adfc0d098125bcd263cb922a828277 # 5.0.1
+- uses: hoverkraft-tech/ci-github-container/actions/docker/get-image-name@ff181abf3a77f2842ca486eace7fea4defb8f335 # 5.0.2
   with:
     # OCI registry to prefix the image full name
     oci-registry: ""

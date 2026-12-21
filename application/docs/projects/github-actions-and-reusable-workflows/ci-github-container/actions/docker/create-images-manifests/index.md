@@ -2,9 +2,9 @@
 title: Create Images Manifests
 source_repo: hoverkraft-tech/ci-github-container
 source_path: actions/docker/create-images-manifests/README.md
-source_branch: main
-source_run_id: 50890914582
-last_synced: 2026-12-21T20:42:01.421Z
+source_branch: 5.0.2
+source_run_id: 50920145645
+last_synced: 2026-12-21T23:21:40.456Z
 ---
 
 <!-- header:start -->
@@ -56,7 +56,7 @@ permissions:
 ## Usage
 
 ````yaml
-- uses: hoverkraft-tech/ci-github-container/actions/docker/create-images-manifests@0335e2fb19adfc0d098125bcd263cb922a828277 # 5.0.1
+- uses: hoverkraft-tech/ci-github-container/actions/docker/create-images-manifests@ff181abf3a77f2842ca486eace7fea4defb8f335 # 5.0.2
   with:
     # OCI registry configuration used to pull, push and cache images.
     # Accepts either a registry hostname string (default format) or a JSON object.
@@ -253,7 +253,7 @@ jobs:
 
             // Build manifest-clone input: source = existing 1.0.0-rc.0 tag, destination = 1.0.0 tag.
             const cloneInput = {
-              [imageName]: https://github.com/hoverkraft-tech/ci-github-container/blob/main/actions/docker/create-images-manifests/%7B
+              [imageName]: https://github.com/hoverkraft-tech/ci-github-container/blob/5.0.2/actions/docker/create-images-manifests/%7B
                 ...originalImage,
                 tags: ["1.0.0"],
                 images: [`${originalImage.registry}/${originalImage.repository}:1.0.0-rc.0`],
@@ -264,7 +264,7 @@ jobs:
             core.setOutput("built-images", JSON.stringify(cloneInput));
 
       - id: clone-tag
-        uses: hoverkraft-tech/ci-github-container/actions/docker/create-images-manifests@0335e2fb19adfc0d098125bcd263cb922a828277 # 5.0.1
+        uses: hoverkraft-tech/ci-github-container/actions/docker/create-images-manifests@ff181abf3a77f2842ca486eace7fea4defb8f335 # 5.0.2
         with:
           oci-registry: ghcr.io
           oci-registry-username: ${{ github.repository_owner }}
