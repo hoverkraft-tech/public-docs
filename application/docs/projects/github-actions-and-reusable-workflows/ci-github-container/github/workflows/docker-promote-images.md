@@ -2,8 +2,8 @@
 source_repo: hoverkraft-tech/ci-github-container
 source_path: .github/workflows/docker-promote-images.md
 source_branch: main
-source_run_id: 50282600226
-last_synced: 2026-12-18T11:34:32.297Z
+source_run_id: 50890914582
+last_synced: 2026-12-21T20:42:01.421Z
 ---
 
 <!-- header:start -->
