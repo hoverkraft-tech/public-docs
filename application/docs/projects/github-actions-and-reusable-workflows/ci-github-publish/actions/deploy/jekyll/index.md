@@ -2,9 +2,9 @@
 title: Jekyll
 source_repo: hoverkraft-tech/ci-github-publish
 source_path: actions/deploy/jekyll/README.md
-source_branch: 3.1.6
-source_run_id: 49761852080
-last_synced: 2026-12-16T09:22:17.363Z
+source_branch: 3.1.7
+source_run_id: 50868642963
+last_synced: 2026-12-21T18:34:01.755Z
 ---
 
 <!-- header:start -->
@@ -59,7 +59,7 @@ Main steps performed by this action:
 ## Usage
 
 ````yaml
-- uses: hoverkraft-tech/ci-github-publish/actions/deploy/jekyll@9bdc7cb1abaa42bed6ecd66f48a742a22169a06a # 3.1.6
+- uses: hoverkraft-tech/ci-github-publish/actions/deploy/jekyll@382c41eadb7568dc1c34d82a291cac23b4db286b # 3.1.7
   with:
     # The Jekyll theme to use for the site.
     # Default: `jekyll-theme-cayman`
