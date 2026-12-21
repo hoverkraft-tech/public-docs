@@ -2,8 +2,8 @@
 source_repo: hoverkraft-tech/ci-github-nodejs
 source_path: .github/workflows/continuous-integration.md
 source_branch: main
-source_run_id: 50282559776
-last_synced: 2026-12-18T11:27:54.963Z
+source_run_id: 50833124298
+last_synced: 2026-12-21T15:34:08.385Z
 ---
 
 <!-- header:start -->
@@ -45,7 +45,7 @@ Producer calls require `actions: read` and `contents: read`. Lint and test actio
 upload validated artifacts; the caller publishes them once with Common's
 `publish-ci-reports.yml` after all checks. Configure publication destinations,
 write permissions and provider credentials only on that outer call.
-Follow the [common reporting guide](https://github.com/hoverkraft-tech/ci-github-common/blob/6.0.0/.github/workflows/publish-ci-reports.md#consumer-workflow)
+Follow the [common reporting guide](https://github.com/hoverkraft-tech/ci-github-common/blob/8.0.0/.github/workflows/publish-ci-reports.md#consumer-workflow)
 for the caller workflow, permissions and separate completion gate.
 
 ### Permissions
