@@ -2,9 +2,9 @@
 title: Helm Repository Dispatch
 source_repo: hoverkraft-tech/ci-github-publish
 source_path: actions/deploy/helm-repository-dispatch/README.md
-source_branch: 3.1.6
-source_run_id: 49761852080
-last_synced: 2026-12-16T09:22:17.363Z
+source_branch: 3.1.7
+source_run_id: 50868642963
+last_synced: 2026-12-21T18:34:01.755Z
 ---
 
 <!-- header:start -->
@@ -55,7 +55,7 @@ See [https://docs.github.com/en/actions/writing-workflows/choosing-when-your-wor
 ## Usage
 
 ````yaml
-- uses: hoverkraft-tech/ci-github-publish/actions/deploy/helm-repository-dispatch@9bdc7cb1abaa42bed6ecd66f48a742a22169a06a # 3.1.6
+- uses: hoverkraft-tech/ci-github-publish/actions/deploy/helm-repository-dispatch@382c41eadb7568dc1c34d82a291cac23b4db286b # 3.1.7
   with:
     # Deployment ID to be used in the ArgoCD application manifest
     # This input is required.
