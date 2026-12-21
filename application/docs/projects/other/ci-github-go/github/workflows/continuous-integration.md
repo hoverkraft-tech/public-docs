@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-go
 source_path: .github/workflows/continuous-integration.md
-source_branch: 2.0.0
-source_run_id: 50259327243
-last_synced: 2026-12-18T08:48:23.140Z
+source_branch: main
+source_run_id: 50786861197
+last_synced: 2026-12-21T11:11:52.129Z
 ---
 
 <!-- header:start -->
@@ -233,8 +233,8 @@ jobs:
       package: "false"
 
       # Pinned golangci-lint v2 release used by the lint action.
-      # Default: `v2.15.0`
-      golangci-lint-version: v2.15.0
+      # Default: `v2.16.0`
+      golangci-lint-version: v2.16.0
 ```
 
 <!-- usage:end -->
@@ -258,7 +258,7 @@ jobs:
 | **`dependency-review`**     | Review dependency changes on pull requests. Requires GitHub dependency review availability.                                                                                                 | **false**    | **boolean** | `true`              |
 | **`build`**                 | true for go build, a trusted Bash command, or a JSON object with command and artifact (one project-relative directory). false, null or empty disables build.                                | **false**    | **string**  | `true`              |
 | **`package`**               | Use "true" for a snapshot, a version tag for a release build, or JSON with tag, preset and main. False, null or empty disables packaging.                                                   | **false**    | **string**  | `false`             |
-| **`golangci-lint-version`** | Pinned golangci-lint v2 release used by the lint action.                                                                                                                                    | **false**    | **string**  | `v2.15.0`           |
+| **`golangci-lint-version`** | Pinned golangci-lint v2 release used by the lint action.                                                                                                                                    | **false**    | **string**  | `v2.16.0`           |
 
 <!-- inputs:end -->
 

@@ -2,9 +2,9 @@
 title: Build
 source_repo: hoverkraft-tech/ci-github-go
 source_path: actions/build/README.md
-source_branch: 2.0.0
-source_run_id: 50259327243
-last_synced: 2026-12-18T08:48:23.140Z
+source_branch: main
+source_run_id: 50786861197
+last_synced: 2026-12-21T11:11:52.129Z
 ---
 
 <!-- header:start -->
