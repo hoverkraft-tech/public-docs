@@ -2,9 +2,9 @@
 title: Create And Merge Pull Request
 source_repo: hoverkraft-tech/ci-github-common
 source_path: actions/create-and-merge-pull-request/README.md
-source_branch: main
-source_run_id: 50817559169
-last_synced: 2026-12-21T14:09:57.714Z
+source_branch: 8.0.0
+source_run_id: 50821809200
+last_synced: 2026-12-21T14:31:56.926Z
 ---
 
 <!-- header:start -->
@@ -56,7 +56,7 @@ See [https://docs.github.com/en/repositories/managing-your-repositorys-settings-
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/ci-github-common/actions/create-and-merge-pull-request@8a59f38999bcf4993b2edcaa43522d5d3d39078f # 7.0.2
+- uses: hoverkraft-tech/ci-github-common/actions/create-and-merge-pull-request@73862de42705ab6c0002356ede16ab29aacde805 # 8.0.0
   with:
     # GitHub token for creating and merging pull request (permissions contents: write and pull-requests: write).
     # See https://github.com/peter-evans/create-pull-request#action-inputs.
