@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-nodejs
 source_path: .github/workflows/prepare-package-release.md
-source_branch: main
-source_run_id: 50833124298
-last_synced: 2026-12-21T15:34:08.385Z
+source_branch: 5.0.2
+source_run_id: 50869834793
+last_synced: 2026-12-21T18:40:43.480Z
 ---
 
 <!-- header:start -->
@@ -121,7 +121,7 @@ on:
 permissions: {}
 jobs:
   prepare-package-release:
-    uses: hoverkraft-tech/ci-github-nodejs/.github/workflows/prepare-package-release.yml@8f4aec59f27feb40a346096045a35165589ac67f # 5.0.1
+    uses: hoverkraft-tech/ci-github-nodejs/.github/workflows/prepare-package-release.yml@f2b34f0bd47afc4708b4b47b0bf7471663b4f81c # 5.0.2
     permissions:
       actions: write
       contents: write

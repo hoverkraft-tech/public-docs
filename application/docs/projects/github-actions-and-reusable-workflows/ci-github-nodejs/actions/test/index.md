@@ -2,9 +2,9 @@
 title: Test
 source_repo: hoverkraft-tech/ci-github-nodejs
 source_path: actions/test/README.md
-source_branch: main
-source_run_id: 50833124298
-last_synced: 2026-12-21T15:34:08.385Z
+source_branch: 5.0.2
+source_run_id: 50869834793
+last_synced: 2026-12-21T18:40:43.480Z
 ---
 
 <!-- header:start -->
@@ -54,7 +54,7 @@ for publication and the separate completion gate.
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/ci-github-nodejs/actions/test@8f4aec59f27feb40a346096045a35165589ac67f # 5.0.1
+- uses: hoverkraft-tech/ci-github-nodejs/actions/test@f2b34f0bd47afc4708b4b47b0bf7471663b4f81c # 5.0.2
   with:
     # Disable project and dependency lifecycle scripts during installation.
     # Set false to allow installation hooks, subject to the package manager's script approval settings.

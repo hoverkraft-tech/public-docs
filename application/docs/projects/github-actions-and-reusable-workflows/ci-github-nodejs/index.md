@@ -2,9 +2,9 @@
 title: Ci GitHub Nodejs
 source_repo: hoverkraft-tech/ci-github-nodejs
 source_path: README.md
-source_branch: main
-source_run_id: 50833124298
-last_synced: 2026-12-21T15:34:08.385Z
+source_branch: 5.0.2
+source_run_id: 50869834793
+last_synced: 2026-12-21T18:40:43.480Z
 ---
 
 <!-- header:start -->
