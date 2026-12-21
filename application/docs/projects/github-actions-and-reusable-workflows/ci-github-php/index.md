@@ -3,58 +3,101 @@ title: Ci GitHub Php
 source_repo: hoverkraft-tech/ci-github-php
 source_path: README.md
 source_branch: main
-source_run_id: 50282541848
-last_synced: 2026-12-18T11:12:20.459Z
+source_run_id: 50791121321
+last_synced: 2026-12-21T11:39:56.621Z
 ---
+
+<!-- header:start -->
 
 # Continuous Integration - GitHub - PHP
 
+<div align="center">
+  <img src="/ci-github-php/assets/github/logo.svg" width="60px" align="center" alt="Logo for Continuous Integration - GitHub - PHP" />
+</div>
+
+---
+
+<!-- header:end -->
+
+<!-- badges:start -->
+
+[![Release](https://img.shields.io/github/v/release/hoverkraft-tech/ci-github-php)](https://github.com/hoverkraft-tech/ci-github-php/releases)
+[![License](https://img.shields.io/github/license/hoverkraft-tech/ci-github-php)](http://choosealicense.com/licenses/mit/)
+[![Stars](https://img.shields.io/github/stars/hoverkraft-tech/ci-github-php?style=social)](https://img.shields.io/github/stars/hoverkraft-tech/ci-github-php?style=social)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/hoverkraft-tech/ci-github-php/blob/main/CONTRIBUTING.md)
 ![GitHub Verified Creator](https://img.shields.io/badge/GitHub-Verified%20Creator-4493F8?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiBmaWxsPSJyZ2IoNjgsIDE0NywgMjQ4KSI+CiAgPHBhdGggZD0ibTkuNTg1LjUyLjkyOS42OGMuMTUzLjExMi4zMzEuMTg2LjUxOC4yMTVsMS4xMzguMTc1YTIuNjc4IDIuNjc4IDAgMCAxIDIuMjQgMi4yNGwuMTc0IDEuMTM5Yy4wMjkuMTg3LjEwMy4zNjUuMjE1LjUxOGwuNjguOTI4YTIuNjc3IDIuNjc3IDAgMCAxIDAgMy4xN2wtLjY4LjkyOGExLjE3NCAxLjE3NCAwIDAgMC0uMjE1LjUxOGwtLjE3NSAxLjEzOGEyLjY3OCAyLjY3OCAwIDAgMS0yLjI0MSAyLjI0MWwtMS4xMzguMTc1YTEuMTcgMS4xNyAwIDAgMC0uNTE4LjIxNWwtLjkyOC42OGEyLjY3NyAyLjY3NyAwIDAgMS0zLjE3IDBsLS45MjgtLjY4YTEuMTc0IDEuMTc0IDAgMCAwLS41MTgtLjIxNUwzLjgzIDE0LjQxYTIuNjc4IDIuNjc4IDAgMCAxLTIuMjQtMi4yNGwtLjE3NS0xLjEzOGExLjE3IDEuMTcgMCAwIDAtLjIxNS0uNTE4bC0uNjgtLjkyOGEyLjY3NyAyLjY3NyAwIDAgMSAwLTMuMTdsLjY4LS45MjhjLjExMi0uMTUzLjE4Ni0uMzMxLjIxNS0uNTE4bC4xNzUtMS4xNGEyLjY3OCAyLjY3OCAwIDAgMSAyLjI0LTIuMjRsMS4xMzktLjE3NWMuMTg3LS4wMjkuMzY1LS4xMDMuNTE4LS4yMTVsLjkyOC0uNjhhMi42NzcgMi42NzcgMCAwIDEgMy4xNyAwWk03LjMwMyAxLjcyOGwtLjkyNy42OGEyLjY3IDIuNjcgMCAwIDEtMS4xOC40ODlsLTEuMTM3LjE3NGExLjE3OSAxLjE3OSAwIDAgMC0uOTg3Ljk4N2wtLjE3NCAxLjEzNmEyLjY3NyAyLjY3NyAwIDAgMS0uNDg5IDEuMThsLS42OC45MjhhMS4xOCAxLjE4IDAgMCAwIDAgMS4zOTRsLjY4LjkyN2MuMjU2LjM0OC40MjQuNzUzLjQ4OSAxLjE4bC4xNzQgMS4xMzdjLjA3OC41MDkuNDc4LjkwOS45ODcuOTg3bDEuMTM2LjE3NGEyLjY3IDIuNjcgMCAwIDEgMS4xOC40ODlsLjkyOC42OGMuNDE0LjMwNS45NzkuMzA1IDEuMzk0IDBsLjkyNy0uNjhhMi42NyAyLjY3IDAgMCAxIDEuMTgtLjQ4OWwxLjEzNy0uMTc0YTEuMTggMS4xOCAwIDAgMCAuOTg3LS45ODdsLjE3NC0xLjEzNmEyLjY3IDIuNjcgMCAwIDEgLjQ4OS0xLjE4bC42OC0uOTI4YTEuMTc2IDEuMTc2IDAgMCAwIDAtMS4zOTRsLS42OC0uOTI3YTIuNjg2IDIuNjg2IDAgMCAxLS40ODktMS4xOGwtLjE3NC0xLjEzN2ExLjE3OSAxLjE3OSAwIDAgMC0uOTg3LS45ODdsLTEuMTM2LS4xNzRhMi42NzcgMi42NzcgMCAwIDEtMS4xOC0uNDg5bC0uOTI4LS42OGExLjE3NiAxLjE3NiAwIDAgMC0xLjM5NCAwWk0xMS4yOCA2Ljc4bC0zLjc1IDMuNzVhLjc1Ljc1IDAgMCAxLTEuMDYgMEw0LjcyIDguNzhhLjc1MS43NTEgMCAwIDEgLjAxOC0xLjA0Mi43NTEuNzUxIDAgMCAxIDEuMDQyLS4wMThMNyA4Ljk0bDMuMjItMy4yMmEuNzUxLjc1MSAwIDAgMSAxLjA0Mi4wMTguNzUxLjc1MSAwIDAgMSAuMDE4IDEuMDQyWiI+PC9wYXRoPgo8L3N2Zz4K)
 [![Continuous Integration](https://github.com/hoverkraft-tech/ci-github-php/actions/workflows/__main-ci.yml/badge.svg)](https://github.com/hoverkraft-tech/ci-github-php/actions/workflows/__main-ci.yml)
-[![GitHub tag](https://img.shields.io/github/tag/hoverkraft-tech/ci-github-php?include_prereleases=&sort=semver&color=blue)](https://github.com/hoverkraft-tech/ci-github-php/releases/)
-[![License](https://img.shields.io/badge/License-MIT-blue)](#license)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-Reusable GitHub Actions and workflows for PHP applications and Composer libraries.
-Install dependencies, lint, test, generate API documentation, and publish
-GitHub releases with Conventional Commit version planning.
+<!-- badges:end -->
+
+## Overview
+
+This repository provides opinionated GitHub Actions and reusable workflows for
+continuous integration in PHP applications and Composer libraries. It also
+supports API documentation generation and Composer package releases.
 
 ## Prerequisites
 
-Use GitHub.com and Linux runners. Self-hosted runners require GitHub Actions
-runner 2.336.0 or newer for native `$/` action references. GitHub Enterprise Server
-is not supported. Documentation builds require Docker on the runner.
+Use GitHub.com and a runner that supports same-repository `$/` references.
+Pin external actions and workflows to a reviewed commit SHA.
 
-Define project commands in Composer scripts. Start with the
-[CI guide](github/workflows/continuous-integration.md) for the default conventions and
-optional configuration.
+Self-hosted runners require version 2.336.0 or newer.
+Use Linux runners and define the project commands in Composer scripts.
+Documentation builds also require Docker.
+
+<!-- workflows:start -->
+
+## Reusable workflows
+
+| Workflow                                                                        | Description                                                                                       |
+| ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| [Continuous integration](github/workflows/continuous-integration.md)            | Use `continuous-integration.yml` from both your pull request and default-branch workflows.        |
+| [Build PHP documentation](github/workflows/documentation.md)                    | Build PHP API documentation with phpDocumentor and upload it for a separate deployment job.       |
+| [Prepare Composer Package Release](github/workflows/prepare-package-release.md) | Plan a Composer source release before validation, without changing repository state.              |
+| [Release Composer Package](github/workflows/release.md)                         | Publish a Composer library after preparation and successful validation of the same source commit. |
+
+<!-- workflows:end -->
+
+<!-- actions:start -->
 
 ## Actions
 
-### Continuous integration
+| Action                                                | Description                                                                                          |
+| ----------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| [Get PHP versions](actions/get-php-versions/index.md) | Discover stable PHP releases matching composer.json require.php using Composer constraints.          |
+| [Lint PHP](actions/lint/index.md)                     | Run PHP lint checks, fail on native errors and retain evidence for consolidated reporting.           |
+| [Setup PHP](actions/setup-php/index.md)               | Set up PHP and Composer, cache downloads and install project dependencies with or without lockfiles. |
+| [Test PHP](actions/test/index.md)                     | Run PHP tests, fail on native errors and retain evidence for consolidated reporting.                 |
 
-- [Lint](actions/lint/index.md): run Composer lint scripts and report issues.
-- [Test](actions/test/index.md): run tests, reports and coverage.
-- [Test a Composer distribution](actions/package/test/index.md): check the committed source as an installed dependency.
+### Package
 
-### Environment setup
+| Action                                                 | Description                                                                                                   |
+| ------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------- |
+| [Test Composer package](actions/package/test/index.md) | Test the committed Composer distribution in an isolated production installation, respecting Git export rules. |
 
-- [Get PHP versions](actions/get-php-versions/index.md): discover stable versions allowed by Composer.
-- [Setup PHP](actions/setup-php/index.md): install PHP and Composer dependencies.
+<!-- actions:end -->
 
-## Reusable workflows and guides
-
-- [Continuous integration](github/workflows/continuous-integration.md): reusable CI inputs and outputs.
-- [Documentation](github/workflows/documentation.md): generate PHP API documentation for separate deployment.
-- [Prepare package release](github/workflows/prepare-package-release.md): plan a version before validation.
-- [Release](github/workflows/release.md): manual and scheduled Composer releases, configuration and recovery.
-- [Documentation index](https://github.com/hoverkraft-tech/ci-github-php/blob/main/docs/README.md): usage and development guides.
+<!-- contributing:start -->
 
 ## Contributing
 
-See the [contributing guidelines](CONTRIBUTING.md) and
-[development guide](https://github.com/hoverkraft-tech/ci-github-php/blob/main/docs/development/README.md).
+Contributions are welcome! Please see the [contributing guidelines](https://github.com/hoverkraft-tech/ci-github-php/blob/main/CONTRIBUTING.md) for more details.
+
+<!-- contributing:end -->
+
+<!-- security:start -->
+<!-- security:end -->
+
+<!-- license:start -->
 
 ## License
 
-[MIT](https://github.com/hoverkraft-tech/ci-github-php/blob/main/LICENSE). Copyright [Hoverkraft](https://hoverkraft.cloud).
+This project is licensed under the MIT License.
+
+SPDX-License-Identifier: MIT
+
+Copyright © 2026 hoverkraft-tech
+
+For more details, see the [license](http://choosealicense.com/licenses/mit/).
+
+<!-- license:end -->
