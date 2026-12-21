@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-nodejs
 source_path: .github/workflows/release.md
-source_branch: main
-source_run_id: 50833124298
-last_synced: 2026-12-21T15:34:08.385Z
+source_branch: 5.0.2
+source_run_id: 50869834793
+last_synced: 2026-12-21T18:40:43.480Z
 ---
 
 <!-- header:start -->
@@ -565,7 +565,7 @@ original tag and source identity when finishing a partial release.
 ## Contributor validation
 
 Unit tests live beside the implementation of each action in
-[`actions/package`](https://github.com/hoverkraft-tech/ci-github-nodejs/blob/main/actions/package) and [`actions/release`](https://github.com/hoverkraft-tech/ci-github-nodejs/blob/main/actions/release).
+[`actions/package`](https://github.com/hoverkraft-tech/ci-github-nodejs/blob/5.0.2/actions/package) and [`actions/release`](https://github.com/hoverkraft-tech/ci-github-nodejs/blob/5.0.2/actions/release).
 Each action with unit tests owns its private `package.json`, lockfile and test
 dependencies. Run one action's tests independently, for example:
 
@@ -630,7 +630,7 @@ covered by the local helper suite or the read-only action checks. A passing unit
 is not evidence that GitHub workflow conditions, permissions or dispatch wiring work.
 
 Each action test package links its `.node-version` directly to the root runtime file.
-[Renovate](https://github.com/hoverkraft-tech/ci-github-nodejs/blob/main/docs/development/dependency-updates.md) proposes reviewed runtime updates. Run `make lint`
+[Renovate](https://github.com/hoverkraft-tech/ci-github-nodejs/blob/5.0.2/docs/development/dependency-updates.md) proposes reviewed runtime updates. Run `make lint`
 for repository linting. Generate public action/workflow references through CI
 Dokumentor. Edit workflow/action metadata for generated reference sections. This
 release guide lives outside CI Dokumentor's section markers in this file, which
@@ -711,7 +711,7 @@ on:
 permissions: {}
 jobs:
   release:
-    uses: hoverkraft-tech/ci-github-nodejs/.github/workflows/release.yml@8f4aec59f27feb40a346096045a35165589ac67f # 5.0.1
+    uses: hoverkraft-tech/ci-github-nodejs/.github/workflows/release.yml@f2b34f0bd47afc4708b4b47b0bf7471663b4f81c # 5.0.2
     permissions:
       actions: read
       contents: write
