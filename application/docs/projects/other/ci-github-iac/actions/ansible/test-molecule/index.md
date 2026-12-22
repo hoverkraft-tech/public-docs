@@ -3,8 +3,8 @@ title: Test Molecule
 source_repo: hoverkraft-tech/ci-github-iac
 source_path: actions/ansible/test-molecule/README.md
 source_branch: main
-source_run_id: 50594122160
-last_synced: 2026-12-20T07:07:52.843Z
+source_run_id: 51046910183
+last_synced: 2026-12-22T11:41:48.532Z
 ---
 
 <!-- header:start -->
@@ -109,7 +109,7 @@ Never execute untrusted tests via pull_request_target.
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/ci-github-iac/actions/ansible/test-molecule@1d2a3a8c1c413a8a8719c2ba3f136bd065c46e70 # 2.0.0
+- uses: hoverkraft-tech/ci-github-iac/actions/ansible/test-molecule@48e1e6ed800fcb4d7b8f7f5dc7a76b5b14252c1f # 2.0.1
   with:
     # Checkout-relative directory containing molecule.yml. The scenario defines its inventory, playbooks and test sequence.
     # This input is required.

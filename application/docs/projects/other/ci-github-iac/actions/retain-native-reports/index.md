@@ -3,8 +3,8 @@ title: Retain Native Reports
 source_repo: hoverkraft-tech/ci-github-iac
 source_path: actions/retain-native-reports/README.md
 source_branch: main
-source_run_id: 50594122160
-last_synced: 2026-12-20T07:07:52.843Z
+source_run_id: 51046910183
+last_synced: 2026-12-22T11:41:48.532Z
 ---
 
 <!-- header:start -->
@@ -44,7 +44,7 @@ The common reporting workflow owns consolidated publication.
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/ci-github-iac/actions/retain-native-reports@1d2a3a8c1c413a8a8719c2ba3f136bd065c46e70 # 2.0.0
+- uses: hoverkraft-tech/ci-github-iac/actions/retain-native-reports@48e1e6ed800fcb4d7b8f7f5dc7a76b5b14252c1f # 2.0.1
   with:
     # Newline-separated native report paths selected by the producer.
     # This input is required.
