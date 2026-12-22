@@ -2,9 +2,9 @@
 title: Test
 source_repo: hoverkraft-tech/ci-github-python
 source_path: actions/package/test/README.md
-source_branch: main
-source_run_id: 51067412007
-last_synced: 2026-12-22T13:23:44.737Z
+source_branch: 2.0.0
+source_run_id: 51072971656
+last_synced: 2026-12-22T13:54:35.854Z
 ---
 
 <!-- header:start -->
@@ -78,7 +78,7 @@ See the [continuous integration workflow](../../../github/workflows/continuous-i
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/ci-github-python/actions/package/test@3af53bf5b74d77ad58b205132f106980bed3a623 # 1.0.1
+- uses: hoverkraft-tech/ci-github-python/actions/package/test@9a2a77d1c5333f9959178823aced98d0319973cb # 2.0.0
   with:
     # uv package directory with a build-system.
     # Default: `.`
