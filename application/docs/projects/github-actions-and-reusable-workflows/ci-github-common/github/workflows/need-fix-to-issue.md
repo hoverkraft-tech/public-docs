@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-common
 source_path: .github/workflows/need-fix-to-issue.md
-source_branch: main
-source_run_id: 51040307471
-last_synced: 2026-12-22T11:05:21.196Z
+source_branch: 8.0.2
+source_run_id: 51072539574
+last_synced: 2026-12-22T13:54:59.722Z
 ---
 
 <!-- header:start -->
@@ -62,7 +62,7 @@ on:
 permissions: {}
 jobs:
   need-fix-to-issue:
-    uses: hoverkraft-tech/ci-github-common/.github/workflows/need-fix-to-issue.yml@73862de42705ab6c0002356ede16ab29aacde805 # 8.0.0
+    uses: hoverkraft-tech/ci-github-common/.github/workflows/need-fix-to-issue.yml@8236de65f1b3ceab260e7f5fd6bcab99c25940f0 # 8.0.2
     permissions:
       contents: read
       issues: write

@@ -2,9 +2,9 @@
 title: Need Fix To Issue
 source_repo: hoverkraft-tech/ci-github-common
 source_path: actions/need-fix-to-issue/README.md
-source_branch: main
-source_run_id: 51040307471
-last_synced: 2026-12-22T11:05:21.196Z
+source_branch: 8.0.2
+source_run_id: 51072539574
+last_synced: 2026-12-22T13:54:59.722Z
 ---
 
 <!-- header:start -->
@@ -47,7 +47,7 @@ Create issues from TODO/FIXME comments, assign the Bug issue type, and close dup
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/ci-github-common/actions/need-fix-to-issue@73862de42705ab6c0002356ede16ab29aacde805 # 8.0.0
+- uses: hoverkraft-tech/ci-github-common/actions/need-fix-to-issue@8236de65f1b3ceab260e7f5fd6bcab99c25940f0 # 8.0.2
   with:
     # The SHA of the commit to get the diff for.
     manual-commit-ref: ""
