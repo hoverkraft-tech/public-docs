@@ -2,9 +2,9 @@
 title: Discover
 source_repo: hoverkraft-tech/ci-github-nodejs
 source_path: actions/package/discover/README.md
-source_branch: main
-source_run_id: 51040904202
-last_synced: 2026-12-22T11:14:47.365Z
+source_branch: 6.0.0
+source_run_id: 51074253893
+last_synced: 2026-12-22T14:08:52.383Z
 ---
 
 <!-- header:start -->
@@ -41,7 +41,7 @@ Select public packages from workspace configuration or an explicit directory lis
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/ci-github-nodejs/actions/package/discover@f2b34f0bd47afc4708b4b47b0bf7471663b4f81c # 5.0.2
+- uses: hoverkraft-tech/ci-github-nodejs/actions/package/discover@397d24655353464c26297c227b83c8bb4348fbbe # 6.0.0
   with:
     # Project root containing package.json and package manager configuration.
     # Default: `.`
