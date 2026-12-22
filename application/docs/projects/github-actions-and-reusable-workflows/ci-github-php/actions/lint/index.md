@@ -2,9 +2,9 @@
 title: Lint
 source_repo: hoverkraft-tech/ci-github-php
 source_path: actions/lint/README.md
-source_branch: 4.0.0
-source_run_id: 51072372560
-last_synced: 2026-12-22T13:52:43.218Z
+source_branch: main
+source_run_id: 51125213980
+last_synced: 2026-12-22T17:42:22.973Z
 ---
 
 <!-- header:start -->

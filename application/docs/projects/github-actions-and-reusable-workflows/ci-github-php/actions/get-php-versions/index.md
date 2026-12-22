@@ -2,9 +2,9 @@
 title: Get Php Versions
 source_repo: hoverkraft-tech/ci-github-php
 source_path: actions/get-php-versions/README.md
-source_branch: 4.0.0
-source_run_id: 51072372560
-last_synced: 2026-12-22T13:52:43.218Z
+source_branch: main
+source_run_id: 51125213980
+last_synced: 2026-12-22T17:42:22.973Z
 ---
 
 <!-- header:start -->
@@ -37,8 +37,8 @@ Declare supported PHP versions in `composer.json`:
 ```
 
 The CI workflow discovers stable releases allowed by that constraint and tests
-the newest matching patch of each minor. Its highest version runs lint and package
-checks and collects coverage. A new stable minor is included when the constraint
+the newest matching patch of each minor. Its highest version runs package checks
+and collects coverage. A new stable minor is included when the constraint
 already allows it. Explicitly restricted ranges require a deliberate Composer change
 before CI adds another minor. End-of-life versions remain tested when still allowed.
 
@@ -57,7 +57,9 @@ version when the job needs it.
 ### Overrides
 
 `php-versions` overrides the CI matrix. The highest version is primary. Automatic matrix
-discovery uses `require.php` even when a `.php-version` file exists.
+discovery uses `require.php` even when a `.php-version` file exists. Lint runs
+once on the primary version, unless automatic discovery finds a `.php-version`
+file for the lint tools. An explicit matrix takes precedence.
 
 The setup action selects its runtime in this order:
 
