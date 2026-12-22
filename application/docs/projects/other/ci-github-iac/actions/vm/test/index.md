@@ -2,9 +2,9 @@
 title: Test
 source_repo: hoverkraft-tech/ci-github-iac
 source_path: actions/vm/test/README.md
-source_branch: main
-source_run_id: 51046910183
-last_synced: 2026-12-22T11:41:48.532Z
+source_branch: 2.0.2
+source_run_id: 51071793314
+last_synced: 2026-12-22T13:58:58.933Z
 ---
 
 <!-- header:start -->
@@ -81,7 +81,7 @@ Never use pull_request_target to execute untrusted suites.
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/ci-github-iac/actions/vm/test@48e1e6ed800fcb4d7b8f7f5dc7a76b5b14252c1f # 2.0.1
+- uses: hoverkraft-tech/ci-github-iac/actions/vm/test@33d6775c34d91454c813e77cfd0e6ef14bda6b67 # 2.0.2
   with:
     # VM reference returned by vm/create in the same job; works with either backend.
     # This input is required.

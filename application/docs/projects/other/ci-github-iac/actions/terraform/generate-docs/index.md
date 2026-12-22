@@ -2,9 +2,9 @@
 title: Generate Docs
 source_repo: hoverkraft-tech/ci-github-iac
 source_path: actions/terraform/generate-docs/README.md
-source_branch: main
-source_run_id: 51046910183
-last_synced: 2026-12-22T11:41:48.532Z
+source_branch: 2.0.2
+source_run_id: 51071793314
+last_synced: 2026-12-22T13:58:58.933Z
 ---
 
 <!-- header:start -->
@@ -37,7 +37,7 @@ This action only edits the checkout; callers own committing or publishing change
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/ci-github-iac/actions/terraform/generate-docs@48e1e6ed800fcb4d7b8f7f5dc7a76b5b14252c1f # 2.0.1
+- uses: hoverkraft-tech/ci-github-iac/actions/terraform/generate-docs@33d6775c34d91454c813e77cfd0e6ef14bda6b67 # 2.0.2
   with:
     # Checkout-relative root containing Terraform modules to document.
     # Default: `.`
