@@ -2,9 +2,9 @@
 title: Generate Docs
 source_repo: hoverkraft-tech/ci-github-container
 source_path: actions/helm/generate-docs/README.md
-source_branch: main
-source_run_id: 51041021163
-last_synced: 2026-12-22T11:20:47.755Z
+source_branch: 5.0.3
+source_run_id: 51075283634
+last_synced: 2026-12-22T14:18:28.194Z
 ---
 
 <!-- header:start -->
@@ -42,7 +42,7 @@ Formatting runs from committed JavaScript and data in dist, without Node.js setu
 Retains Textlint/Markdownlint configuration and ignores, Prettier configuration and caller-owned plugins.
 Custom modules must already be available in the caller checkout; missing modules or invalid configuration fail.
 Remaining Markdown style findings are advisory; Textlint errors and Prettier failures block publication.
-See [the bundling decision](https://github.com/hoverkraft-tech/ci-github-container/blob/main/docs/adr/0011-skip-unchanged-helm-documentation.md#bundle-formatting-tools).
+See [the bundling decision](https://github.com/hoverkraft-tech/ci-github-container/blob/5.0.3/docs/adr/0011-skip-unchanged-helm-documentation.md#bundle-formatting-tools).
 
 <!-- overview:end -->
 
@@ -51,7 +51,7 @@ See [the bundling decision](https://github.com/hoverkraft-tech/ci-github-contain
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/ci-github-container/actions/helm/generate-docs@ff181abf3a77f2842ca486eace7fea4defb8f335 # 5.0.2
+- uses: hoverkraft-tech/ci-github-container/actions/helm/generate-docs@0ab8fc16d79b968e7d065e4026d4c803bd066a91 # 5.0.3
   with:
     # Working directory
     # Default: `${{ github.workspace }}`
@@ -79,7 +79,7 @@ See [the bundling decision](https://github.com/hoverkraft-tech/ci-github-contain
     # docs/
     # e2e/
     # README.md
-    # See [the decision](https://github.com/hoverkraft-tech/ci-github-container/blob/main/docs/adr/0011-skip-unchanged-helm-documentation.md) for safety and recovery behavior.
+    # See [the decision](https://github.com/hoverkraft-tech/ci-github-container/blob/5.0.3/docs/adr/0011-skip-unchanged-helm-documentation.md) for safety and recovery behavior.
     skip-if-only-changed: ""
 
     # Merge strategy for the documentation pull request: `merge`, `rebase`, or `squash`.
@@ -111,36 +111,36 @@ See [the bundling decision](https://github.com/hoverkraft-tech/ci-github-contain
 
 ## Inputs
 
-| **Input**                  | **Description**                                                                                                                                                           | **Required** | **Default**               |
-| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | ------------------------- |
-| **`working-directory`**    | Working directory                                                                                                                                                         | **false**    | `${{ github.workspace }}` |
-| **`checkout-ref`**         | The Git ref to checkout before generating documentation.                                                                                                                  | **false**    | `${{ github.ref }}`       |
-|                            | Can be a branch, tag or commit SHA.                                                                                                                                       |              |                           |
-|                            | Set to an empty string to skip checkout.                                                                                                                                  |              |                           |
-| **`values-file`**          | Path to the values file to use for generating the documentation.                                                                                                          | **false**    | -                         |
-|                            | See [https://github.com/losisin/helm-values-schema-json-action](https://github.com/losisin/helm-values-schema-json-action).                                               |              |                           |
-| **`skip-if-only-changed`** | Optional newline-separated repository-relative files or directories whose changes cannot affect chart documentation.                                                      | **false**    | -                         |
-|                            | Paths are literal, and directories must end with a slash. Empty keeps generation unconditional.                                                                           |              |                           |
-|                            | On the first attempt of a default-branch push, skip only when every change since the same workflow's last successful push is listed.                                      |              |                           |
-|                            | Chart search paths and the explicit values file always require generation. Missing history, API/Git uncertainty, local edits and reruns generate normally.                |              |                           |
-|                            | Requires a caller checkout and actions: read plus contents: read to inspect history; missing access falls back to generation.                                             |              |                           |
-|                            | Invoke after required checks on every default-branch push; additional job/path filters can hide pending documentation changes.                                            |              |                           |
-|                            | Keep this list aligned with custom templates. For example:                                                                                                                |              |                           |
-|                            | application/                                                                                                                                                              |              |                           |
-|                            | docs/                                                                                                                                                                     |              |                           |
-|                            | e2e/                                                                                                                                                                      |              |                           |
-|                            | README.md                                                                                                                                                                 |              |                           |
-|                            | See [the decision](https://github.com/hoverkraft-tech/ci-github-container/blob/main/docs/adr/0011-skip-unchanged-helm-documentation.md) for safety and recovery behavior. |              |                           |
-| **`merge-method`**         | Merge strategy for the documentation pull request: `merge`, `rebase`, or `squash`.                                                                                        | **false**    | `rebase`                  |
-|                            | Use `squash` for branches requiring signed commits and enable squash merging in the repository settings.                                                                  |              |                           |
-| **`github-token`**         | GitHub Token to create and merge pull request.                                                                                                                            | **false**    | `${{ github.token }}`     |
-|                            | Permissions:                                                                                                                                                              |              |                           |
-|                            | - contents: write                                                                                                                                                         |              |                           |
-|                            | - pull-requests: write                                                                                                                                                    |              |                           |
-| **`github-app-client-id`** | GitHub App client ID to generate GitHub token in place of github-token.                                                                                                   | **false**    | -                         |
-|                            | See [https://github.com/actions/create-github-app-token](https://github.com/actions/create-github-app-token).                                                             |              |                           |
-| **`github-app-key`**       | GitHub App private key to generate GitHub token in place of github-token.                                                                                                 | **false**    | -                         |
-|                            | See [https://github.com/actions/create-github-app-token](https://github.com/actions/create-github-app-token).                                                             |              |                           |
+| **Input**                  | **Description**                                                                                                                                                            | **Required** | **Default**               |
+| -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | ------------------------- |
+| **`working-directory`**    | Working directory                                                                                                                                                          | **false**    | `${{ github.workspace }}` |
+| **`checkout-ref`**         | The Git ref to checkout before generating documentation.                                                                                                                   | **false**    | `${{ github.ref }}`       |
+|                            | Can be a branch, tag or commit SHA.                                                                                                                                        |              |                           |
+|                            | Set to an empty string to skip checkout.                                                                                                                                   |              |                           |
+| **`values-file`**          | Path to the values file to use for generating the documentation.                                                                                                           | **false**    | -                         |
+|                            | See [https://github.com/losisin/helm-values-schema-json-action](https://github.com/losisin/helm-values-schema-json-action).                                                |              |                           |
+| **`skip-if-only-changed`** | Optional newline-separated repository-relative files or directories whose changes cannot affect chart documentation.                                                       | **false**    | -                         |
+|                            | Paths are literal, and directories must end with a slash. Empty keeps generation unconditional.                                                                            |              |                           |
+|                            | On the first attempt of a default-branch push, skip only when every change since the same workflow's last successful push is listed.                                       |              |                           |
+|                            | Chart search paths and the explicit values file always require generation. Missing history, API/Git uncertainty, local edits and reruns generate normally.                 |              |                           |
+|                            | Requires a caller checkout and actions: read plus contents: read to inspect history; missing access falls back to generation.                                              |              |                           |
+|                            | Invoke after required checks on every default-branch push; additional job/path filters can hide pending documentation changes.                                             |              |                           |
+|                            | Keep this list aligned with custom templates. For example:                                                                                                                 |              |                           |
+|                            | application/                                                                                                                                                               |              |                           |
+|                            | docs/                                                                                                                                                                      |              |                           |
+|                            | e2e/                                                                                                                                                                       |              |                           |
+|                            | README.md                                                                                                                                                                  |              |                           |
+|                            | See [the decision](https://github.com/hoverkraft-tech/ci-github-container/blob/5.0.3/docs/adr/0011-skip-unchanged-helm-documentation.md) for safety and recovery behavior. |              |                           |
+| **`merge-method`**         | Merge strategy for the documentation pull request: `merge`, `rebase`, or `squash`.                                                                                         | **false**    | `rebase`                  |
+|                            | Use `squash` for branches requiring signed commits and enable squash merging in the repository settings.                                                                   |              |                           |
+| **`github-token`**         | GitHub Token to create and merge pull request.                                                                                                                             | **false**    | `${{ github.token }}`     |
+|                            | Permissions:                                                                                                                                                               |              |                           |
+|                            | - contents: write                                                                                                                                                          |              |                           |
+|                            | - pull-requests: write                                                                                                                                                     |              |                           |
+| **`github-app-client-id`** | GitHub App client ID to generate GitHub token in place of github-token.                                                                                                    | **false**    | -                         |
+|                            | See [https://github.com/actions/create-github-app-token](https://github.com/actions/create-github-app-token).                                                              |              |                           |
+| **`github-app-key`**       | GitHub App private key to generate GitHub token in place of github-token.                                                                                                  | **false**    | -                         |
+|                            | See [https://github.com/actions/create-github-app-token](https://github.com/actions/create-github-app-token).                                                              |              |                           |
 
 <!-- inputs:end -->
 

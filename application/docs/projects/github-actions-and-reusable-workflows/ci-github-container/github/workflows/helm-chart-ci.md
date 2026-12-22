@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-container
 source_path: .github/workflows/helm-chart-ci.md
-source_branch: main
-source_run_id: 51041021163
-last_synced: 2026-12-22T11:20:47.755Z
+source_branch: 5.0.3
+source_run_id: 51075283634
+last_synced: 2026-12-22T14:18:28.194Z
 ---
 
 <!-- header:start -->
@@ -54,7 +54,7 @@ Set upload-artifact for a later publication job. The immutable artifact-id and
 checksum identify this invocation's archive in this run (retained seven days); never select by a
 wildcard or latest run. Failed/cancelled validation returns no successful outputs.
 The release entrypoint composes this handoff without repeating validation.
-Pin callers to a reviewed release SHA. See [ADR 0009](https://github.com/hoverkraft-tech/ci-github-container/blob/main/docs/adr/0009-compose-helm-validation-and-release-workflows.md).
+Pin callers to a reviewed release SHA. See [ADR 0009](https://github.com/hoverkraft-tech/ci-github-container/blob/5.0.3/docs/adr/0009-compose-helm-validation-and-release-workflows.md).
 
 ### Permissions
 
@@ -155,7 +155,7 @@ on:
 permissions: {}
 jobs:
   helm-chart-ci:
-    uses: hoverkraft-tech/ci-github-container/.github/workflows/helm-chart-ci.yml@ff181abf3a77f2842ca486eace7fea4defb8f335 # 5.0.2
+    uses: hoverkraft-tech/ci-github-container/.github/workflows/helm-chart-ci.yml@0ab8fc16d79b968e7d065e4026d4c803bd066a91 # 5.0.3
     permissions:
       contents: read
       packages: read
