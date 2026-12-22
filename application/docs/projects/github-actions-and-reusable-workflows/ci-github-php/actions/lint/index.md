@@ -2,9 +2,9 @@
 title: Lint
 source_repo: hoverkraft-tech/ci-github-php
 source_path: actions/lint/README.md
-source_branch: main
-source_run_id: 51125213980
-last_synced: 2026-12-22T17:42:22.973Z
+source_branch: 4.0.1
+source_run_id: 51157207053
+last_synced: 2026-12-22T20:11:33.085Z
 ---
 
 <!-- header:start -->
@@ -39,7 +39,7 @@ Requires actions: read and contents: read. Publish once with publish-ci-reports.
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/ci-github-php/actions/lint@db7b1b090b700e304dd243a33f76c5477241920b # 4.0.0
+- uses: hoverkraft-tech/ci-github-php/actions/lint@ce1de33a20e028d3fbc3c3320f70034d5fde5fb5 # 4.0.1
   with:
     # Composer project directory, with its dependencies installed.
     # Default: `.`
