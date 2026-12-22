@@ -2,9 +2,9 @@
 title: Publish
 source_repo: hoverkraft-tech/ci-github-python
 source_path: actions/package/publish/README.md
-source_branch: main
-source_run_id: 51067412007
-last_synced: 2026-12-22T13:23:44.737Z
+source_branch: 2.0.0
+source_run_id: 51072971656
+last_synced: 2026-12-22T13:54:35.854Z
 ---
 
 <!-- header:start -->
@@ -63,7 +63,7 @@ On retry, uv skips files with identical hashes and rejects conflicting files.
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/ci-github-python/actions/package/publish@3af53bf5b74d77ad58b205132f106980bed3a623 # 1.0.1
+- uses: hoverkraft-tech/ci-github-python/actions/package/publish@9a2a77d1c5333f9959178823aced98d0319973cb # 2.0.0
   with:
     # Release tag passed to Python CI as the package input.
     # This input is required.

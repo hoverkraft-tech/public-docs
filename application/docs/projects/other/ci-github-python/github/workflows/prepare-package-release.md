@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-python
 source_path: .github/workflows/prepare-package-release.md
-source_branch: main
-source_run_id: 51067412007
-last_synced: 2026-12-22T13:23:44.737Z
+source_branch: 2.0.0
+source_run_id: 51072971656
+last_synced: 2026-12-22T13:54:35.854Z
 ---
 
 <!-- header:start -->
@@ -68,7 +68,7 @@ on:
 permissions: {}
 jobs:
   prepare-package-release:
-    uses: hoverkraft-tech/ci-github-python/.github/workflows/prepare-package-release.yml@3af53bf5b74d77ad58b205132f106980bed3a623 # 1.0.1
+    uses: hoverkraft-tech/ci-github-python/.github/workflows/prepare-package-release.yml@9a2a77d1c5333f9959178823aced98d0319973cb # 2.0.0
     permissions:
       contents: read
       pull-requests: read
