@@ -2,8 +2,8 @@
 source_repo: hoverkraft-tech/ci-github-python
 source_path: .github/workflows/continuous-integration.md
 source_branch: main
-source_run_id: 51048099254
-last_synced: 2026-12-22T11:44:21.682Z
+source_run_id: 51067412007
+last_synced: 2026-12-22T13:23:44.737Z
 ---
 
 <!-- header:start -->
@@ -217,8 +217,8 @@ jobs:
       package: "false"
 
       # Pinned uv release.
-      # Default: `0.13.14`
-      uv-version: 0.13.14
+      # Default: `0.13.15`
+      uv-version: 0.13.15
 ```
 
 <!-- usage:end -->
@@ -241,7 +241,7 @@ jobs:
 | **`code-ql`**           | CodeQL language or JSON options (languages, config-file). An empty string disables CodeQL.                                                                                          | **false**    | **string**  | `python`            |
 | **`dependency-review`** | Review dependency changes on pull requests. Requires GitHub dependency review availability.                                                                                         | **false**    | **boolean** | `true`              |
 | **`package`**           | false disables packaging. true tests the current project version. A prepared tag builds a release. A JSON object accepts tag and tests (Bash smoke commands).                       | **false**    | **string**  | `false`             |
-| **`uv-version`**        | Pinned uv release.                                                                                                                                                                  | **false**    | **string**  | `0.13.14`           |
+| **`uv-version`**        | Pinned uv release.                                                                                                                                                                  | **false**    | **string**  | `0.13.15`           |
 
 <!-- inputs:end -->
 

@@ -3,8 +3,8 @@ title: Setup Python
 source_repo: hoverkraft-tech/ci-github-python
 source_path: actions/setup-python/README.md
 source_branch: main
-source_run_id: 51048099254
-last_synced: 2026-12-22T11:44:21.682Z
+source_run_id: 51067412007
+last_synced: 2026-12-22T13:23:44.737Z
 ---
 
 <!-- header:start -->
@@ -101,8 +101,8 @@ See the [continuous integration workflow](../../github/workflows/continuous-inte
     python-version: ""
 
     # Pinned uv release.
-    # Default: `0.13.14`
-    uv-version: 0.13.14
+    # Default: `0.13.15`
+    uv-version: 0.13.15
 
     # Synchronize locked dependencies and the project. Disable for tooling-only jobs.
     # Default: `true`
@@ -119,7 +119,7 @@ See the [continuous integration workflow](../../github/workflows/continuous-inte
 | -------------------------- | ------------------------------------------------------------------------------------- | ------------ | ----------- |
 | **`working-directory`**    | uv project directory inside the checkout.                                             | **false**    | `.`         |
 | **`python-version`**       | Explicit Python version. Empty uses the project's .python-version or requires-python. | **false**    | -           |
-| **`uv-version`**           | Pinned uv release.                                                                    | **false**    | `0.13.14`   |
+| **`uv-version`**           | Pinned uv release.                                                                    | **false**    | `0.13.15`   |
 | **`install-dependencies`** | Synchronize locked dependencies and the project. Disable for tooling-only jobs.       | **false**    | `true`      |
 
 <!-- inputs:end -->

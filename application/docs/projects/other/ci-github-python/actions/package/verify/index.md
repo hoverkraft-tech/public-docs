@@ -3,8 +3,8 @@ title: Verify
 source_repo: hoverkraft-tech/ci-github-python
 source_path: actions/package/verify/README.md
 source_branch: main
-source_run_id: 51048099254
-last_synced: 2026-12-22T11:44:21.682Z
+source_run_id: 51067412007
+last_synced: 2026-12-22T13:23:44.737Z
 ---
 
 <!-- header:start -->
