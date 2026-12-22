@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-php
 source_path: .github/workflows/documentation.md
-source_branch: main
-source_run_id: 51044918507
-last_synced: 2026-12-22T11:30:06.724Z
+source_branch: 4.0.0
+source_run_id: 51072372560
+last_synced: 2026-12-22T13:52:43.218Z
 ---
 
 <!-- header:start -->
@@ -46,7 +46,7 @@ on:
 permissions: {}
 jobs:
   documentation:
-    uses: hoverkraft-tech/ci-github-php/.github/workflows/documentation.yml@b76a229cc4699d0608ea98e28d6c0a416660fe86 # 3.0.0
+    uses: hoverkraft-tech/ci-github-php/.github/workflows/documentation.yml@db7b1b090b700e304dd243a33f76c5477241920b # 4.0.0
     permissions:
       contents: read
     with:

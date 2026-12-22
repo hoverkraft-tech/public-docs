@@ -2,9 +2,9 @@
 title: Test
 source_repo: hoverkraft-tech/ci-github-php
 source_path: actions/package/test/README.md
-source_branch: main
-source_run_id: 51044918507
-last_synced: 2026-12-22T11:30:06.724Z
+source_branch: 4.0.0
+source_run_id: 51072372560
+last_synced: 2026-12-22T13:52:43.218Z
 ---
 
 <!-- header:start -->
@@ -30,7 +30,7 @@ Test the committed Composer distribution in an isolated production installation,
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/ci-github-php/actions/package/test@b76a229cc4699d0608ea98e28d6c0a416660fe86 # 3.0.0
+- uses: hoverkraft-tech/ci-github-php/actions/package/test@db7b1b090b700e304dd243a33f76c5477241920b # 4.0.0
   with:
     # Git repository root containing the public composer.json. Set up PHP and Composer first.
     # Default: `.`
