@@ -3,8 +3,8 @@ title: Setup Php
 source_repo: hoverkraft-tech/ci-github-php
 source_path: actions/setup-php/README.md
 source_branch: main
-source_run_id: 50791121321
-last_synced: 2026-12-21T11:39:56.621Z
+source_run_id: 51044918507
+last_synced: 2026-12-22T11:30:06.724Z
 ---
 
 <!-- header:start -->
@@ -30,7 +30,7 @@ Set up PHP and Composer, cache downloads and install project dependencies with o
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/ci-github-php/actions/setup-php@d5691c25d4124be5e11c1670755a03fd863467dd # 2.0.6
+- uses: hoverkraft-tech/ci-github-php/actions/setup-php@b76a229cc4699d0608ea98e28d6c0a416660fe86 # 3.0.0
   with:
     # Project directory relative to the checkout.
     # Default: `.`
