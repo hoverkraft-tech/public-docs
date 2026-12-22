@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-php
 source_path: CONTRIBUTING.md
-source_branch: main
-source_run_id: 51125213980
-last_synced: 2026-12-22T17:42:22.973Z
+source_branch: 4.0.1
+source_run_id: 51157207053
+last_synced: 2026-12-22T20:11:33.085Z
 ---
 
 # Contributing
