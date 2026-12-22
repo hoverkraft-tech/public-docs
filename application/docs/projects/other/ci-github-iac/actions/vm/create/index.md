@@ -2,9 +2,9 @@
 title: Create
 source_repo: hoverkraft-tech/ci-github-iac
 source_path: actions/vm/create/README.md
-source_branch: main
-source_run_id: 51046910183
-last_synced: 2026-12-22T11:41:48.532Z
+source_branch: 2.0.2
+source_run_id: 51071793314
+last_synced: 2026-12-22T13:58:58.933Z
 ---
 
 <!-- header:start -->
@@ -182,7 +182,7 @@ configuration private. `vm/test` uses it internally to open fresh guest logins.
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/ci-github-iac/actions/vm/create@48e1e6ed800fcb4d7b8f7f5dc7a76b5b14252c1f # 2.0.1
+- uses: hoverkraft-tech/ci-github-iac/actions/vm/create@33d6775c34d91454c813e77cfd0e6ef14bda6b67 # 2.0.2
   with:
     # Creation backend, lima (default) or qemu. Testing and cleanup use the returned vm reference without another backend choice.
     # Default: `lima`
