@@ -2,9 +2,9 @@
 title: Lint Pull Request Title
 source_repo: hoverkraft-tech/ci-github-common
 source_path: actions/quality/lint-pull-request-title/README.md
-source_branch: 8.0.0
-source_run_id: 50821809200
-last_synced: 2026-12-21T14:31:56.926Z
+source_branch: main
+source_run_id: 51040307471
+last_synced: 2026-12-22T11:05:21.196Z
 ---
 
 <!-- header:start -->
@@ -62,7 +62,7 @@ configuration and missing presets fail the check.
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/ci-github-common/actions/quality/lint-pull-request-title@73862de42705ab6c0002356ede16ab29aacde805 # 8.0.0
+- uses: hoverkraft-tech/ci-github-common/actions/quality/lint-pull-request-title@fd66ce494a3ce4df1a2e57ba2b9683ae832a00a8 # 8.0.1
 ```
 
 <!-- usage:end -->
