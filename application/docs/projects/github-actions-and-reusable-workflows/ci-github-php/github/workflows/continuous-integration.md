@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-php
 source_path: .github/workflows/continuous-integration.md
-source_branch: 4.0.0
-source_run_id: 51072372560
-last_synced: 2026-12-22T13:52:43.218Z
+source_branch: main
+source_run_id: 51125213980
+last_synced: 2026-12-22T17:42:22.973Z
 ---
 
 <!-- header:start -->
@@ -57,7 +57,10 @@ Discovery leaves the runner's PHP installation unchanged.
 It tests the newest compatible patch of every matching minor, including end-of-life
 versions still allowed by the project. Prereleases are excluded. Missing or invalid
 constraints and release-catalog failures stop discovery instead of choosing an arbitrary runtime.
-The highest discovered version runs lint and package checks and contributes coverage.
+Lint runs once on the newest PHP version by default. If a tool needs an older
+runtime, put its version in `.php-version` in the project or repository root.
+This changes only lint during automatic discovery. The newest version still
+runs package checks and contributes coverage.
 Set `php-versions` explicitly to override the matrix, for example `'["8.2", "8.5"]'`.
 The highest numeric version is primary regardless of order. An empty entry uses the setup action,
 which honors `.php-version` and Composer platform overrides before automatic discovery.
@@ -177,7 +180,7 @@ jobs:
       # Default: `.`
       working-directory: .
 
-      # Optional JSON array overriding Composer-based PHP discovery. Empty discovers the newest stable compatible patch per minor. The highest version runs lint and package checks and contributes coverage. An empty entry uses the setup action default.
+      # Optional JSON array overriding Composer-based PHP discovery. The highest explicit version runs lint and package checks and contributes coverage. An empty entry uses the setup action default.
       php-versions: ""
 
       # PHP extensions forwarded to setup-php.
@@ -225,25 +228,25 @@ jobs:
 
 ### Workflow Call Inputs
 
-| **Input**                  | **Description**                                                                                                                                                                                                                                     | **Required** | **Type**    | **Default**                                      |
-| -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | ----------- | ------------------------------------------------ |
-| **`runs-on`**              | JSON array of Linux runner labels. Applies to every job, including the configuration job.                                                                                                                                                           | **false**    | **string**  | `["ubuntu-latest"]`                              |
-| **`checks`**               | Enable lint, tests, dependency review and optional distribution checks.                                                                                                                                                                             | **false**    | **boolean** | `true`                                           |
-| **`working-directory`**    | Composer project directory relative to the checkout.                                                                                                                                                                                                | **false**    | **string**  | `.`                                              |
-| **`php-versions`**         | Optional JSON array overriding Composer-based PHP discovery. Empty discovers the newest stable compatible patch per minor. The highest version runs lint and package checks and contributes coverage. An empty entry uses the setup action default. | **false**    | **string**  | -                                                |
-| **`extensions`**           | PHP extensions forwarded to setup-php.                                                                                                                                                                                                              | **false**    | **string**  | `mbstring, dom, xml, xmlwriter, curl, zip, intl` |
-| **`composer-directories`** | Optional JSON array of Composer directories relative to working-directory. Empty installs the root project and tools/composer.json when present, without recursive discovery.                                                                       | **false**    | **string**  | -                                                |
-| **`ignore-scripts`**       | Disable Composer installation scripts. Explicit project commands still run.                                                                                                                                                                         | **false**    | **boolean** | `true`                                           |
-| **`ignore-plugins`**       | Disable Composer plugins during installation. When false, Composer allow-plugins configuration still applies.                                                                                                                                       | **false**    | **boolean** | `true`                                           |
-| **`lint`**                 | Detect lint scripts, select a Composer script by name or pass a JSON object with `command`. Pass "false", "null" or an empty string to disable.                                                                                                     | **false**    | **string**  | `true`                                           |
-| **`test`**                 | true for automatic PHPUnit reporting, a custom Composer script, or JSON options (command, coverage boolean, cache). false, null or empty disables tests. Only the primary runtime contributes coverage.                                             | **false**    | **string**  | `true`                                           |
-| **`package`**              | Validate a public Composer source distribution from the Git repository root.                                                                                                                                                                        | **false**    | **string**  | `false`                                          |
-|                            | Pass "false" (the default) to disable, "true" for archive and autoload checks,                                                                                                                                                                      |              |             |                                                  |
-|                            | or a JSON object with `tests` for additional commands in an isolated Composer consumer.                                                                                                                                                             |              |             |                                                  |
-|                            | Quote booleans because this input has type string. Example: `{"tests":"my-cli --help"}`.                                                                                                                                                            |              |             |                                                  |
-|                            | vendor/bin is on PATH; PACKAGE_NAME, PACKAGE_INSTALL_PATH and PACKAGE_ARCHIVE_PATH identify the package.                                                                                                                                            |              |             |                                                  |
-|                            | Unknown options and non-string tests are rejected before distribution checks.                                                                                                                                                                       |              |             |                                                  |
-| **`dependency-review`**    | Review dependency changes on pull requests.                                                                                                                                                                                                         | **false**    | **boolean** | `true`                                           |
+| **Input**                  | **Description**                                                                                                                                                                                         | **Required** | **Type**    | **Default**                                      |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | ----------- | ------------------------------------------------ |
+| **`runs-on`**              | JSON array of Linux runner labels. Applies to every job, including the configuration job.                                                                                                               | **false**    | **string**  | `["ubuntu-latest"]`                              |
+| **`checks`**               | Enable lint, tests, dependency review and optional distribution checks.                                                                                                                                 | **false**    | **boolean** | `true`                                           |
+| **`working-directory`**    | Composer project directory relative to the checkout.                                                                                                                                                    | **false**    | **string**  | `.`                                              |
+| **`php-versions`**         | Optional JSON array overriding Composer-based PHP discovery. The highest explicit version runs lint and package checks and contributes coverage. An empty entry uses the setup action default.          | **false**    | **string**  | -                                                |
+| **`extensions`**           | PHP extensions forwarded to setup-php.                                                                                                                                                                  | **false**    | **string**  | `mbstring, dom, xml, xmlwriter, curl, zip, intl` |
+| **`composer-directories`** | Optional JSON array of Composer directories relative to working-directory. Empty installs the root project and tools/composer.json when present, without recursive discovery.                           | **false**    | **string**  | -                                                |
+| **`ignore-scripts`**       | Disable Composer installation scripts. Explicit project commands still run.                                                                                                                             | **false**    | **boolean** | `true`                                           |
+| **`ignore-plugins`**       | Disable Composer plugins during installation. When false, Composer allow-plugins configuration still applies.                                                                                           | **false**    | **boolean** | `true`                                           |
+| **`lint`**                 | Detect lint scripts, select a Composer script by name or pass a JSON object with `command`. Pass "false", "null" or an empty string to disable.                                                         | **false**    | **string**  | `true`                                           |
+| **`test`**                 | true for automatic PHPUnit reporting, a custom Composer script, or JSON options (command, coverage boolean, cache). false, null or empty disables tests. Only the primary runtime contributes coverage. | **false**    | **string**  | `true`                                           |
+| **`package`**              | Validate a public Composer source distribution from the Git repository root.                                                                                                                            | **false**    | **string**  | `false`                                          |
+|                            | Pass "false" (the default) to disable, "true" for archive and autoload checks,                                                                                                                          |              |             |                                                  |
+|                            | or a JSON object with `tests` for additional commands in an isolated Composer consumer.                                                                                                                 |              |             |                                                  |
+|                            | Quote booleans because this input has type string. Example: `{"tests":"my-cli --help"}`.                                                                                                                |              |             |                                                  |
+|                            | vendor/bin is on PATH; PACKAGE_NAME, PACKAGE_INSTALL_PATH and PACKAGE_ARCHIVE_PATH identify the package.                                                                                                |              |             |                                                  |
+|                            | Unknown options and non-string tests are rejected before distribution checks.                                                                                                                           |              |             |                                                  |
+| **`dependency-review`**    | Review dependency changes on pull requests.                                                                                                                                                             | **false**    | **boolean** | `true`                                           |
 
 <!-- inputs:end -->
 <!-- secrets:start -->
