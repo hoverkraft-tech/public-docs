@@ -2,9 +2,9 @@
 title: Ci GitHub Publish
 source_repo: hoverkraft-tech/ci-github-publish
 source_path: README.md
-source_branch: main
-source_run_id: 51007134574
-last_synced: 2026-12-22T08:14:37.754Z
+source_branch: 4.0.0
+source_run_id: 51031988125
+last_synced: 2026-12-22T10:25:29.132Z
 ---
 
 <!-- header:start -->
