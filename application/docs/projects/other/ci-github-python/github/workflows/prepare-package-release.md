@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-python
 source_path: .github/workflows/prepare-package-release.md
-source_branch: 1.0.1
-source_run_id: 50867319831
-last_synced: 2026-12-21T18:29:30.827Z
+source_branch: main
+source_run_id: 51048099254
+last_synced: 2026-12-22T11:44:21.682Z
 ---
 
 <!-- header:start -->
