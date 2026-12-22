@@ -2,8 +2,8 @@
 source_repo: hoverkraft-tech/ci-github-go
 source_path: CONTRIBUTING.md
 source_branch: main
-source_run_id: 50786861197
-last_synced: 2026-12-21T11:11:52.129Z
+source_run_id: 51042991268
+last_synced: 2026-12-22T11:20:48.242Z
 ---
 
 # Contributing
