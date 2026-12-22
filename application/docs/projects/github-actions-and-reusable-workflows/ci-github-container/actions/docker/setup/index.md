@@ -2,9 +2,9 @@
 title: Setup
 source_repo: hoverkraft-tech/ci-github-container
 source_path: actions/docker/setup/README.md
-source_branch: 5.0.2
-source_run_id: 50920145645
-last_synced: 2026-12-21T23:21:40.456Z
+source_branch: main
+source_run_id: 51041021163
+last_synced: 2026-12-22T11:20:47.755Z
 ---
 
 <!-- header:start -->

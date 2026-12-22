@@ -2,9 +2,9 @@
 title: Create Images Manifests
 source_repo: hoverkraft-tech/ci-github-container
 source_path: actions/docker/create-images-manifests/README.md
-source_branch: 5.0.2
-source_run_id: 50920145645
-last_synced: 2026-12-21T23:21:40.456Z
+source_branch: main
+source_run_id: 51041021163
+last_synced: 2026-12-22T11:20:47.755Z
 ---
 
 <!-- header:start -->
@@ -253,7 +253,7 @@ jobs:
 
             // Build manifest-clone input: source = existing 1.0.0-rc.0 tag, destination = 1.0.0 tag.
             const cloneInput = {
-              [imageName]: https://github.com/hoverkraft-tech/ci-github-container/blob/5.0.2/actions/docker/create-images-manifests/%7B
+              [imageName]: https://github.com/hoverkraft-tech/ci-github-container/blob/main/actions/docker/create-images-manifests/%7B
                 ...originalImage,
                 tags: ["1.0.0"],
                 images: [`${originalImage.registry}/${originalImage.repository}:1.0.0-rc.0`],
