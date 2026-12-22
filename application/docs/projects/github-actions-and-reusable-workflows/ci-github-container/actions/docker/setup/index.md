@@ -2,9 +2,9 @@
 title: Setup
 source_repo: hoverkraft-tech/ci-github-container
 source_path: actions/docker/setup/README.md
-source_branch: main
-source_run_id: 51041021163
-last_synced: 2026-12-22T11:20:47.755Z
+source_branch: 5.0.3
+source_run_id: 51075283634
+last_synced: 2026-12-22T14:18:28.194Z
 ---
 
 <!-- header:start -->
@@ -41,7 +41,7 @@ Shared action to configure Docker tooling and OCI registry authentication.
 ## Usage
 
 ````yaml
-- uses: hoverkraft-tech/ci-github-container/actions/docker/setup@ff181abf3a77f2842ca486eace7fea4defb8f335 # 5.0.2
+- uses: hoverkraft-tech/ci-github-container/actions/docker/setup@0ab8fc16d79b968e7d065e4026d4c803bd066a91 # 5.0.3
   with:
     # OCI registry configuration used to pull, push and cache images.
     # Set empty to configure Docker tooling without registry authentication.
