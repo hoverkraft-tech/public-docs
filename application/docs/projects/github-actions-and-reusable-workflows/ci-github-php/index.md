@@ -2,9 +2,9 @@
 title: Ci GitHub Php
 source_repo: hoverkraft-tech/ci-github-php
 source_path: README.md
-source_branch: main
-source_run_id: 51044918507
-last_synced: 2026-12-22T11:30:06.724Z
+source_branch: 4.0.0
+source_run_id: 51072372560
+last_synced: 2026-12-22T13:52:43.218Z
 ---
 
 <!-- header:start -->
