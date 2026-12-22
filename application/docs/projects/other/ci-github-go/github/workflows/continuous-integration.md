@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-go
 source_path: .github/workflows/continuous-integration.md
-source_branch: main
-source_run_id: 51044606444
-last_synced: 2026-12-22T11:29:27.347Z
+source_branch: 3.0.0
+source_run_id: 51071768975
+last_synced: 2026-12-22T13:50:51.442Z
 ---
 
 <!-- header:start -->
@@ -183,7 +183,7 @@ on:
 permissions: {}
 jobs:
   continuous-integration:
-    uses: hoverkraft-tech/ci-github-go/.github/workflows/continuous-integration.yml@020ae420e0b09b712fe2bacd5092a590d233b5ef # 2.0.1
+    uses: hoverkraft-tech/ci-github-go/.github/workflows/continuous-integration.yml@c6d466679c40ca5a64ca448ea58d662c1f151687 # 3.0.0
     permissions:
       actions: read
       contents: read
