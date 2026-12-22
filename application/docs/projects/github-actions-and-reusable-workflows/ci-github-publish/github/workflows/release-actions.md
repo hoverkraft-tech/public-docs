@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-publish
 source_path: .github/workflows/release-actions.md
-source_branch: main
-source_run_id: 51007134574
-last_synced: 2026-12-22T08:14:37.754Z
+source_branch: 4.0.0
+source_run_id: 51031988125
+last_synced: 2026-12-22T10:25:29.132Z
 ---
 
 <!-- header:start -->
@@ -80,7 +80,7 @@ on:
 permissions: {}
 jobs:
   release-actions:
-    uses: hoverkraft-tech/ci-github-publish/.github/workflows/release-actions.yml@382c41eadb7568dc1c34d82a291cac23b4db286b # 3.1.7
+    uses: hoverkraft-tech/ci-github-publish/.github/workflows/release-actions.yml@6e5e8ea10078a0d4361e09c00b1490029b255c20 # 4.0.0
     permissions:
       contents: read
     secrets:
