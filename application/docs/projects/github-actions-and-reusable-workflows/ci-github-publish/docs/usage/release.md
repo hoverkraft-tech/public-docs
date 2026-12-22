@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-publish
 source_path: docs/usage/release.md
-source_branch: 3.1.7
-source_run_id: 50868642963
-last_synced: 2026-12-21T18:34:01.755Z
+source_branch: main
+source_run_id: 51007134574
+last_synced: 2026-12-22T08:14:37.754Z
 ---
 
 # Release
@@ -58,6 +58,25 @@ remain unchanged, and no configuration file is committed. Default compare links
 use the final resolved tag, including a customized prefix. Existing explicit
 workflow inputs, such as the prepared tag and prerelease mode, retain their
 normal precedence over configuration values.
+
+### Format release notes
+
+Use [Release Drafter v8 template variables](https://github.com/release-drafter/release-drafter/tree/v8.0.0#change-template-variables)
+to format each change. This example shows the pull request number before its title.
+
+```yaml
+config-overrides: |
+  sort-by: date
+  change-template: "- $CHANGE_REFERENCE $CHANGE_TITLE"
+```
+
+Use `$TITLE` for category headings and `$CHANGE_TITLE` for individual changes.
+Use `pr-template` for PR-specific fields such as `$PR_NUMBER`. The
+`new-contributor-template` accepts `$CHANGE_REFERENCE` and `$CHANGE_URL`.
+
+By default, only pull requests count toward a release. Set `include-commits: true`
+to include direct commits in repository-wide releases. Path and label filters
+match pull requests only.
 
 ### Scope changes in a monorepo
 

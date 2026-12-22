@@ -2,9 +2,9 @@
 title: Get Manifest Files
 source_repo: hoverkraft-tech/ci-github-publish
 source_path: actions/argocd/get-manifest-files/README.md
-source_branch: 3.1.7
-source_run_id: 50868642963
-last_synced: 2026-12-21T18:34:01.755Z
+source_branch: main
+source_run_id: 51007134574
+last_synced: 2026-12-22T08:14:37.754Z
 ---
 
 <!-- header:start -->
