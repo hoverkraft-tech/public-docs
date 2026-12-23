@@ -2,9 +2,9 @@
 title: Lint Chart
 source_repo: hoverkraft-tech/ci-github-container
 source_path: actions/helm/lint-chart/README.md
-source_branch: 5.0.3
-source_run_id: 51075283634
-last_synced: 2026-12-22T14:18:28.194Z
+source_branch: main
+source_run_id: 51458232859
+last_synced: 2026-12-23T23:14:51.377Z
 ---
 
 <!-- header:start -->
@@ -45,6 +45,8 @@ Temporary extraction and validation overlays are removed after success or failur
 the caller retains the original archive. Custom commands must leave validation inputs unchanged.
 This explicitly selected chart follows ct --charts semantics: source change detection
 and version-increment policy belong to source selection before preparation.
+Retains the lint outcome and failure location for Common's publish-ci-reports workflow.
+Detailed tool output stays in the job log.
 
 <!-- overview:end -->
 <!-- inputs:start -->
@@ -70,6 +72,13 @@ and version-increment policy belong to source selection before preparation.
 <!-- secrets:start -->
 <!-- secrets:end -->
 <!-- outputs:start -->
+
+## Outputs
+
+| **Output**               | **Description**                            |
+| ------------------------ | ------------------------------------------ |
+| **`report-artifact-id`** | CI report artifact ID for this lint check. |
+
 <!-- outputs:end -->
 <!-- examples:start -->
 <!-- examples:end -->

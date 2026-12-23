@@ -2,9 +2,9 @@
 title: Build Image
 source_repo: hoverkraft-tech/ci-github-container
 source_path: actions/docker/build-image/README.md
-source_branch: 5.0.3
-source_run_id: 51075283634
-last_synced: 2026-12-22T14:18:28.194Z
+source_branch: main
+source_run_id: 51458232859
+last_synced: 2026-12-23T23:14:51.377Z
 ---
 
 <!-- header:start -->
@@ -73,7 +73,7 @@ delete only that entry through GitHub's cache management UI or CLI, then rerun.
 Keep credentials outside cache mounts. Changes to secret values and elapsed time
 alone do not invalidate install layers.
 
-The [decision record](https://github.com/hoverkraft-tech/ci-github-container/blob/5.0.3/docs/adr/0004-scope-build-cache-imports-and-mount-snapshots.md)
+The [decision record](https://github.com/hoverkraft-tech/ci-github-container/blob/main/docs/adr/0004-scope-build-cache-imports-and-mount-snapshots.md)
 contains the design, deferred optimizations and dated validation evidence.
 
 <!-- overview:end -->
