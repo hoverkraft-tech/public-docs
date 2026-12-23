@@ -28,6 +28,7 @@
     "@hoverkraft/docusaurus-theme": "^0.4.6",
     "@mdx-js/react": "^3.1.1",
     "clsx": "^2.1.1",
+    "domutils": "file:domutils-adapter",
     "prism-react-renderer": "^2.4.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
@@ -70,6 +71,7 @@
       "parse5-htmlparser2-tree-adapter": "8.0.2"
     },
     "css-what@^6.0.0": "8.1.0",
+    "domutils@<4.1.0": "$domutils",
     "serialize-javascript": "7.1.5",
     "webpack-dev-middleware": "7.4.6",
     "http-proxy-middleware": "2.0.12",
