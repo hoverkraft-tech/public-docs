@@ -2,9 +2,9 @@
 title: Get Matrix Outputs
 source_repo: hoverkraft-tech/ci-github-common
 source_path: actions/get-matrix-outputs/README.md
-source_branch: main
-source_run_id: 51374903853
-last_synced: 2026-12-23T16:01:18.310Z
+source_branch: 8.1.1
+source_run_id: 51377675034
+last_synced: 2026-12-23T16:14:50.843Z
 ---
 
 <!-- header:start -->
@@ -49,7 +49,7 @@ Workaround for [https://github.com/orgs/community/discussions/26639](https://git
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/ci-github-common/actions/get-matrix-outputs@5a2aa09e1eb17b18a932d2a88625e87e0c966f4b # 8.1.0
+- uses: hoverkraft-tech/ci-github-common/actions/get-matrix-outputs@e0ea80d168caa4f3dc587cc957e0e4bd086ee33e # 8.1.1
   with:
     # The name of the artifact to download.
     # This input is required.
