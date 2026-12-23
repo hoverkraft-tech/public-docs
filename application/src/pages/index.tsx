@@ -22,6 +22,7 @@ function HeroSection() {
       }
       description="Your gateway to open-source innovation. Discover, contribute, and build amazing things with our developer-first ecosystem."
       supportingVisual="/img/home.png"
+      supportingVisualAlt="Hoverbuddy waves and holds an open developer guide."
       actions={[
         {
           label: "Discover documentation",
