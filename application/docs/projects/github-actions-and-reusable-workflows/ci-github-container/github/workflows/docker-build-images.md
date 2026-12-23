@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-container
 source_path: .github/workflows/docker-build-images.md
-source_branch: 5.0.3
-source_run_id: 51075283634
-last_synced: 2026-12-22T14:18:28.194Z
+source_branch: main
+source_run_id: 51458232859
+last_synced: 2026-12-23T23:14:51.377Z
 ---
 
 <!-- header:start -->
@@ -53,7 +53,7 @@ Each candidate entry adds `candidate.destinations` (normal full tagged reference
 The workflow does not promote candidates or delete them automatically. Keep
 production publication gated until a validated promotion mechanism is available.
 Never delete a registry version that has acquired consumer tags.
-See [ADR 0005](https://github.com/hoverkraft-tech/ci-github-container/blob/5.0.3/docs/adr/0005-publish-candidates-with-final-image-metadata.md).
+See [ADR 0005](https://github.com/hoverkraft-tech/ci-github-container/blob/main/docs/adr/0005-publish-candidates-with-final-image-metadata.md).
 
 ### Permissions
 
