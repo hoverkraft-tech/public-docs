@@ -2,9 +2,9 @@
 title: Set Matrix Output
 source_repo: hoverkraft-tech/ci-github-common
 source_path: actions/set-matrix-output/README.md
-source_branch: main
-source_run_id: 51298796545
-last_synced: 2026-12-23T09:37:50.845Z
+source_branch: 8.1.0
+source_run_id: 51302079366
+last_synced: 2026-12-23T09:54:52.972Z
 ---
 
 <!-- header:start -->
@@ -53,7 +53,7 @@ This strategy effectively prevents any clashes or overwrites, maintaining the in
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/ci-github-common/actions/set-matrix-output@8236de65f1b3ceab260e7f5fd6bcab99c25940f0 # 8.0.2
+- uses: hoverkraft-tech/ci-github-common/actions/set-matrix-output@5a2aa09e1eb17b18a932d2a88625e87e0c966f4b # 8.1.0
   with:
     # The matrix output to set.
     # This input is required.
