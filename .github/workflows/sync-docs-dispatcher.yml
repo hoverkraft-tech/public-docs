@@ -62,7 +62,19 @@ jobs:
           run_url="$GITHUB_SERVER_URL/$GH_REPO/actions/runs/$run_id"
           echo "Waiting for $run_url"
           echo "[View documentation sync for $GITHUB_REPOSITORY]($run_url)" >> "$GITHUB_STEP_SUMMARY"
-          if ! gh run watch "$run_id" --interval 15 --compact --exit-status; then
-            echo "::error::Could not confirm a successful documentation sync. Check $run_url"
-            exit 1
-          fi
+
+          # GitHub can return a run ID before the run is visible to the API.
+          watch_error="$RUNNER_TEMP/sync-docs-watch.err"
+          for attempt in {1..5}; do
+            if gh run watch "$run_id" --interval 15 --compact --exit-status 2>"$watch_error"; then
+              exit 0
+            fi
+            if (( attempt == 5 )) || ! grep -q '^failed to get run: HTTP 404:' "$watch_error"; then
+              cat "$watch_error" >&2
+              echo "::error::Could not confirm a successful documentation sync. Check $run_url"
+              exit 1
+            fi
+            delay=$((2 ** (attempt - 1)))
+            echo "Receiver run $run_id is not visible yet. Retrying in ${delay}s."
+            sleep "$delay"
+          done
