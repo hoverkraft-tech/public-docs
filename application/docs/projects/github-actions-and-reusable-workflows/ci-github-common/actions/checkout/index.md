@@ -2,9 +2,9 @@
 title: Checkout
 source_repo: hoverkraft-tech/ci-github-common
 source_path: actions/checkout/README.md
-source_branch: 8.1.0
-source_run_id: 51302079366
-last_synced: 2026-12-23T09:54:52.972Z
+source_branch: main
+source_run_id: 51373668104
+last_synced: 2026-12-23T15:55:37.864Z
 ---
 
 <!-- header:start -->
