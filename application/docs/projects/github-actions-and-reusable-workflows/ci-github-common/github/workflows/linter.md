@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-common
 source_path: .github/workflows/linter.md
-source_branch: 8.1.0
-source_run_id: 51302079366
-last_synced: 2026-12-23T09:54:52.972Z
+source_branch: main
+source_run_id: 51373668104
+last_synced: 2026-12-23T15:55:37.864Z
 ---
 
 <!-- header:start -->
@@ -53,7 +53,8 @@ Its report definition identifies the native Super-Linter summary automatically,
 regardless of the calling job name. Failed lint runs still retain diagnostics.
 Super-Linter saves its native report for the publisher. Only publish-ci-reports
 displays the consolidated summary; lint annotations remain available.
-CodeQL findings stay in code scanning; Ratchet diagnostics stay in workflow logs.
+Ratchet reports its outcome under Lint and annotates unpinned references.
+CodeQL findings stay in code scanning.
 
 ### Commit messages
 
