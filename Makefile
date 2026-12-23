@@ -77,7 +77,7 @@ endef
 define run_for_packages
 	@set -eu; \
 	overall_status=0; \
-	packages="$$(find application/package.json .github/actions -type f -name package.json -not -path '*/node_modules/*' -print | sort)"; \
+	packages="$$(find application .github/actions -type f -name package.json -not -path '*/node_modules/*' -print | sort)"; \
 	for pkg in $$packages; do \
 		pkg_dir="$$(dirname "$$pkg")"; \
 		echo "---"; \
