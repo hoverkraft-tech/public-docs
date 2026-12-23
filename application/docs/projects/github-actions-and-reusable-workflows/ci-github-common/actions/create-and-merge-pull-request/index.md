@@ -2,9 +2,9 @@
 title: Create And Merge Pull Request
 source_repo: hoverkraft-tech/ci-github-common
 source_path: actions/create-and-merge-pull-request/README.md
-source_branch: 8.0.2
-source_run_id: 51072539574
-last_synced: 2026-12-22T13:54:59.722Z
+source_branch: main
+source_run_id: 51298796545
+last_synced: 2026-12-23T09:37:50.845Z
 ---
 
 <!-- header:start -->
@@ -46,8 +46,9 @@ it does not wait for the pull request's CI or enable GitHub's optional auto-merg
 Administrator bypass is enabled by default. Set bypass-branch-protection to false to request a normal merge.
 A pull request head change after creation prevents the merge.
 
-For this action to work you must explicitly allow GitHub Actions to create pull requests.
-See [https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository).
+To use the built-in token, allow GitHub Actions to create pull requests in the
+[repository settings](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository).
+To use a GitHub App, install it on this repository with write access to contents and pull requests.
 
 <!-- overview:end -->
 
@@ -63,6 +64,13 @@ See [https://docs.github.com/en/repositories/managing-your-repositorys-settings-
     #
     # Default: `${{ github.token }}`
     github-token: ${{ github.token }}
+
+    # Client ID of the installed GitHub App. Set it with `github-app-key` to create a token scoped to this repository.
+    # The App token takes precedence over `github-token` for both PR creation and merge.
+    github-app-client-id: ""
+
+    # Private key of the GitHub App. Pass the PEM contents from a secret together with `github-app-client-id`.
+    github-app-key: ""
 
     # The pull request branch name
     # This input is required.
@@ -107,6 +115,9 @@ See [https://docs.github.com/en/repositories/managing-your-repositorys-settings-
 | ------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------------- |
 | **`github-token`**             | GitHub token for creating and merging pull request (permissions contents: write and pull-requests: write).                                | **false**    | `${{ github.token }}` |
 |                                | See [https://github.com/peter-evans/create-pull-request#action-inputs](https://github.com/peter-evans/create-pull-request#action-inputs). |              |                       |
+| **`github-app-client-id`**     | Client ID of the installed GitHub App. Set it with `github-app-key` to create a token scoped to this repository.                          | **false**    | -                     |
+|                                | The App token takes precedence over `github-token` for both PR creation and merge.                                                        |              |                       |
+| **`github-app-key`**           | Private key of the GitHub App. Pass the PEM contents from a secret together with `github-app-client-id`.                                  | **false**    | -                     |
 | **`branch`**                   | The pull request branch name                                                                                                              | **true**     | -                     |
 | **`title`**                    | The pull request title and, for merge/squash merges, the merged commit title                                                              | **true**     | -                     |
 | **`body`**                     | The pull request body                                                                                                                     | **true**     | -                     |

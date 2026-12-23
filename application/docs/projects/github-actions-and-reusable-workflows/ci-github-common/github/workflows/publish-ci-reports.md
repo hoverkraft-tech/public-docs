@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-common
 source_path: .github/workflows/publish-ci-reports.md
-source_branch: 8.0.2
-source_run_id: 51072539574
-last_synced: 2026-12-22T13:54:59.722Z
+source_branch: main
+source_run_id: 51298796545
+last_synced: 2026-12-23T09:37:50.845Z
 ---
 
 <!-- header:start -->
