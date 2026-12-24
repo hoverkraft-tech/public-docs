@@ -2,9 +2,9 @@
 title: Get Php Versions
 source_repo: hoverkraft-tech/ci-github-php
 source_path: actions/get-php-versions/README.md
-source_branch: 4.0.1
-source_run_id: 51157207053
-last_synced: 2026-12-22T20:11:33.085Z
+source_branch: main
+source_run_id: 51539600170
+last_synced: 2026-12-24T07:55:25.468Z
 ---
 
 <!-- header:start -->
