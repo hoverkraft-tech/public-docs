@@ -2,9 +2,9 @@
 title: Lint
 source_repo: hoverkraft-tech/ci-github-go
 source_path: actions/lint/README.md
-source_branch: 3.0.0
-source_run_id: 51071768975
-last_synced: 2026-12-22T13:50:51.442Z
+source_branch: main
+source_run_id: 51537818878
+last_synced: 2026-12-24T07:44:02.172Z
 ---
 
 <!-- header:start -->
@@ -43,8 +43,8 @@ last_synced: 2026-12-22T13:50:51.442Z
 Check gofmt, module tidiness and golangci-lint v2 diagnostics.
 
 Run setup-go first. Project rules belong in .golangci.yml. All default checks
-execute even after a failure; SARIF is written into a fresh CI_REPORTS_DIR.
-Supported report files are discovered automatically.
+execute even after a failure. The default checks retain formatting and module
+diagnostics alongside golangci-lint SARIF without uploading source diffs.
 Custom commands must write the supported native reports under CI_REPORTS_DIR.
 Reports are validated after execution, including after
 failure. Call common publish-ci-reports once after all jobs for annotations and summaries.
@@ -70,7 +70,7 @@ Producer jobs require actions: read and contents: read.
     # Default: `v2.16.0`
     golangci-lint-version: v2.16.0
 
-    # Trusted Bash replacement for the default checks. Write supported native reports under CI_REPORTS_DIR; test commands must honor CI_TEST_COVERAGE.
+    # Trusted Bash replacement for the default checks. Write supported native reports under CI_REPORTS_DIR.
     command: ""
 ```
 
@@ -80,11 +80,11 @@ Producer jobs require actions: read and contents: read.
 
 ## Inputs
 
-| **Input**                   | **Description**                                                                                                                                  | **Required** | **Default** |
-| --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------------ | ----------- |
-| **`working-directory`**     | Go module directory.                                                                                                                             | **false**    | `.`         |
-| **`golangci-lint-version`** | Pinned golangci-lint v2 release.                                                                                                                 | **false**    | `v2.16.0`   |
-| **`command`**               | Trusted Bash replacement for the default checks. Write supported native reports under CI_REPORTS_DIR; test commands must honor CI_TEST_COVERAGE. | **false**    | -           |
+| **Input**                   | **Description**                                                                                       | **Required** | **Default** |
+| --------------------------- | ----------------------------------------------------------------------------------------------------- | ------------ | ----------- |
+| **`working-directory`**     | Go module directory.                                                                                  | **false**    | `.`         |
+| **`golangci-lint-version`** | Pinned golangci-lint v2 release.                                                                      | **false**    | `v2.16.0`   |
+| **`command`**               | Trusted Bash replacement for the default checks. Write supported native reports under CI_REPORTS_DIR. | **false**    | -           |
 
 <!-- inputs:end -->
 

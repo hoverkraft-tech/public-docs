@@ -2,9 +2,9 @@
 title: Setup Go
 source_repo: hoverkraft-tech/ci-github-go
 source_path: actions/setup-go/README.md
-source_branch: 3.0.0
-source_run_id: 51071768975
-last_synced: 2026-12-22T13:50:51.442Z
+source_branch: main
+source_run_id: 51537818878
+last_synced: 2026-12-24T07:44:02.172Z
 ---
 
 <!-- header:start -->
@@ -48,8 +48,9 @@ otherwise setup uses `go.mod`, including its `toolchain` directive.
 Pin a supported toolchain in the project. Explicit major/minor versions receive
 their latest patch releases.
 
-Setup runs `go mod download`, `go mod verify` and `go mod tidy -diff`.
-Metadata drift fails without rewriting files. `GOWORK=off` isolates the module
+Setup runs `go mod download` and `go mod verify`. The default
+[lint action](../lint/index.md) checks module tidiness and reports drift.
+`GOWORK=off` isolates the module
 and `GOTOOLCHAIN=local` prevents a matrix entry silently switching compilers.
 Use a caller matrix over `working-directory` for repositories with several modules.
 Set `install-dependencies: "false"` for runtime-only jobs or caller-managed dependencies;

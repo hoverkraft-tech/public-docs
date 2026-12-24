@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-go
 source_path: .github/workflows/release.md
-source_branch: 3.0.0
-source_run_id: 51071768975
-last_synced: 2026-12-22T13:50:51.442Z
+source_branch: main
+source_run_id: 51537818878
+last_synced: 2026-12-24T07:44:02.172Z
 ---
 
 <!-- header:start -->
