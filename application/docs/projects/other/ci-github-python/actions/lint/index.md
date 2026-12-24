@@ -2,9 +2,9 @@
 title: Lint
 source_repo: hoverkraft-tech/ci-github-python
 source_path: actions/lint/README.md
-source_branch: 2.0.0
-source_run_id: 51072971656
-last_synced: 2026-12-22T13:54:35.854Z
+source_branch: main
+source_run_id: 51539077089
+last_synced: 2026-12-24T07:52:34.568Z
 ---
 
 <!-- header:start -->
@@ -43,8 +43,9 @@ last_synced: 2026-12-22T13:54:35.854Z
 Check Python using project-locked Ruff, Black and mypy.
 
 Run setup-python first and declare these tools in the default uv dependency groups.
-All checks execute even when another fails. Ruff writes SARIF into a fresh
-report directory. Custom commands receive CI_REPORTS_DIR.
+All checks execute even when another fails. Common reads Ruff SARIF and
+the native Black and mypy diagnostics using Reviewdog. Custom commands
+receive a fresh CI_REPORTS_DIR for their own supported reports.
 
 Native diagnostics are validated and retained after failures
 as well as success. The common publish-ci-reports workflow publishes the final feedback.

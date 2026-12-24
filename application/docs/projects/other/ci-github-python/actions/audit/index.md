@@ -2,9 +2,9 @@
 title: Audit
 source_repo: hoverkraft-tech/ci-github-python
 source_path: actions/audit/README.md
-source_branch: 2.0.0
-source_run_id: 51072971656
-last_synced: 2026-12-22T13:54:35.854Z
+source_branch: main
+source_run_id: 51539077089
+last_synced: 2026-12-24T07:52:34.568Z
 ---
 
 <!-- header:start -->
@@ -49,6 +49,10 @@ supported; direct VCS or editable dependencies may require a project-specific
 audit workflow. Vulnerability lookup requires network access and scanner failures
 fail the action. Dependency metadata is not rewritten.
 
+The lint report identifies affected dependencies, advisories and available
+fixes. It excludes the exported requirements and raw scanner output.
+Publish the audit alongside other lint checks with Common's publish-ci-reports workflow.
+
 <!-- jscpd:ignore-start -->
 <!-- Shared setup and reporting guidance for standalone actions. -->
 
@@ -91,6 +95,13 @@ See the [continuous integration workflow](../../github/workflows/continuous-inte
 <!-- secrets:end -->
 
 <!-- outputs:start -->
+
+## Outputs
+
+| **Output**               | **Description**                                         |
+| ------------------------ | ------------------------------------------------------- |
+| **`report-artifact-id`** | Audit report artifact ID for consolidated CI reporting. |
+
 <!-- outputs:end -->
 
 <!-- jscpd:ignore-end -->

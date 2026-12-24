@@ -2,9 +2,9 @@
 title: Test
 source_repo: hoverkraft-tech/ci-github-python
 source_path: actions/package/test/README.md
-source_branch: 2.0.0
-source_run_id: 51072971656
-last_synced: 2026-12-22T13:54:35.854Z
+source_branch: main
+source_run_id: 51539077089
+last_synced: 2026-12-24T07:52:34.568Z
 ---
 
 <!-- header:start -->
@@ -49,14 +49,16 @@ the supplied `commands` outside the source checkout.
 
 `PACKAGE_NAME`, `PACKAGE_VERSION` and the consumer venv's `PATH` are available
 to the trusted Bash smoke tests. For example, use `python -I -c "import my_package"`
-to check the installed distribution. Command failures fail the action.
+to check the installed distribution. Each distribution gets a separate
+`CI_REPORTS_DIR` for optional test results. Commands that only return an
+exit code contribute an outcome without adding test cases.
 Temporary environments are cleaned after success or failure. Build backends
 execute code; there is no general equivalent to npm's `ignore-scripts` switch.
 
 By default the action tests the locked project version. For a
 [GitHub release](../../../github/workflows/release.md), supply the prepared
 tag. The action sets the static version for the build with uv and restores
-the original manifest afterwards. Only successful checks retain an artifact.
+the original manifest afterwards. Only successful checks retain release files.
 The action never publishes to a registry.
 
 <!-- jscpd:ignore-start -->
@@ -112,9 +114,10 @@ See the [continuous integration workflow](../../../github/workflows/continuous-i
 
 ## Outputs
 
-| **Output**        | **Description**                                                         |
-| ----------------- | ----------------------------------------------------------------------- |
-| **`artifact-id`** | ID of the artifact containing the tested wheel and source distribution. |
+| **Output**               | **Description**                                                         |
+| ------------------------ | ----------------------------------------------------------------------- |
+| **`report-artifact-id`** | CI report artifact ID for the package checks.                           |
+| **`artifact-id`**        | ID of the artifact containing the tested wheel and source distribution. |
 
 <!-- outputs:end -->
 
