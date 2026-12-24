@@ -2,9 +2,9 @@
 title: Test
 source_repo: hoverkraft-tech/ci-github-nodejs
 source_path: actions/package/test/README.md
-source_branch: 6.0.0
-source_run_id: 51074253893
-last_synced: 2026-12-22T14:08:52.383Z
+source_branch: main
+source_run_id: 51539933458
+last_synced: 2026-12-24T08:03:16.030Z
 ---
 
 <!-- header:start -->
@@ -34,6 +34,8 @@ last_synced: 2026-12-22T14:08:52.383Z
 ## Overview
 
 Validate packaged entry points and run optional tests in an isolated consumer with the tarball installed, preserving the original package bytes.
+The CI report records the check outcome even if commands only return an exit code.
+Commands can write supported test results to CI_REPORTS_DIR for test counts.
 
 <!-- overview:end -->
 <!-- inputs:start -->
@@ -52,6 +54,13 @@ Validate packaged entry points and run optional tests in an isolated consumer wi
 <!-- secrets:start -->
 <!-- secrets:end -->
 <!-- outputs:start -->
+
+## Outputs
+
+| **Output**               | **Description**                               |
+| ------------------------ | --------------------------------------------- |
+| **`report-artifact-id`** | CI report artifact ID for the package checks. |
+
 <!-- outputs:end -->
 <!-- contributing:start -->
 

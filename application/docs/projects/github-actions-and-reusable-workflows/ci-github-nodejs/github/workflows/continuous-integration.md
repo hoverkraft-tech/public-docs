@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-nodejs
 source_path: .github/workflows/continuous-integration.md
-source_branch: 6.0.0
-source_run_id: 51074253893
-last_synced: 2026-12-22T14:08:52.383Z
+source_branch: main
+source_run_id: 51539933458
+last_synced: 2026-12-24T08:03:16.030Z
 ---
 
 <!-- header:start -->
@@ -45,7 +45,7 @@ Producer calls require `actions: read` and `contents: read`. Lint and test actio
 upload validated artifacts; the caller publishes them once with Common's
 `publish-ci-reports.yml` after all checks. Configure publication destinations,
 write permissions and provider credentials only on that outer call.
-Follow the [common reporting guide](https://github.com/hoverkraft-tech/ci-github-common/blob/8.0.0/.github/workflows/publish-ci-reports.md#consumer-workflow)
+Follow the [common reporting guide](https://github.com/hoverkraft-tech/ci-github-common/blob/8.1.1/.github/workflows/publish-ci-reports.md#consumer-workflow)
 for the caller workflow, permissions and separate completion gate.
 
 ### Permissions
@@ -149,6 +149,7 @@ jobs:
       # All workspace tarballs are created before consumer tests. Declared workspace dependencies are installed
       # from these local tarballs, so unpublished versions can be validated together.
       # The consumer is cleaned up on success or failure. Commands must not modify tarballs.
+      # Each package reports its outcome. Commands can write test results to CI_REPORTS_DIR for counts.
       # Requires non-container CI with the default Ubuntu artifact layout.
       # Unknown options and invalid field types are rejected before build or packaging.
       #
@@ -315,6 +316,7 @@ jobs:
 |                         | All workspace tarballs are created before consumer tests. Declared workspace dependencies are installed                                                                                                                                                                                                                                                                                             |              |             |                     |
 |                         | from these local tarballs, so unpublished versions can be validated together.                                                                                                                                                                                                                                                                                                                       |              |             |                     |
 |                         | The consumer is cleaned up on success or failure. Commands must not modify tarballs.                                                                                                                                                                                                                                                                                                                |              |             |                     |
+|                         | Each package reports its outcome. Commands can write test results to CI_REPORTS_DIR for counts.                                                                                                                                                                                                                                                                                                     |              |             |                     |
 |                         | Requires non-container CI with the default Ubuntu artifact layout.                                                                                                                                                                                                                                                                                                                                  |              |             |                     |
 |                         | Unknown options and invalid field types are rejected before build or packaging.                                                                                                                                                                                                                                                                                                                     |              |             |                     |
 |                         |                                                                                                                                                                                                                                                                                                                                                                                                     |              |             |                     |

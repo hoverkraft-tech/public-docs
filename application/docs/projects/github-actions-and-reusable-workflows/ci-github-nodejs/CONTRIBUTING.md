@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-nodejs
 source_path: CONTRIBUTING.md
-source_branch: 6.0.0
-source_run_id: 51074253893
-last_synced: 2026-12-22T14:08:52.383Z
+source_branch: main
+source_run_id: 51539933458
+last_synced: 2026-12-24T08:03:16.030Z
 ---
 
 # Contributing
