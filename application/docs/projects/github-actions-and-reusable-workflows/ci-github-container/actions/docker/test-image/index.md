@@ -2,9 +2,9 @@
 title: Test Image
 source_repo: hoverkraft-tech/ci-github-container
 source_path: actions/docker/test-image/README.md
-source_branch: main
-source_run_id: 51458232859
-last_synced: 2026-12-23T23:14:51.377Z
+source_branch: 5.1.0
+source_run_id: 51534753550
+last_synced: 2026-12-24T07:40:03.143Z
 ---
 
 <!-- header:start -->
@@ -85,8 +85,8 @@ cleanup is best effort. Keep native suite cleanup in place.
 For promotion, forward the original producer entry matching the tested registry
 digest and require every suite/platform job. Local image IDs and single-platform
 checks do not certify a later push or an entire multi-platform index.
-See [ADR 0014](https://github.com/hoverkraft-tech/ci-github-container/blob/main/docs/adr/0014-standardize-container-image-tests.md) for image validation
-and [ADR 0015](https://github.com/hoverkraft-tech/ci-github-container/blob/main/docs/adr/0015-unified-ci-report-bundles.md) for suite startup and reporting.
+See [ADR 0014](https://github.com/hoverkraft-tech/ci-github-container/blob/5.1.0/docs/adr/0014-standardize-container-image-tests.md) for image validation
+and [ADR 0015](https://github.com/hoverkraft-tech/ci-github-container/blob/5.1.0/docs/adr/0015-unified-ci-report-bundles.md) for suite startup and reporting.
 
 Run the same suites locally from a checkout with Node.js 24+ and Docker. Set
 `IMAGE_DIGEST_REFERENCE` to the candidate's digest reference; tool versions come
@@ -106,7 +106,7 @@ node actions/docker/test-image/bin/test-image.mjs \
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/ci-github-container/actions/docker/test-image@0ab8fc16d79b968e7d065e4026d4c803bd066a91 # 5.0.3
+- uses: hoverkraft-tech/ci-github-container/actions/docker/test-image@d8e79aa23daa46dc52ed5e0e708627836ff6e6ed # 5.1.0
   with:
     # Fully qualified registry reference containing @sha256, or an exact local Docker sha256 image ID. Tag-only references are rejected.
     # This input is required.

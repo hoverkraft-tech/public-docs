@@ -2,9 +2,9 @@
 title: Get Image Metadata
 source_repo: hoverkraft-tech/ci-github-container
 source_path: actions/docker/get-image-metadata/README.md
-source_branch: main
-source_run_id: 51458232859
-last_synced: 2026-12-23T23:14:51.377Z
+source_branch: 5.1.0
+source_run_id: 51534753550
+last_synced: 2026-12-24T07:40:03.143Z
 ---
 
 <!-- header:start -->
@@ -46,7 +46,7 @@ It uses the [docker/metadata-action](https://github.com/docker/metadata-action) 
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/ci-github-container/actions/docker/get-image-metadata@0ab8fc16d79b968e7d065e4026d4c803bd066a91 # 5.0.3
+- uses: hoverkraft-tech/ci-github-container/actions/docker/get-image-metadata@d8e79aa23daa46dc52ed5e0e708627836ff6e6ed # 5.1.0
   with:
     # OCI registry where to pull and push images
     # This input is required.

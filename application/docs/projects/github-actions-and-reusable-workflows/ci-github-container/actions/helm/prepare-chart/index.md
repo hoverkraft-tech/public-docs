@@ -2,9 +2,9 @@
 title: Prepare Chart
 source_repo: hoverkraft-tech/ci-github-container
 source_path: actions/helm/prepare-chart/README.md
-source_branch: main
-source_run_id: 51458232859
-last_synced: 2026-12-23T23:14:51.377Z
+source_branch: 5.1.0
+source_run_id: 51534753550
+last_synced: 2026-12-24T07:40:03.143Z
 ---
 
 <!-- header:start -->
@@ -50,7 +50,7 @@ The caller owns successful archive cleanup. Failed packaging removes its output.
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/ci-github-container/actions/helm/prepare-chart@0ab8fc16d79b968e7d065e4026d4c803bd066a91 # 5.0.3
+- uses: hoverkraft-tech/ci-github-container/actions/helm/prepare-chart@d8e79aa23daa46dc52ed5e0e708627836ff6e6ed # 5.1.0
   with:
     # Path to one root chart containing Chart.yaml, not a directory of charts.
     # This input is required.
