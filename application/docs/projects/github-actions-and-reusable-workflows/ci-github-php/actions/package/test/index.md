@@ -2,9 +2,9 @@
 title: Test
 source_repo: hoverkraft-tech/ci-github-php
 source_path: actions/package/test/README.md
-source_branch: 4.0.1
-source_run_id: 51157207053
-last_synced: 2026-12-22T20:11:33.085Z
+source_branch: main
+source_run_id: 51539600170
+last_synced: 2026-12-24T07:55:25.468Z
 ---
 
 <!-- header:start -->
@@ -23,6 +23,8 @@ last_synced: 2026-12-22T20:11:33.085Z
 ## Overview
 
 Test the committed Composer distribution in an isolated production installation, respecting Git export rules. No release artifact is produced.
+The CI report records the check outcome even if commands only return an exit code.
+Commands can write supported test results to CI_REPORTS_DIR for test counts.
 
 <!-- overview:end -->
 <!-- usage:start -->
@@ -54,6 +56,13 @@ Test the committed Composer distribution in an isolated production installation,
 <!-- secrets:start -->
 <!-- secrets:end -->
 <!-- outputs:start -->
+
+## Outputs
+
+| **Output**               | **Description**                               |
+| ------------------------ | --------------------------------------------- |
+| **`report-artifact-id`** | CI report artifact ID for the package checks. |
+
 <!-- outputs:end -->
 <!-- badges:start -->
 
