@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-python
 source_path: .github/workflows/continuous-integration.md
-source_branch: 2.0.0
-source_run_id: 51072971656
-last_synced: 2026-12-22T13:54:35.854Z
+source_branch: main
+source_run_id: 51539077089
+last_synced: 2026-12-24T07:52:34.568Z
 ---
 
 <!-- header:start -->
@@ -103,13 +103,14 @@ Configure `[tool.uv].default-groups` when additional groups are needed.
 
 Declare Ruff, Black, mypy, pytest and pytest-cov in those default groups.
 Ruff reports SARIF, Black checks formatting, and mypy uses the project's
-configuration. All three lint checks execute even after a failure.
+configuration. All three checks retain diagnostics, including after a failure.
 Configure coverage sources under `[tool.coverage.run]` to avoid measuring
 unrelated code. The [fixture](https://github.com/hoverkraft-tech/ci-github-python/blob/main/tests/python-project/pyproject.toml)
 shows a typed `src/` package and project-owned tool configuration.
 
 The audit action exports the locked production environment with hashes,
-then runs pip-audit. Development groups and the project itself are excluded.
+then runs pip-audit and reports affected packages and fixes under lint.
+Development groups and the project itself are excluded.
 Registry dependencies with hashes are the supported audit input; direct
 VCS or editable dependencies may need a project-specific audit workflow.
 
@@ -134,18 +135,20 @@ For a [GitHub release](release.md), pass the prepared tag as `package` or
 supply both `tag` and `tests` in the JSON object. Once the enabled checks pass,
 the workflow builds the distributions, retains the tested files for seven days
 and returns `package-artifact-id`. It never publishes them.
+Each installed distribution gets a fresh `CI_REPORTS_DIR` for optional test
+results. The package check reports its outcome separately from release files.
 
 ### Report artifacts
 
 Every runtime retains detailed test results. The highest configured version runs
 lint and coverage once. Default pytest commands disable coverage instrumentation
 on other versions. Custom commands receive CI_TEST_COVERAGE and CI_REPORTS_DIR.
-The lint and test actions validate their outputs and upload report artifacts,
+Lint, audit, test and package checks validate their outputs and retain reports,
 including after command failure. Missing or malformed required reports fail the action.
 Report producers use `actions: read` and `contents: read`.
 
 The caller publishes those artifacts once with `publish-ci-reports.yml`.
-See the [common reporting guide](https://github.com/hoverkraft-tech/ci-github-common/blob/7.0.2/.github/workflows/publish-ci-reports.md#consumer-workflow).
+See the [common reporting guide](https://github.com/hoverkraft-tech/ci-github-common/blob/8.1.1/.github/workflows/publish-ci-reports.md#consumer-workflow).
 
 ### Permissions
 

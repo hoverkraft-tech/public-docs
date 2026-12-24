@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-python
 source_path: .github/workflows/release.md
-source_branch: 2.0.0
-source_run_id: 51072971656
-last_synced: 2026-12-22T13:54:35.854Z
+source_branch: main
+source_run_id: 51539077089
+last_synced: 2026-12-24T07:52:34.568Z
 ---
 
 <!-- header:start -->
