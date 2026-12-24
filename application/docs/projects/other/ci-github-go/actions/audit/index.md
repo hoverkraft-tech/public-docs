@@ -2,9 +2,9 @@
 title: Audit
 source_repo: hoverkraft-tech/ci-github-go
 source_path: actions/audit/README.md
-source_branch: 3.0.0
-source_run_id: 51071768975
-last_synced: 2026-12-22T13:50:51.442Z
+source_branch: main
+source_run_id: 51537818878
+last_synced: 2026-12-24T07:44:02.172Z
 ---
 
 <!-- header:start -->
@@ -45,6 +45,10 @@ Check reachable vulnerabilities with the official govulncheck tool.
 The scan includes dependency and standard-library advisories for the selected
 Go toolchain. It requires network access to the current vulnerability database
 and propagates scanner failures. Dependency metadata is not rewritten.
+
+Reachable findings are retained as SARIF. The same scan supplies the text
+result and exit code.
+Publish the audit alongside other lint checks with Common's publish-ci-reports workflow.
 
 <!-- jscpd:ignore-start -->
 <!-- Shared setup and reporting guidance for standalone actions. -->
@@ -88,6 +92,13 @@ See the [continuous integration workflow](../../github/workflows/continuous-inte
 <!-- secrets:end -->
 
 <!-- outputs:start -->
+
+## Outputs
+
+| **Output**               | **Description**                                         |
+| ------------------------ | ------------------------------------------------------- |
+| **`report-artifact-id`** | Audit report artifact ID for consolidated CI reporting. |
+
 <!-- outputs:end -->
 
 <!-- jscpd:ignore-end -->
