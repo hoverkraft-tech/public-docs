@@ -2,9 +2,9 @@
 title: GitHub Action Ovh Mks Scaling
 source_repo: hoverkraft-tech/github-action-ovh-mks-scaling
 source_path: README.md
-source_branch: main
-source_run_id: 51750113341
-last_synced: 2026-12-25T07:53:21.274Z
+source_branch: 2.1.5
+source_run_id: 52369577700
+last_synced: 2026-12-28T19:41:33.612Z
 ---
 
 <!-- header:start -->
