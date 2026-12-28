@@ -2,9 +2,9 @@
 title: Compose Action
 source_repo: hoverkraft-tech/compose-action
 source_path: README.md
-source_branch: main
-source_run_id: 51750160172
-last_synced: 2026-12-25T07:55:14.420Z
+source_branch: v3.2.5
+source_run_id: 52370056927
+last_synced: 2026-12-28T19:45:53.998Z
 ---
 
 <!-- header:start -->
