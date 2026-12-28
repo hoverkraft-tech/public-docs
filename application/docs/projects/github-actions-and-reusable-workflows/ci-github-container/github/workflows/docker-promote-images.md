@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-container
 source_path: .github/workflows/docker-promote-images.md
-source_branch: 5.1.0
-source_run_id: 51534753550
-last_synced: 2026-12-24T07:40:03.143Z
+source_branch: 5.1.1
+source_run_id: 52373306014
+last_synced: 2026-12-28T20:08:33.597Z
 ---
 
 <!-- header:start -->
@@ -121,8 +121,8 @@ new attempt; rerunning only promotion with old outputs fails. Cancellation check
 cannot revoke a registry request already in flight.
 
 No candidate, digest, signature or attestation is deleted. Use registry-specific
-retention that preserves consumer-tagged content. See [ADR 0006](https://github.com/hoverkraft-tech/ci-github-container/blob/5.1.0/docs/adr/0006-promote-validated-image-digests.md)
-and [ADR 0013](https://github.com/hoverkraft-tech/ci-github-container/blob/5.1.0/docs/adr/0013-promote-to-additional-destinations.md).
+retention that preserves consumer-tagged content. See [ADR 0006](https://github.com/hoverkraft-tech/ci-github-container/blob/5.1.1/docs/adr/0006-promote-validated-image-digests.md)
+and [ADR 0013](https://github.com/hoverkraft-tech/ci-github-container/blob/5.1.1/docs/adr/0013-promote-to-additional-destinations.md).
 
 ### Permissions
 
@@ -191,7 +191,7 @@ on:
 permissions: {}
 jobs:
   docker-promote-images:
-    uses: hoverkraft-tech/ci-github-container/.github/workflows/docker-promote-images.yml@d8e79aa23daa46dc52ed5e0e708627836ff6e6ed # 5.1.0
+    uses: hoverkraft-tech/ci-github-container/.github/workflows/docker-promote-images.yml@39030099078d74b4047d6e23a171836a13c0c2dc # 5.1.1
     permissions:
       actions: read
       attestations: read

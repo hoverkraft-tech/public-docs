@@ -2,9 +2,9 @@
 title: Attest Image
 source_repo: hoverkraft-tech/ci-github-container
 source_path: actions/docker/attest-image/README.md
-source_branch: 5.1.0
-source_run_id: 51534753550
-last_synced: 2026-12-24T07:40:03.143Z
+source_branch: 5.1.1
+source_run_id: 52373306014
+last_synced: 2026-12-28T20:08:33.597Z
 ---
 
 <!-- header:start -->
@@ -84,7 +84,7 @@ permissions:
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/ci-github-container/actions/docker/attest-image@d8e79aa23daa46dc52ed5e0e708627836ff6e6ed # 5.1.0
+- uses: hoverkraft-tech/ci-github-container/actions/docker/attest-image@39030099078d74b4047d6e23a171836a13c0c2dc # 5.1.1
   with:
     # Image to attest.
     # It must be identified by an immutable digest reference in the format `registry/name:tag@digest`.
@@ -173,7 +173,7 @@ jobs:
           images: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:main@${{ steps.build.outputs.digest }}
 
       # 3. Attest build provenance (GitHub-native attestation)
-      - uses: hoverkraft-tech/ci-github-container/actions/docker/attest-image@d8e79aa23daa46dc52ed5e0e708627836ff6e6ed # 5.1.0
+      - uses: hoverkraft-tech/ci-github-container/actions/docker/attest-image@39030099078d74b4047d6e23a171836a13c0c2dc # 5.1.1
         with:
           image: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}:main@${{ steps.build.outputs.digest }}
 ```
