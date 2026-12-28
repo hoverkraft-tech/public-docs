@@ -2,9 +2,9 @@
 title: Generate Docs
 source_repo: hoverkraft-tech/ci-github-container
 source_path: actions/helm/generate-docs/README.md
-source_branch: 5.1.0
-source_run_id: 51534753550
-last_synced: 2026-12-24T07:40:03.143Z
+source_branch: 5.1.1
+source_run_id: 52373306014
+last_synced: 2026-12-28T20:08:33.597Z
 ---
 
 <!-- header:start -->
@@ -42,7 +42,7 @@ Formatting runs from committed JavaScript and data in dist, without Node.js setu
 Retains Textlint/Markdownlint configuration and ignores, Prettier configuration and caller-owned plugins.
 Custom modules must already be available in the caller checkout; missing modules or invalid configuration fail.
 Remaining Markdown style findings are advisory; Textlint errors and Prettier failures block publication.
-See [the bundling decision](https://github.com/hoverkraft-tech/ci-github-container/blob/5.1.0/docs/adr/0011-skip-unchanged-helm-documentation.md#bundle-formatting-tools).
+See [the bundling decision](https://github.com/hoverkraft-tech/ci-github-container/blob/5.1.1/docs/adr/0011-skip-unchanged-helm-documentation.md#bundle-formatting-tools).
 
 <!-- overview:end -->
 
@@ -51,7 +51,7 @@ See [the bundling decision](https://github.com/hoverkraft-tech/ci-github-contain
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/ci-github-container/actions/helm/generate-docs@d8e79aa23daa46dc52ed5e0e708627836ff6e6ed # 5.1.0
+- uses: hoverkraft-tech/ci-github-container/actions/helm/generate-docs@39030099078d74b4047d6e23a171836a13c0c2dc # 5.1.1
   with:
     # Working directory
     # Default: `${{ github.workspace }}`
@@ -79,7 +79,7 @@ See [the bundling decision](https://github.com/hoverkraft-tech/ci-github-contain
     # docs/
     # e2e/
     # README.md
-    # See [the decision](https://github.com/hoverkraft-tech/ci-github-container/blob/5.1.0/docs/adr/0011-skip-unchanged-helm-documentation.md) for safety and recovery behavior.
+    # See [the decision](https://github.com/hoverkraft-tech/ci-github-container/blob/5.1.1/docs/adr/0011-skip-unchanged-helm-documentation.md) for safety and recovery behavior.
     skip-if-only-changed: ""
 
     # Merge strategy for the documentation pull request: `merge`, `rebase`, or `squash`.
@@ -130,7 +130,7 @@ See [the bundling decision](https://github.com/hoverkraft-tech/ci-github-contain
 |                            | docs/                                                                                                                                                                      |              |                           |
 |                            | e2e/                                                                                                                                                                       |              |                           |
 |                            | README.md                                                                                                                                                                  |              |                           |
-|                            | See [the decision](https://github.com/hoverkraft-tech/ci-github-container/blob/5.1.0/docs/adr/0011-skip-unchanged-helm-documentation.md) for safety and recovery behavior. |              |                           |
+|                            | See [the decision](https://github.com/hoverkraft-tech/ci-github-container/blob/5.1.1/docs/adr/0011-skip-unchanged-helm-documentation.md) for safety and recovery behavior. |              |                           |
 | **`merge-method`**         | Merge strategy for the documentation pull request: `merge`, `rebase`, or `squash`.                                                                                         | **false**    | `rebase`                  |
 |                            | Use `squash` for branches requiring signed commits and enable squash merging in the repository settings.                                                                   |              |                           |
 | **`github-token`**         | GitHub Token to create and merge pull request.                                                                                                                             | **false**    | `${{ github.token }}`     |

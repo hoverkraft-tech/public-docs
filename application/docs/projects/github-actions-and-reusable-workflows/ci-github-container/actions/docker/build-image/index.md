@@ -2,9 +2,9 @@
 title: Build Image
 source_repo: hoverkraft-tech/ci-github-container
 source_path: actions/docker/build-image/README.md
-source_branch: 5.1.0
-source_run_id: 51534753550
-last_synced: 2026-12-24T07:40:03.143Z
+source_branch: 5.1.1
+source_run_id: 52373306014
+last_synced: 2026-12-28T20:08:33.597Z
 ---
 
 <!-- header:start -->
@@ -73,7 +73,7 @@ delete only that entry through GitHub's cache management UI or CLI, then rerun.
 Keep credentials outside cache mounts. Changes to secret values and elapsed time
 alone do not invalidate install layers.
 
-The [decision record](https://github.com/hoverkraft-tech/ci-github-container/blob/5.1.0/docs/adr/0004-scope-build-cache-imports-and-mount-snapshots.md)
+The [decision record](https://github.com/hoverkraft-tech/ci-github-container/blob/5.1.1/docs/adr/0004-scope-build-cache-imports-and-mount-snapshots.md)
 contains the design, deferred optimizations and dated validation evidence.
 
 <!-- overview:end -->
@@ -93,7 +93,7 @@ permissions:
 ## Usage
 
 ````yaml
-- uses: hoverkraft-tech/ci-github-container/actions/docker/build-image@d8e79aa23daa46dc52ed5e0e708627836ff6e6ed # 5.1.0
+- uses: hoverkraft-tech/ci-github-container/actions/docker/build-image@39030099078d74b4047d6e23a171836a13c0c2dc # 5.1.1
   with:
     # Publish to the registry. When false, load the image locally for testing without publication.
     # Incompatible with candidate, multi-platform and registry cache modes.
