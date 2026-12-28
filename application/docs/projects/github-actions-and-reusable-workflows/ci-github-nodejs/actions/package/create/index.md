@@ -2,9 +2,9 @@
 title: Create
 source_repo: hoverkraft-tech/ci-github-nodejs
 source_path: actions/package/create/README.md
-source_branch: main
-source_run_id: 51923460278
-last_synced: 2026-12-26T08:52:57.846Z
+source_branch: 6.1.0
+source_run_id: 52371412854
+last_synced: 2026-12-28T19:59:11.219Z
 ---
 
 <!-- header:start -->
@@ -47,7 +47,7 @@ Packaging never installs dependencies, changes versions or runs lifecycle script
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/ci-github-nodejs/actions/package/create@397d24655353464c26297c227b83c8bb4348fbbe # 6.0.0
+- uses: hoverkraft-tech/ci-github-nodejs/actions/package/create@89f4b44f12cf8944bdae30cd9c33e9717eaa65b4 # 6.1.0
   with:
     # Prepared project directory containing the package manager configuration.
     # Can be absolute or relative to the repository root.
@@ -123,7 +123,7 @@ jobs:
       package-tarball-artifact-id: ${{ steps.package.outputs.package-tarball-artifact-id }}
     steps:
       - id: package
-        uses: hoverkraft-tech/ci-github-nodejs/actions/package/create@397d24655353464c26297c227b83c8bb4348fbbe # 6.0.0
+        uses: hoverkraft-tech/ci-github-nodejs/actions/package/create@89f4b44f12cf8944bdae30cd9c33e9717eaa65b4 # 6.1.0
 
   consume:
     needs: package
