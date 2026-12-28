@@ -1,9 +1,9 @@
 ---
 source_repo: hoverkraft-tech/ci-github-nodejs
 source_path: .github/workflows/continuous-integration.md
-source_branch: main
-source_run_id: 51923460278
-last_synced: 2026-12-26T08:52:57.846Z
+source_branch: 6.1.0
+source_run_id: 52371412854
+last_synced: 2026-12-28T19:59:11.219Z
 ---
 
 <!-- header:start -->
@@ -70,7 +70,7 @@ on:
 permissions: {}
 jobs:
   continuous-integration:
-    uses: hoverkraft-tech/ci-github-nodejs/.github/workflows/continuous-integration.yml@397d24655353464c26297c227b83c8bb4348fbbe # 6.0.0
+    uses: hoverkraft-tech/ci-github-nodejs/.github/workflows/continuous-integration.yml@89f4b44f12cf8944bdae30cd9c33e9717eaa65b4 # 6.1.0
     permissions:
       actions: read
       contents: read
@@ -500,7 +500,7 @@ on:
 
 jobs:
   continuous-integration:
-    uses: hoverkraft-tech/ci-github-nodejs/.github/workflows/continuous-integration.yml@397d24655353464c26297c227b83c8bb4348fbbe # 6.0.0
+    uses: hoverkraft-tech/ci-github-nodejs/.github/workflows/continuous-integration.yml@89f4b44f12cf8944bdae30cd9c33e9717eaa65b4 # 6.1.0
     permissions:
       id-token: write
       security-events: write
@@ -566,7 +566,7 @@ jobs:
   # Run CI checks inside the Docker container
   continuous-integration:
     needs: build-image
-    uses: hoverkraft-tech/ci-github-nodejs/.github/workflows/continuous-integration.yml@397d24655353464c26297c227b83c8bb4348fbbe # 6.0.0
+    uses: hoverkraft-tech/ci-github-nodejs/.github/workflows/continuous-integration.yml@89f4b44f12cf8944bdae30cd9c33e9717eaa65b4 # 6.1.0
     permissions:
       id-token: write
       security-events: write
@@ -590,7 +590,7 @@ on:
     branches: [main]
 jobs:
   continuous-integration:
-    uses: hoverkraft-tech/ci-github-nodejs/.github/workflows/continuous-integration.yml@397d24655353464c26297c227b83c8bb4348fbbe # 6.0.0
+    uses: hoverkraft-tech/ci-github-nodejs/.github/workflows/continuous-integration.yml@89f4b44f12cf8944bdae30cd9c33e9717eaa65b4 # 6.1.0
     permissions:
       id-token: write
       security-events: write
@@ -618,7 +618,7 @@ on:
 
 jobs:
   continuous-integration:
-    uses: hoverkraft-tech/ci-github-nodejs/.github/workflows/continuous-integration.yml@397d24655353464c26297c227b83c8bb4348fbbe # 6.0.0
+    uses: hoverkraft-tech/ci-github-nodejs/.github/workflows/continuous-integration.yml@89f4b44f12cf8944bdae30cd9c33e9717eaa65b4 # 6.1.0
     permissions:
       id-token: write
       security-events: write
