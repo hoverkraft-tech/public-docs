@@ -2,9 +2,9 @@
 title: Ci GitHub Nodejs
 source_repo: hoverkraft-tech/ci-github-nodejs
 source_path: README.md
-source_branch: 6.1.0
-source_run_id: 52371412854
-last_synced: 2026-12-28T19:59:11.219Z
+source_branch: main
+source_run_id: 53105226008
+last_synced: 2027-01-01T07:23:56.015Z
 ---
 
 <!-- header:start -->
@@ -110,7 +110,7 @@ This project is licensed under the MIT License.
 
 SPDX-License-Identifier: MIT
 
-Copyright © 2026 hoverkraft-tech
+Copyright © 2027 hoverkraft-tech
 
 For more details, see the [license](http://choosealicense.com/licenses/mit/).
 
